@@ -20,7 +20,25 @@ export const SOCIAL_PROFILES = [
   // The Google Business Profile, so the listing and the site resolve to one
   // entity. The share link redirects to kgmid /g/11zxrzrd5k.
   "https://share.google/LopyMBpAWpevaXxJc",
+  // B2B directories, added 2026-11-29. Trustpilot was loaded and checked: it is
+  // our claimed profile (8 Badr street, Maadi, our phone), currently 0 reviews.
+  // TechBehemoths is the same URL the shell's verification badge already links.
+  // No YouTube entry: no channel is linked from the site and none was found.
+  "https://www.trustpilot.com/review/foxsystemstech.com",
+  "https://techbehemoths.com/company/fox-systems",
+  "https://www.g2.com/sellers/fox-systems",
+  "https://www.goodfirms.co/company/fox-systems",
+  "https://www.sortlist.com/agency/fox-systems",
 ];
+
+/** The business address, in one place. */
+export const POSTAL_ADDRESS = {
+  "@type": "PostalAddress",
+  streetAddress: "8 Badr Street, Maadi",
+  addressLocality: "Maadi",
+  addressRegion: "Cairo",
+  addressCountry: "EG",
+};
 
 export interface SEOConfig {
   title: string;

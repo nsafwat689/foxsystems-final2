@@ -66,6 +66,53 @@ const bundleUrl = `${pathToFileURL(path.resolve(bundlePath)).href}?v=${Date.now(
 const { buildRouteMeta } = await import(bundleUrl);
 const routes = buildRouteMeta();
 
+// The shell's Organization graph is hand-written HTML and had drifted from
+// utils/seo.ts, which the app itself uses: it was missing the street address and
+// publishing a facebook.com/foxsystemstech URL that answers 400. seo.ts owns
+// both now, and the shell is rewritten from it on every build.
+const seoBundle = path.join("dist", ".seo.mjs");
+await build({
+  entryPoints: [path.join("client", "src", "utils", "seo.ts")],
+  bundle: true, format: "esm", platform: "node", outfile: seoBundle, logLevel: "error",
+  alias: { "@": path.resolve("client", "src") },
+  external: ["react"],
+});
+const { SOCIAL_PROFILES, POSTAL_ADDRESS } = await import(
+  `${pathToFileURL(path.resolve(seoBundle)).href}?v=${Date.now()}`
+);
+
+/**
+ * The FAQs on the solution, tool and comparison pages are already structured
+ * data in client/src/data. Reading them here means an FAQPage block on every
+ * page that shows an FAQ, without a second copy of the questions to maintain.
+ */
+async function loadData(file, name) {
+  const out = path.join("dist", `.data-${name}.mjs`);
+  await build({
+    entryPoints: [path.join("client", "src", "data", file)],
+    bundle: true, format: "esm", platform: "node", outfile: out, logLevel: "error",
+    alias: { "@": path.resolve("client", "src") },
+    external: ["react", "react-dom"],
+  });
+  const mod = await import(`${pathToFileURL(path.resolve(out)).href}?v=${Date.now()}`);
+  return mod[name] || {};
+}
+const [SOLUTIONS, TOOLS, COMPARISONS] = await Promise.all([
+  loadData("solutions.ts", "SOLUTIONS"),
+  loadData("tools.ts", "TOOLS"),
+  loadData("comparisons.ts", "COMPARISONS"),
+]);
+
+/** The faqs array for a route, from whichever dataset owns that route shape. */
+function faqsFor(route, cfg) {
+  const lang = cfg.language === "ar" ? "ar" : "en";
+  const m = route.replace(/^\/ar/, "").match(/^\/(solutions|tools|compare)\/([^/]+)$/);
+  if (!m) return null;
+  const set = m[1] === "solutions" ? SOLUTIONS : m[1] === "tools" ? TOOLS : COMPARISONS;
+  const faqs = set?.[m[2]]?.[lang]?.faqs;
+  return Array.isArray(faqs) && faqs.length ? faqs : null;
+}
+
 // Article pages keep their metadata inside ArticleDetail.tsx next to the body
 // content, so it is read from there rather than duplicated into routeMeta.ts.
 const { count: articleCount, articles } = extractArticles();
@@ -93,7 +140,19 @@ for (const a of articles) {
 }
 console.log(`  (+${articleCount} articles x2 languages from ArticleDetail.tsx)\n`);
 
-const shell = fs.readFileSync(SHELL, "utf8");
+let shell = fs.readFileSync(SHELL, "utf8");
+shell = shell.replace(
+  /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/,
+  (m, open, body, close) => {
+    const data = JSON.parse(body);
+    const org = data["@graph"]?.find(n => String(n["@type"]).includes("Organization"));
+    if (!org) return m;
+    org.sameAs = SOCIAL_PROFILES;
+    org.address = POSTAL_ADDRESS;
+    console.log(`  organization: ${SOCIAL_PROFILES.length} sameAs, address from seo.ts`);
+    return open + JSON.stringify(data) + close;
+  },
+);
 
 const esc = s =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -297,15 +356,20 @@ function breadcrumbs(route, cfg) {
   });
 }
 
-function faqSchema(route) {
-  const faq = LANDING[route]?.faq;
-  if (!faq) return "";
-  const data = {
+function faqSchema(route, cfg) {
+  // seo-landing.mjs keeps its pairs as [q, a]; the data modules use {q, a}.
+  const landing = LANDING[route]?.faq?.map(([q, a]) => ({ q, a }));
+  const pairs = landing || faqsFor(route, cfg);
+  if (!pairs) return "";
+  return ldjson({
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
-  };
-  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
+    mainEntity: pairs.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  });
 }
 
 let written = 0;
@@ -345,7 +409,7 @@ for (const [route, cfg] of Object.entries(routes)) {
   html = html.replace(/<div id="root"><\/div>/, `<div id="root">${rootBody(route, cfg)}</div>`);
   // The <noscript> fallback keeps its contact links but must not add a second, generic h1.
   html = html.replace(/(<noscript>[\s\S]*?)<h1([^>]*)>([\s\S]*?)<\/h1>/, "$1<p$2>$3</p>");
-  const faq = faqSchema(route);
+  const faq = faqSchema(route, cfg);
   if (faq) html = html.replace("</head>", `    ${faq}\n  </head>`);
   const schemas = pageSchemas(route, cfg);
   if (schemas) html = html.replace("</head>", `    ${schemas}\n  </head>`);

@@ -88,6 +88,18 @@ function clean(html) {
     return `<${tag.toLowerCase()}>`;
   });
   h = h.replace(/[ \t\r\n]+/g, " ").replace(/>\s+</g, "><").trim();
+  // Testimonial attributions keep the company and the role but drop the
+  // person's name, so no individual is named in a file that ships to the web.
+  h = h.replace(
+    /(—|&mdash;)\s*(?:Dr\.|Eng\.|Mr\.|Ms\.)?\s*[A-Z][a-z]+(?:\s+[A-Z][a-zA-Z'-]+){1,3}\s*,\s*/g,
+    "$1 ",
+  );
+  // The home page testimonial cards put the name in its own node, as a lone
+  // initial then "First Last" then the role, so the em-dash rule misses them.
+  h = h.replace(
+    /(^|>|\s)[A-Z]\s+(?:Dr\.|Eng\.)?\s*[A-Z][a-z]+(?:\s+[A-Z][a-zA-Z'-]+){1,3}\s+(?=(?:[A-Z][a-z]+\s+)*?(?:Director|Manager|CEO|CTO|CIO|Head|Officer|Owner|Founder|مدير|الرئيس|رئيس)\b)/g,
+    "$1",
+  );
   // Drop empty containers left behind by the unwrapping.
   for (let i = 0; i < 4; i++) h = h.replace(/<(p|li|ul|ol|strong|em|h[1-4]|td|th|tr)>\s*<\/\1>/g, "");
   return h;

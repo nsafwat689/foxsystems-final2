@@ -76,6 +76,10 @@ export function extractArticles() {
         image: a.image,
         date: a.date,
         category: a.category || "",
+        author: a.author || "Fox Systems Team",
+        // The body HTML, so the prerender can put the real article in the page
+        // instead of a title and a nav list.
+        content: a.content || "",
       });
     }
   }

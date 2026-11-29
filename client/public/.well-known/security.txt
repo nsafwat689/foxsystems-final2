@@ -1,0 +1,10 @@
+Contact: mailto:support@foxsystemstech.com
+Contact: https://foxsystemstech.com/contact
+Expires: 2027-12-31T23:59:59Z
+Preferred-Languages: en, ar
+Canonical: https://foxsystemstech.com/.well-known/security.txt
+Policy: https://foxsystemstech.com/contact
+
+# Report a vulnerability in this site or in any Fox Systems product by email.
+# Please include the URL or product, what you did, and what you saw. We reply
+# within two working days and will tell you when it is fixed.

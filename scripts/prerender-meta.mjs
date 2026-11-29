@@ -28,6 +28,18 @@ import { build } from "esbuild";
 import { extractArticles } from "./lib/extract-articles.mjs";
 import { LANDING, AR_LINKS, EN_LINKS } from "./lib/seo-landing.mjs";
 
+// Hydrated page bodies captured by scripts/capture-bodies.mjs. Missing or stale
+// entries are not fatal: a route without one falls back to its title,
+// description and link list, which is what every route used to get.
+const CAPTURED = (() => {
+  const f = path.join("scripts", "lib", "captured-bodies.json");
+  if (!fs.existsSync(f)) {
+    console.warn("  captured-bodies.json missing — run: node scripts/capture-bodies.mjs");
+    return {};
+  }
+  return JSON.parse(fs.readFileSync(f, "utf8"));
+})();
+
 const DIST = path.join("dist", "public");
 const SHELL = path.join(DIST, "index.html");
 
@@ -57,9 +69,12 @@ const routes = buildRouteMeta();
 // Article pages keep their metadata inside ArticleDetail.tsx next to the body
 // content, so it is read from there rather than duplicated into routeMeta.ts.
 const { count: articleCount, articles } = extractArticles();
+/** route -> the article itself, so rootBody can emit the real body HTML. */
+const articleByRoute = {};
 for (const a of articles) {
   const prefix = a.language === "ar" ? "/ar" : "";
   const route = `${prefix}/articles/${a.id}`;
+  articleByRoute[route] = a;
   const branded = `${a.title} | Fox Systems`;
   routes[route] = {
     // Matches ArticleDetail's rule: only append the brand when it still fits
@@ -110,6 +125,34 @@ function hreflangFor(pathname) {
  */
 function rootBody(route, cfg) {
   const ar = cfg.language === "ar";
+
+  // Article routes carry their own body, so serve that rather than a title and
+  // a list of links. This is the whole text of the article, which is what an
+  // engine that does not run JavaScript was previously missing.
+  const article = articleByRoute[route];
+  if (article) {
+    const meta = ar
+      ? `${esc(article.author)} &middot; ${esc(article.date)}`
+      : `${esc(article.author)} &middot; ${esc(article.date)}`;
+    const links = (ar ? AR_LINKS : EN_LINKS).slice(0, 6);
+    return wrap(
+      `<article><h1>${esc(article.title)}</h1>` +
+        `<p><em>${esc(article.subtitle)}</em></p>` +
+        `<p>${meta}</p>` +
+        article.content +
+        `</article>` +
+        `<nav><h2>${ar ? "مواضيع أخرى" : "More from Fox Systems"}</h2><ul>` +
+        links.map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join("") +
+        `</ul></nav>`,
+      ar,
+    );
+  }
+
+  // The real page, as the browser renders it. Beats anything synthesised from
+  // a title and a description, so it wins wherever it exists.
+  const snapshot = CAPTURED[route];
+  if (snapshot) return wrap(snapshot, ar);
+
   const page = LANDING[route];
   const h1 = page?.h1 ?? cfg.title.split(" | ")[0];
   const parts = [`<h1>${esc(h1)}</h1>`, `<p>${esc(page?.intro ?? cfg.description)}</p>`];
@@ -124,12 +167,134 @@ function rootBody(route, cfg) {
   }
   const links = (ar ? AR_LINKS : EN_LINKS).filter(([href]) => href !== route);
   parts.push(`<nav><ul>${links.map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join("")}</ul></nav>`);
-  // The footer's hosting credit is React-only, so a crawler that does not render never saw it.
+  return wrap(parts.join(""), ar);
+}
+
+/**
+ * One container for every prerendered body, so the two branches cannot drift,
+ * and the hosting credit lands exactly once on each page. That credit is
+ * React-only in the footer, so a crawler that does not render never saw it.
+ */
+function wrap(inner, ar) {
   const hosting = ar ? "الاستضافة من" : "Servers by";
   const readWhy = ar ? "اقرأ المقال" : "Read why";
-  const article = `${ar ? "/ar" : ""}/articles/vps-hosting-voip-pbx-servers`;
-  parts.push(`<p>${hosting} <a href="https://phantomvps.com" rel="noopener">PhantomVPS</a> &mdash; <a href="${article}">${readWhy}</a></p>`);
-  return `<div style="max-width:760px;margin:0 auto;padding:32px 20px;font:16px/1.7 system-ui,sans-serif">${parts.join("")}</div>`;
+  const post = `${ar ? "/ar" : ""}/articles/vps-hosting-voip-pbx-servers`;
+  const credit = `<p>${hosting} <a href="https://phantomvps.com" rel="noopener">PhantomVPS</a> &mdash; <a href="${post}">${readWhy}</a></p>`;
+  return `<div style="max-width:760px;margin:0 auto;padding:32px 20px;font:16px/1.7 system-ui,sans-serif">${inner}${credit}</div>`;
+}
+
+const ORIGIN = "https://foxsystemstech.com";
+
+const ldjson = data =>
+  `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
+
+/**
+ * Per-page schema. Every route used to ship the same Organization + WebSite
+ * graph from the shell, so nothing told an engine that an article was an
+ * article or that a calculator was a tool.
+ */
+function pageSchemas(route, cfg) {
+  const ar = cfg.language === "ar";
+  const out = [];
+  const article = articleByRoute[route];
+
+  if (article) {
+    out.push(
+      ldjson({
+        "@context": "https://schema.org",
+        "@type": "Article",
+        headline: article.title,
+        description: article.subtitle,
+        image: article.image,
+        datePublished: article.date,
+        dateModified: article.date,
+        inLanguage: cfg.language,
+        articleSection: article.category || undefined,
+        author: { "@type": "Organization", name: "Fox Systems", url: ORIGIN },
+        publisher: {
+          "@type": "Organization",
+          name: "Fox Systems",
+          url: ORIGIN,
+          logo: { "@type": "ImageObject", url: `${ORIGIN}/logo.jpg` },
+        },
+        mainEntityOfPage: { "@type": "WebPage", "@id": cfg.canonicalUrl },
+      }),
+    );
+  } else if (/^(\/ar)?\/solutions\//.test(route)) {
+    out.push(
+      ldjson({
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        name: cfg.ogTitle || cfg.title,
+        description: cfg.description,
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web browser",
+        inLanguage: cfg.language,
+        url: cfg.canonicalUrl,
+        image: cfg.ogImage,
+        availableOnDevice: "Desktop, tablet and mobile",
+        provider: { "@type": "Organization", name: "Fox Systems", url: ORIGIN },
+        offers: {
+          "@type": "Offer",
+          availability: "https://schema.org/InStock",
+          priceCurrency: "EGP",
+          url: `${ar ? "/ar" : ""}/pricing`.replace(/^/, ORIGIN),
+          description: ar
+            ? "اشتراك شهري للفريق بالكامل، لا لكل مستخدم. تجربة حقيقية 3 أيام."
+            : "Flat monthly fee for the whole team rather than per seat. Three-day live trial.",
+        },
+      }),
+    );
+  } else if (/^(\/ar)?\/tools\/[^/]+$/.test(route)) {
+    out.push(
+      ldjson({
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        name: cfg.ogTitle || cfg.title,
+        description: cfg.description,
+        applicationCategory: "FinanceApplication",
+        operatingSystem: "Web browser",
+        browserRequirements: "Requires JavaScript",
+        inLanguage: cfg.language,
+        url: cfg.canonicalUrl,
+        isAccessibleForFree: true,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "EGP" },
+        provider: { "@type": "Organization", name: "Fox Systems", url: ORIGIN },
+      }),
+    );
+  }
+
+  const crumbs = breadcrumbs(route, cfg);
+  if (crumbs) out.push(crumbs);
+  return out.join("\n    ");
+}
+
+/** BreadcrumbList from the path itself; nothing for the two home pages. */
+function breadcrumbs(route, cfg) {
+  const ar = cfg.language === "ar";
+  const bare = route.replace(/^\/ar/, "") || "/";
+  if (bare === "/") return "";
+  const segments = bare.split("/").filter(Boolean);
+  const label = seg =>
+    (articleByRoute[route] && seg === segments[segments.length - 1]
+      ? articleByRoute[route].title
+      : seg.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase()));
+  const items = [{ name: ar ? "الرئيسية" : "Home", item: `${ORIGIN}${ar ? "/ar" : "/"}` }];
+  let acc = "";
+  for (const seg of segments) {
+    acc += `/${seg}`;
+    items.push({ name: label(seg), item: `${ORIGIN}${ar ? "/ar" : ""}${acc}` });
+  }
+  return ldjson({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((x, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: x.name,
+      item: x.item,
+    })),
+  });
 }
 
 function faqSchema(route) {
@@ -182,6 +347,8 @@ for (const [route, cfg] of Object.entries(routes)) {
   html = html.replace(/(<noscript>[\s\S]*?)<h1([^>]*)>([\s\S]*?)<\/h1>/, "$1<p$2>$3</p>");
   const faq = faqSchema(route);
   if (faq) html = html.replace("</head>", `    ${faq}\n  </head>`);
+  const schemas = pageSchemas(route, cfg);
+  if (schemas) html = html.replace("</head>", `    ${schemas}\n  </head>`);
 
   const out = route === "/" ? SHELL : path.join(DIST, `${route.replace(/^\//, "")}.html`);
   fs.mkdirSync(path.dirname(out), { recursive: true });

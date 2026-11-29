@@ -430,6 +430,10 @@
       "destination": "/ar/tools/pest-control-job-costing.html"
     },
     {
+      "source": "/ar/tools/saudi-end-of-service-calculator",
+      "destination": "/ar/tools/saudi-end-of-service-calculator.html"
+    },
+    {
       "source": "/ar/tools/security-self-check",
       "destination": "/ar/tools/security-self-check.html"
     },
@@ -768,6 +772,10 @@
     {
       "source": "/tools/pest-control-job-costing",
       "destination": "/tools/pest-control-job-costing.html"
+    },
+    {
+      "source": "/tools/saudi-end-of-service-calculator",
+      "destination": "/tools/saudi-end-of-service-calculator.html"
     },
     {
       "source": "/tools/security-self-check",

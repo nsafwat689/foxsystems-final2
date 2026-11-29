@@ -237,7 +237,6 @@ export default function Home({ language }: HomeProps) {
 
   const testimonials = [
     {
-      name: "Ahmed Khalil",
       role: isArabic ? "مدير تقنية المعلومات" : "IT Director",
       company: "Hassan Allam Holding",
       rating: 5,
@@ -246,7 +245,6 @@ export default function Home({ language }: HomeProps) {
         : "Fox Systems implemented a full CRM system for our company in under 6 weeks. The team is highly professional, and the system works flawlessly in both Arabic and English.",
     },
     {
-      name: "Sara El-Masry",
       role: isArabic ? "مدير العمليات" : "Operations Manager",
       company: "El Araby Group",
       rating: 5,
@@ -255,7 +253,6 @@ export default function Home({ language }: HomeProps) {
         : "Before Fox Systems, we had recurring security incidents. Now we have a full Fortinet firewall with 24/7 monitoring. Zero downtime since deployment.",
     },
     {
-      name: "Mohamed Farouk",
       role: isArabic ? "الرئيس التنفيذي" : "CEO",
       company: "El Nahda Cement",
       rating: 5,
@@ -726,11 +723,11 @@ export default function Home({ language }: HomeProps) {
                 <p className="text-muted-foreground text-sm leading-relaxed mb-6 italic">"{tm.text}"</p>
                 <div className="flex items-center gap-3 pt-4 border-t border-border">
                   <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center font-bold text-primary text-sm flex-shrink-0">
-                    {tm.name.charAt(0)}
+                    {tm.company.charAt(0)}
                   </div>
                   <div>
-                    <div className="font-bold text-sm" style={{fontFamily:"'Plus Jakarta Sans',sans-serif"}}>{tm.name}</div>
-                    <div className="text-xs text-muted-foreground">{tm.role} · {tm.company}</div>
+                    <div className="font-bold text-sm" style={{fontFamily:"'Plus Jakarta Sans',sans-serif"}}>{tm.role}</div>
+                    <div className="text-xs text-muted-foreground">{tm.company}</div>
                   </div>
                 </div>
               </motion.div>

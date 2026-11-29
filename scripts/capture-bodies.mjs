@@ -99,13 +99,13 @@ function clean(html) {
   // the comma or this would also eat ordinary phrases that happen to sit after
   // an em dash, e.g. "— السرعة نفسها في الاتجاهين،".
   h = h.replace(
-    /(—|&mdash;)\s*(?:د\.|م\.|أ\.)?\s*[\u0621-\u064A]+(?:\s+[\u0621-\u064A]+){0,3}\s*،\s*(?=(?:مدير|المدير|الرئيس|رئيس|مسؤول|مالك|مؤسس|مهندس|استشاري|نائب)\b)/g,
+    /(—|&mdash;)\s*(?:د\.|م\.|أ\.)?\s*[\u0621-\u064A]+(?:\s+[\u0621-\u064A]+){0,3}\s*،\s*(?=(?:مدير|المدير|الرئيس|رئيس|مسؤول|مالك|مؤسس|مهندس|استشاري|نائب)(?=$|\s|[،.,—–-]))/g,
     "$1 ",
   );
   // The home page testimonial cards put the name in its own node, as a lone
   // initial then "First Last" then the role, so the em-dash rule misses them.
   h = h.replace(
-    /(^|>|\s)[A-Z]\s+(?:Dr\.|Eng\.)?\s*[A-Z][a-z]+(?:\s+[A-Z][a-zA-Z'-]+){1,3}\s+(?=(?:[A-Z][a-z]+\s+)*?(?:Director|Manager|CEO|CTO|CIO|Head|Officer|Owner|Founder|مدير|الرئيس|رئيس)\b)/g,
+    /(^|>|\s)[A-Z]\s+(?:Dr\.|Eng\.)?\s*[A-Z][a-z]+(?:\s+[A-Z][a-zA-Z'-]+){1,2}\s+(?=(?:Director|Manager|CEO|CTO|CIO|Head|Officer|Owner|Founder)\b|(?:مدير|الرئيس|رئيس)(?=$|\s|[،.,—–-]))/g,
     "$1",
   );
   // Drop empty containers left behind by the unwrapping.

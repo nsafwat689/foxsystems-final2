@@ -29,6 +29,8 @@ export const SOCIAL_PROFILES = [
   "https://www.g2.com/sellers/fox-systems",
   "https://www.goodfirms.co/company/fox-systems",
   "https://www.sortlist.com/agency/fox-systems",
+  "https://clutch.co/profile/fox-systems",
+  "https://themanifest.com/company/fox-systems",
 ];
 
 /** The business address, in one place. */

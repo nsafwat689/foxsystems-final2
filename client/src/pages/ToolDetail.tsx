@@ -28,6 +28,7 @@ const WIDGETS: Record<ToolId, React.LazyExoticComponent<React.ComponentType<{ la
   "invoice-generator": lazyRetry(() => import("@/components/tools/InvoiceGenerator")),
   "vat-calculator": lazyRetry(() => import("@/components/tools/VatCalculator")),
   "end-of-service-calculator": lazyRetry(() => import("@/components/tools/EndOfServiceCalculator")),
+  "saudi-end-of-service-calculator": lazyRetry(() => import("@/components/tools/SaudiEndOfServiceCalculator")),
   "security-self-check": lazyRetry(() => import("@/components/tools/SecuritySelfCheck")),
   "pest-control-job-costing": lazyRetry(() => import("@/components/tools/PestControlJobCosting")),
   "field-force-roi": lazyRetry(() => import("@/components/tools/FieldForceRoi")),

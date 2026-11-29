@@ -31,6 +31,7 @@ Each product page carries a video tour, screenshots, an FAQ and plans.
 - [Depreciation calculator](https://foxsystemstech.com/tools/depreciation-calculator) · Arabic: https://foxsystemstech.com/ar/tools/depreciation-calculator — حاسبة الإهلاك
 - [VAT and withholding calculator](https://foxsystemstech.com/tools/vat-calculator) · Arabic: https://foxsystemstech.com/ar/tools/vat-calculator — حاسبة القيمة المضافة والخصم تحت حساب الضريبة
 - [End-of-service calculator](https://foxsystemstech.com/tools/end-of-service-calculator) · Arabic: https://foxsystemstech.com/ar/tools/end-of-service-calculator — حاسبة مكافأة نهاية الخدمة
+- [Saudi End-of-Service Calculator (Labor Law Articles 84–88)](https://foxsystemstech.com/tools/saudi-end-of-service-calculator) · Arabic: https://foxsystemstech.com/ar/tools/saudi-end-of-service-calculator — حاسبة مكافأة نهاية الخدمة السعودية وفق نظام العمل (المواد 84–88)
 - [All tools](https://foxsystemstech.com/tools) · https://foxsystemstech.com/ar/tools
 
 ## Guides and articles

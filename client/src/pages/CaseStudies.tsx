@@ -35,7 +35,7 @@ const CASES = {
         { metric: "6 weeks", label: "From contract to go-live" },
       ],
       quote: "Before Fox Systems, we had no idea which leads were followed up and which were dropped. Now we have complete visibility and our conversion rate jumped 35% in the first quarter.",
-      quotePerson: "Ahmed Khalil, IT Director — Hassan Allam Holding",
+      quotePerson: "IT Director — Hassan Allam Holding",
       services: ["CRM Implementation", "Grandstream Call Center", "Sales Automation", "Training & Support"],
     },
     {
@@ -55,7 +55,7 @@ const CASES = {
         { metric: "99.98%", label: "Network uptime achieved" },
       ],
       quote: "We had two ransomware attacks in 18 months. Since Fox Systems deployed Fortinet across all branches, we've had zero incidents in over two years. The ROI on security is clear.",
-      quotePerson: "Sara El-Masry, Operations Manager — El Araby Group",
+      quotePerson: "Operations Manager — El Araby Group",
       services: ["Fortinet FortiGate Firewall", "Sophos Endpoint Protection", "SD-WAN", "24/7 SOC Monitoring"],
     },
     {
@@ -75,7 +75,7 @@ const CASES = {
         { metric: "100%", label: "Calls recorded for QA" },
       ],
       quote: "Our call center transformed our customer service completely. We went from personal phones to a professional system in under 3 weeks. The CRM integration means our team knows who's calling before they say hello.",
-      quotePerson: "Mohamed Farouk, CEO — El Nahda Cement",
+      quotePerson: "CEO — El Nahda Cement",
       services: ["Cisco Call Center", "CRM Integration", "IVR (Arabic + English)", "Agent Performance Dashboards"],
     },
     {
@@ -95,7 +95,7 @@ const CASES = {
         { metric: "3 VLANs", label: "Medical / Staff / Guest isolation" },
       ],
       quote: "Our clinical staff can now access patient records from anywhere in the hospital without connectivity drops. The structured cabling and Meraki APs have been rock-solid for over a year.",
-      quotePerson: "Dr. Hisham Nour, CTO — Dar El Fouad Hospital",
+      quotePerson: "CTO — Dar El Fouad Hospital",
       services: ["Structured Cabling (CAT6A)", "Cisco Meraki Wi-Fi", "Medical VLAN Design", "Network Monitoring"],
     },
     {
@@ -157,7 +157,7 @@ const CASES = {
         { metric: "6 أسابيع", label: "من التعاقد حتى الإطلاق" },
       ],
       quote: "قبل فوكس سيستمز، لم نكن نعرف أي العملاء تم التواصل معهم وأيهم أُهمل. الآن لدينا رؤية كاملة وارتفع معدل التحويل بنسبة 35% في الربع الأول.",
-      quotePerson: "أحمد خليل، مدير تقنية المعلومات — حسن علام القابضة",
+      quotePerson: "مدير تقنية المعلومات — حسن علام القابضة",
       services: ["تطبيق CRM", "مركز اتصال Grandstream", "أتمتة المبيعات", "التدريب والدعم"],
     },
     {
@@ -177,7 +177,7 @@ const CASES = {
         { metric: "99.98%", label: "نسبة تشغيل الشبكة" },
       ],
       quote: "تعرضنا لهجومين ببرامج الفدية خلال 18 شهراً. منذ أن نشرت فوكس سيستمز Fortinet عبر جميع فروعنا، لم نشهد أي حادث أمني لأكثر من عامين. العائد على الاستثمار في الأمن واضح.",
-      quotePerson: "سارة المصري، مدير العمليات — مجموعة العربي",
+      quotePerson: "مدير العمليات — مجموعة العربي",
       services: ["جدار حماية Fortinet FortiGate", "حماية Sophos للأجهزة", "SD-WAN", "مراقبة SOC على مدار الساعة"],
     },
     {
@@ -197,7 +197,7 @@ const CASES = {
         { metric: "100%", label: "المكالمات مُسجَّلة لضمان الجودة" },
       ],
       quote: "حوّل مركز الاتصال خدمة عملائنا بشكل كامل. انتقلنا من الهواتف الشخصية إلى نظام احترافي في أقل من 3 أسابيع.",
-      quotePerson: "محمد فاروق، الرئيس التنفيذي — شركة النهضة للأسمنت",
+      quotePerson: "الرئيس التنفيذي — شركة النهضة للأسمنت",
       services: ["مركز اتصال Cisco", "تكامل CRM", "IVR (عربي + إنجليزي)", "لوحات أداء الوكلاء"],
     },
     {
@@ -217,7 +217,7 @@ const CASES = {
         { metric: "3 VLANs", label: "عزل طبي / موظفين / ضيوف" },
       ],
       quote: "يمكن للكوادر الطبية الآن الوصول إلى سجلات المرضى من أي مكان في المستشفى دون انقطاع. الكابلات المنظمة ونقاط Meraki كانت موثوقة تماماً لأكثر من عام.",
-      quotePerson: "د. هشام نور، مدير تقنية المعلومات — مستشفى دار الفؤاد",
+      quotePerson: "مدير تقنية المعلومات — مستشفى دار الفؤاد",
       services: ["كابلات منظمة (CAT6A)", "Cisco Meraki Wi-Fi", "تصميم VLAN الطبية", "مراقبة الشبكة"],
     },
     {

@@ -825,6 +825,123 @@ export const TOOLS: Record<ToolId, Tool> = {
     },
   },
 
+  "saudi-end-of-service-calculator": {
+    id: "saudi-end-of-service-calculator",
+    icon: "Wallet",
+    related: {
+      href: "/solutions/hr-crm",
+      en: "Fox HR — Saudi payroll, WPS and end-of-service for the whole team",
+      ar: "فوكس HR — رواتب السعودية وحماية الأجور ومكافأة نهاية الخدمة للفريق بالكامل",
+    },
+    product: { href: "/solutions/hr-crm", en: "See Fox HR", ar: "شاهد فوكس HR" },
+    advisory: {
+      en: "Calculated using Articles 84, 85, 86, 87 and 88 of the Saudi Labor Law. Per Article 86, written contracts may exclude variable commissions or sales percentages from the calculation wage. Use this to estimate settlements and accruals, and confirm contested cases against HRSD / Qiwa or with a licensed Saudi labor advisor.",
+      ar: "تُحسب النتيجة وفق المواد 84 و85 و86 و87 و88 من نظام العمل السعودي. ووفق المادة 86، يجوز الاتفاق كتابةً على استثناء العمولات المتغيرة أو النسب المئوية من المبيعات من الأجر المحتسب. استخدم الأداة للتقدير وتكوين المخصصات، وراجع الحالات الخلافية مع منصة قوى أو وزارة الموارد البشرية أو مستشار عمالي معتمد.",
+    },
+    en: {
+      name: "Saudi End-of-Service Calculator",
+      tagline: "Calculate end-of-service award under Saudi Labor Law Articles 84–88",
+      intro:
+        "End-of-service liability in Saudi Arabia follows fixed statutory bands and strict resignation rules that can cut an award to zero or cut it by two-thirds depending on service length and how the contract ended. This calculator implements Articles 84, 85, 87 and 88 of the Saudi Labor Law using calendar-accurate tenure and your last actual wage in SAR, so HR and finance teams can settle exits or build monthly balance-sheet provisions accurately.",
+      method: {
+        title: "How Saudi Labor Law calculates it",
+        body: [
+          "Under Article 84, an employee earns half a month's wage for each of the first five years of service and one full month's wage for each year after the fifth year. Fractions of a year are paid strictly pro rata using exact calendar anniversaries rather than only completed years.",
+          "The wage base is the employee's last actual monthly wage (basic salary plus fixed monthly allowances such as housing and transport), not basic pay alone. Under Article 86, variable commissions or sales percentages may be excluded only if both parties agreed in writing.",
+          "When the employee resigns voluntarily, Article 85 scales the Article 84 award down by service length: zero award for less than 2 consecutive years, one-third (1/3) for 2 to under 5 years, two-thirds (2/3) for 5 to under 10 years, and 100% once service reaches 10 years or more.",
+          "Article 87 preserves the full 100% award even on resignation in two protected cases: leaving due to force majeure beyond the employee's control, or a female employee ending her contract within 6 months of her marriage contract date or within 3 months of giving birth. Resignation under Article 81 (employer breach) also pays 100%, while dismissal for statutory cause under Article 80 pays zero.",
+          "Under Article 88, employers must settle the end-of-service award alongside unpaid wages and unused annual leave balance within one week if employment ended by termination or contract expiry, or within two weeks if the employee resigned.",
+        ],
+      },
+      faqs: [
+        {
+          q: "What is the formula for Saudi end-of-service under Article 84?",
+          a: "Half a month's last actual wage for each of the first 5 years of service, plus one full month's wage for each year beyond 5 years. Partial years are pro-rated across the exact days worked inside that year.",
+        },
+        {
+          q: "How much does an employee receive if they resign in Saudi Arabia?",
+          a: "Under Article 85, voluntary resignation pays nothing under 2 consecutive years, one-third (1/3) between 2 and 5 years, two-thirds (2/3) between 5 and 10 years, and the full 100% award after 10 years or more. Fixed-term contracts ending naturally or non-renewal at expiry pay 100% under Article 84.",
+        },
+        {
+          q: "Is housing or transport allowance included in the calculation wage?",
+          a: "Yes. Saudi Labor Law calculates the award on the last actual wage, which includes basic salary plus fixed contractual allowances (such as housing and transportation). Under Article 86, only variable commissions or sales percentages may be excluded by written agreement.",
+        },
+        {
+          q: "When does a resigning employee still get 100% of the award?",
+          a: "Under Article 87, a worker receives the full award if they leave due to force majeure, or if a female employee terminates her contract within 6 months of marriage or 3 months of childbirth. Leaving under Article 81 due to employer contract breach or reaching 10 years of service also pays 100%.",
+        },
+        {
+          q: "How quickly must the employer pay end-of-service settlement?",
+          a: "Under Article 88, final settlement—including the end-of-service award, unpaid salary, and accrued annual leave—must be paid within 1 week of the separation date on employer termination or contract expiry, and within 2 weeks when the employee resigns.",
+        },
+      ],
+    },
+    ar: {
+      name: "حاسبة مكافأة نهاية الخدمة السعودية",
+      tagline: "احسب مكافأة نهاية الخدمة وفق نظام العمل السعودي (المواد 84–88)",
+      intro:
+        "تخضع مكافأة نهاية الخدمة في المملكة العربية السعودية لشرائح نظامية واضحة ونسب استحقاق محددة عند الاستقالة قد تجعل المكافأة صفرًا أو الثلث أو الثلثين تبعًا لمدة الخدمة وسبب انتهاء العلاقة. وتطبّق هذه الحاسبة نصوص المواد 84 و85 و87 و88 من نظام العمل السعودي على أساس الأجر الفعلي الأخير بالريال وحساب السنوات والكسور بدقة تقويمية، لتساعد فرق الموارد البشرية والمالية في تصفية المستحقات وبناء المخصصات الشهرية.",
+      method: {
+        title: "كيف يُحتسب الاستحقاق في نظام العمل السعودي",
+        body: [
+          "وفق المادة 84، يستحق العامل أجر نصف شهر عن كل سنة من السنوات الخمس الأولى، وأجر شهر كامل عن كل سنة من السنوات التالية. ويستحق العامل مكافأة عن أجزاء السنة بنسبة ما قضاه منها في العمل دون إسقاط الكسور.",
+          "يُحسب الاستحقاق على أساس الأجر الفعلي الأخير (الراتب الأساسي مضافًا إليه البدلات الثابتة كبدل السكن والمواصلات)، وليس الراتب الأساسي وحده. ويجوز بموجب المادة 86 الاتفاق كتابةً على ألا تدخل العمولات المتغيرة أو النسب المئوية من المبيعات في أجر الاحتساب.",
+          "إذا انتهت العلاقة بسبب استقالة العامل، تطبّق المادة 85 نسب الاستحقاق التالية على مكافأة المادة 84: لا يستحق مكافأة إذا كانت الخدمة أقل من سنتين متتاليتين، ويستحق ثلث المكافأة (1/3) من سنتين إلى أقل من 5 سنوات، وثلثيها (2/3) من 5 إلى أقل من 10 سنوات، والمكافأة كاملة (100%) إذا بلغت الخدمة 10 سنوات فأكثر.",
+          "تستثني المادة 87 حالتين فتمنح فيهما المكافأة كاملة رغم الاستقالة: ترك العمل بسبب قوة قاهرة خارجة عن الإرادة، أو إنهاء العاملة عقدها خلال 6 أشهر من تاريخ عقد زواجها أو خلال 3 أشهر من تاريخ وضعها. كما يستحق العامل المكافأة كاملة عند ترك العمل وفق المادة 81 لإخلال صاحب العمل، بينما يسقط الاستحقاق عند الفسخ وفق المادة 80.",
+          "تُلزم المادة 88 صاحب العمل بدفع أجر العامل وتصفية جميع حقوقه ومكافأة نهاية الخدمة خلال أسبوع على الأكثر من تاريخ انتهاء العلاقة العمالية إذا كان الإنهاء من صاحب العمل أو لانتهاء مدة العقد، وخلال أسبوعين إذا ترك العامل العمل من تلقاء نفسه.",
+        ],
+      },
+      faqs: [
+        {
+          q: "ما معادلة حساب مكافأة نهاية الخدمة في السعودية وفق المادة 84؟",
+          a: "يُحتسب نصف راتب الشهر الفعلي الأخير عن كل سنة من أول خمس سنوات خدمة، ثم راتب شهر كامل عن كل سنة بعد الخمس سنوات، مع احتساب كسور السنة بالتناسب مع الأيام الفعلية.",
+        },
+        {
+          q: "كم يستحق الموظف عند الاستقالة في نظام العمل السعودي؟",
+          a: "بحسب المادة 85: أقل من سنتين خدمة متصلة لا يستحق مكافأة، ومن سنتين إلى أقل من 5 سنوات يستحق ثلث المكافأة (1/3)، ومن 5 إلى أقل من 10 سنوات يستحق ثلثي المكافأة (2/3)، ومن 10 سنوات فأكثر يستحق المكافأة كاملة (100%). أما انتهاء العقد محدد المدة دون تجديد أو الإنهاء من صاحب العمل فيستحق 100% وفق المادة 84.",
+        },
+        {
+          q: "هل يشمل الأجر المحتسب بدل السكن والمواصلات؟",
+          a: "نعم، تُحسب المكافأة على الأجر الفعلي الأخير الذي يشمل الراتب الأساسي والبدلات الثابتة المتفق عليها في العقد مثل السكن والنقل. وتسمح المادة 86 فقط باستثناء العمولات المتغيرة أو نسب المبيعات باتفاق مكتوب.",
+        },
+        {
+          q: "متى يستحق الموظف المستقيل كامل المكافأة رغم الاستقالة؟",
+          a: "وفق المادة 87 يستحق كامل المكافأة إذا كانت الاستقالة بسبب قوة قاهرة، أو إذا أنهت العاملة العقد خلال 6 أشهر من تاريخ عقد الزواج أو 3 أشهر من تاريخ الوضع، وكذلك عند الاستقالة لإخلال صاحب العمل وفق المادة 81 أو عند إتمام 10 سنوات خدمة.",
+        },
+        {
+          q: "متى يجب على صاحب العمل صرف مكافأة نهاية الخدمة؟",
+          a: "تنص المادة 88 على وجوب تصفية جميع الحقوق ودفع المكافأة والأجور المتبقية ورصيد الإجازات خلال أسبوع واحد إذا كان انتهاء العقد من صاحب العمل أو بانتهاء مدته، وخلال أسبوعين إذا كان الإنهاء من جانب العامل.",
+        },
+      ],
+    },
+    seo: {
+      en: {
+        title: "Saudi End-of-Service Calculator (Labor Law Art. 84–88) | Fox Systems",
+        description:
+          "Free Saudi End-of-Service Benefit calculator under HRSD Labor Law Articles 84–88: half month first 5 years, full month after, resignation tiers and Art. 87 exceptions.",
+        keywords:
+          "Saudi end of service calculator, KSA EOSB calculator, Saudi Labor Law Article 84, Article 85 resignation Saudi, Qiwa end of service calculator, HRSD gratuity calculator, حاسبة مكافأة نهاية الخدمة السعودية",
+        ogTitle: "Saudi End-of-Service Calculator (Labor Law Art. 84–88)",
+        ogDescription: "Accurate SAR gratuity calculation under Saudi Labor Law Articles 84, 85, 87 and 88.",
+        ogImage: `${ORIGIN}/tools/saudi-end-of-service-calculator-og.jpg`,
+        canonicalUrl: `${ORIGIN}/tools/saudi-end-of-service-calculator`,
+        language: "en",
+      },
+      ar: {
+        title: "حاسبة مكافأة نهاية الخدمة السعودية وفق نظام العمل | فوكس سيستمز",
+        description:
+          "حاسبة مجانية لمكافأة نهاية الخدمة السعودية وفق المواد 84 إلى 88 من نظام العمل: شرائح السنوات، نسب الاستقالة، واستثناءات المادة 87 بالريال السعودي.",
+        keywords:
+          "حاسبة مكافأة نهاية الخدمة السعودية, حساب نهاية الخدمة قوى, المادة 84 نظام العمل السعودي, المادة 85 الاستقالة, مكافأة نهاية الخدمة مكتب العمل, حساب مستحقات نهاية الخدمة السعودية",
+        ogTitle: "حاسبة مكافأة نهاية الخدمة السعودية وفق نظام العمل",
+        ogDescription: "حساب دقيق بالريال وفق المواد 84 و85 و87 و88 من نظام العمل السعودي دون تسجيل.",
+        ogImage: `${ORIGIN}/tools/saudi-end-of-service-calculator-og.jpg`,
+        canonicalUrl: `${ORIGIN}/ar/tools/saudi-end-of-service-calculator`,
+        language: "ar",
+      },
+    },
+  },
+
   "security-self-check": {
     id: "security-self-check",
     icon: "ShieldCheck",

@@ -12,6 +12,7 @@ export const TOOL_IDS = [
   "invoice-generator",
   "vat-calculator",
   "end-of-service-calculator",
+  "saudi-end-of-service-calculator",
   "security-self-check",
   "pest-control-job-costing",
   "field-force-roi",

@@ -42,6 +42,7 @@ const TOOLS = [
   ["depreciation-calculator", "Depreciation calculator", "حاسبة الإهلاك"],
   ["vat-calculator", "VAT and withholding calculator", "حاسبة القيمة المضافة والخصم تحت حساب الضريبة"],
   ["end-of-service-calculator", "End-of-service calculator", "حاسبة مكافأة نهاية الخدمة"],
+  ["saudi-end-of-service-calculator", "Saudi End-of-Service Calculator (Labor Law Articles 84–88)", "حاسبة مكافأة نهاية الخدمة السعودية وفق نظام العمل (المواد 84–88)"],
 ];
 
 function build(articles) {

@@ -1,0 +1,4621 @@
+# Fox Systems
+
+> Fox Systems (foxsystemstech.com) builds and runs business systems and provides IT services for companies in Egypt, Saudi Arabia and Kuwait. Trading since 2010, based in Cairo. Every product has an English and an Arabic version, a video tour and, for most, a self-service live demo that opens for three days without a sales call.
+
+> بالعربية: فوكس سيستمز شركة مقرها القاهرة تعمل منذ 2010، تبني وتشغّل أنظمة إدارة الأعمال وتقدّم خدمات تقنية المعلومات لشركات في مصر والسعودية والكويت. كل نظام له نسخة عربية وإنجليزية وجولة مصورة، ولمعظمها تجربة حقيقية تُفتح ثلاثة أيام دون التحدث إلى أحد.
+
+- Contact: +20 103 845 0546 (phone and WhatsApp) · support@foxsystemstech.com
+- Countries served: Egypt, Saudi Arabia, Kuwait, and the wider Gulf
+- Languages: English and Arabic throughout, right-to-left native
+
+## Products
+
+Each product page carries a video tour, screenshots, an FAQ and plans.
+
+- [Fox Finance — banking, lending and accounting](https://foxsystemstech.com/solutions/finance-crm): deposit accounts and teller, financing from application and credit check through collections and provisions, loan servicing, AML, a borrower and depositor portal, branches, portfolio and regulatory reports, double-entry accounting, receivables and payables, bank reconciliation, Egyptian ETA e-invoicing, expenses, fixed assets, budgets, VAT returns and an AI finance assistant.
+  - Arabic: https://foxsystemstech.com/ar/solutions/finance-crm — التمويل والإقراض والحسابات: حسابات الإيداع والصراف، ودورة التمويل من الطلب والتقييم إلى التحصيل والمخصصات، والامتثال، وبوابة العملاء، والفروع، والتقارير الرقابية، والقيد المزدوج، والفاتورة الإلكترونية المصرية، والضرائب.
+- [Fox HR — HR, attendance and payroll](https://foxsystemstech.com/solutions/hr-crm): payroll for Egypt, Saudi Arabia and Kuwait with dated legal rules, leave by law, fingerprint machines, documents, recruitment and performance.
+  - Arabic: https://foxsystemstech.com/ar/solutions/hr-crm — الموارد البشرية والحضور والمرتبات لمصر والسعودية والكويت، بقواعد قانونية مؤرخة، وإجازات بحسب القانون، وأجهزة البصمة، والتوظيف وتقييم الأداء.
+- [Fox Real Estate CRM](https://foxsystemstech.com/solutions/real-estate-crm): leads, properties, deals, instalment plans and commissions for brokers and developers.
+  - Arabic: https://foxsystemstech.com/ar/solutions/real-estate-crm — العملاء المحتملون والوحدات والصفقات وخطط الأقساط والعمولات للوسطاء والمطورين.
+- [Fox Medical CRM](https://foxsystemstech.com/solutions/medical-crm): GPS-verified visits, sample custody and orders for pharmaceutical field teams.
+  - Arabic: https://foxsystemstech.com/ar/solutions/medical-crm — زيارات موثّقة بالموقع، وعهدة العينات، والأوامر، لفرق المبيعات الدوائية الميدانية.
+- [Fox Pest Control CRM](https://foxsystemstech.com/solutions/pest-control-crm): scheduling, routes, service reports and QR-labelled bait stations.
+  - Arabic: https://foxsystemstech.com/ar/solutions/pest-control-crm — الجدولة والمسارات وتقارير الخدمة والأجهزة الموسومة بكود QR.
+
+## Free calculators
+
+- [Financing calculator: flat vs reducing rate and true APR](https://foxsystemstech.com/tools/financing-calculator) · Arabic: https://foxsystemstech.com/ar/tools/financing-calculator — حاسبة التمويل: الفائدة الثابتة مقابل المتناقصة
+- [Debt-burden ratio (DBR) calculator](https://foxsystemstech.com/tools/dbr-calculator) · Arabic: https://foxsystemstech.com/ar/tools/dbr-calculator — حاسبة نسبة عبء الدين
+- [Deposit and certificate interest calculator](https://foxsystemstech.com/tools/deposit-calculator) · Arabic: https://foxsystemstech.com/ar/tools/deposit-calculator — حاسبة فوائد الشهادات والودائع
+- [Depreciation calculator](https://foxsystemstech.com/tools/depreciation-calculator) · Arabic: https://foxsystemstech.com/ar/tools/depreciation-calculator — حاسبة الإهلاك
+- [VAT and withholding calculator](https://foxsystemstech.com/tools/vat-calculator) · Arabic: https://foxsystemstech.com/ar/tools/vat-calculator — حاسبة القيمة المضافة والخصم تحت حساب الضريبة
+- [End-of-service calculator](https://foxsystemstech.com/tools/end-of-service-calculator) · Arabic: https://foxsystemstech.com/ar/tools/end-of-service-calculator — حاسبة مكافأة نهاية الخدمة
+- [All tools](https://foxsystemstech.com/tools) · https://foxsystemstech.com/ar/tools
+
+## Guides and articles
+
+Every article exists in both languages. English index: https://foxsystemstech.com/articles · Arabic index: https://foxsystemstech.com/ar/articles
+
+- [ERP and Accounting Software in Egypt: Odoo vs SAP vs Local Packages vs Purpose-Built](https://foxsystemstech.com/articles/erp-accounting-software-egypt-comparison)
+  - برامج ERP والحسابات في مصر: أودو ولا SAP ولا برنامج محلي ولا نظام مخصص؟ — https://foxsystemstech.com/ar/articles/erp-accounting-software-egypt-comparison
+- [Where to Host a PBX or VoIP Server: What to Check Before You Order](https://foxsystemstech.com/articles/vps-hosting-voip-pbx-servers)
+  - أين تستضيف سيرفر السنترال أو الـ VoIP؟ ما يجب التأكد منه قبل الطلب — https://foxsystemstech.com/ar/articles/vps-hosting-voip-pbx-servers
+- [Flat vs Reducing Interest Rate: What a Financing Offer Really Costs](https://foxsystemstech.com/articles/flat-vs-reducing-interest-rate)
+  - الفائدة الثابتة أم المتناقصة: كم يكلّفك عرض التمويل فعلًا؟ — https://foxsystemstech.com/ar/articles/flat-vs-reducing-interest-rate
+- [ETA Tax Invoices in Egypt: Setup, Signing, Rejections](https://foxsystemstech.com/articles/eta-e-invoicing-egypt-guide)
+  - الفاتورة الإلكترونية في مصر ETA: التسجيل والتوقيع وأسباب الرفض — https://foxsystemstech.com/ar/articles/eta-e-invoicing-egypt-guide
+- [Loan Accounting Software for Lending Businesses](https://foxsystemstech.com/articles/loan-management-software-finance-companies)
+  - برنامج إدارة القروض لشركات التمويل: ما الذي تبحث عنه — https://foxsystemstech.com/ar/articles/loan-management-software-finance-companies
+- [Managing Property Instalments Without a Spreadsheet](https://foxsystemstech.com/articles/real-estate-installment-management)
+  - إدارة أقساط العقارات دون جداول إكسل — https://foxsystemstech.com/ar/articles/real-estate-installment-management
+- [Why Property Leads Go Cold, and How to Stop It](https://foxsystemstech.com/articles/real-estate-lead-response-time)
+  - لماذا يفتُر العملاء المحتملون في العقارات، وكيف توقف ذلك — https://foxsystemstech.com/ar/articles/real-estate-lead-response-time
+- [Scheduling Pest Control Rounds When Everything Changes](https://foxsystemstech.com/articles/pest-control-route-optimisation)
+  - جدولة خطوط سير مكافحة الآفات حين يتغيّر كل شيء — https://foxsystemstech.com/ar/articles/pest-control-route-optimisation
+- [QR-Coded Devices and the Evidence Problem in Pest Control](https://foxsystemstech.com/articles/pest-control-device-monitoring)
+  - أجهزة برموز QR ومشكلة الإثبات في مكافحة الآفات — https://foxsystemstech.com/ar/articles/pest-control-device-monitoring
+- [When a Visit Report Is Just a Claim](https://foxsystemstech.com/articles/pharma-visit-verification)
+  - حين يكون تقرير الزيارة مجرد ادّعاء — https://foxsystemstech.com/ar/articles/pharma-visit-verification
+- [Sample Accountability Is a Custody Problem, Not a Stock One](https://foxsystemstech.com/articles/pharma-sample-management)
+  - المحاسبة على العيّنات: مسألة عهدة لا مسألة مخزون — https://foxsystemstech.com/ar/articles/pharma-sample-management
+- [How to Choose Accounting Software for Your Shop](https://foxsystemstech.com/articles/shop-accounting-software)
+  - كيف تختار برنامج حسابات للمحلات — https://foxsystemstech.com/ar/articles/shop-accounting-software
+- [Cashier Software for Shops: Is a Free One Enough?](https://foxsystemstech.com/articles/shop-cashier-software)
+  - برنامج كاشير للمحلات: هل يكفي البرنامج المجاني؟ — https://foxsystemstech.com/ar/articles/shop-cashier-software
+- [CCTV Installation for Companies: How to Choose the Right System](https://foxsystemstech.com/articles/cctv-installation-for-companies)
+  - تركيب كاميرات مراقبة للشركات: كيف تختار النظام المناسب — https://foxsystemstech.com/ar/articles/cctv-installation-for-companies
+- [Warehouse and Inventory Software: What to Look For](https://foxsystemstech.com/articles/warehouse-inventory-software)
+  - برنامج مخازن: ما الذي تبحث عنه قبل أن تختار — https://foxsystemstech.com/ar/articles/warehouse-inventory-software
+- [Installment Sales Software for Shops: How to Choose One](https://foxsystemstech.com/articles/installment-sales-software)
+  - برنامج تقسيط للمحلات: كيف تختار نظام أقساط يحمي أموالك — https://foxsystemstech.com/ar/articles/installment-sales-software
+- [How to Calculate Social Insurance from Salary in Egypt](https://foxsystemstech.com/articles/social-insurance-calculation-egypt)
+  - حساب التأمينات الاجتماعية من الراتب في مصر — https://foxsystemstech.com/ar/articles/social-insurance-calculation-egypt
+- [How to Choose a Real Estate CRM in Egypt](https://foxsystemstech.com/articles/real-estate-crm-egypt)
+  - كيف تختار نظام CRM عقاري في مصر — https://foxsystemstech.com/ar/articles/real-estate-crm-egypt
+- [Pest Control Software: What Field Teams Actually Need](https://foxsystemstech.com/articles/pest-control-software-egypt)
+  - برنامج مكافحة الحشرات: ما تحتاجه فرق الخدمات الميدانية فعلًا — https://foxsystemstech.com/ar/articles/pest-control-software-egypt
+- [Medical CRM for Pharmaceutical Field Teams in Egypt](https://foxsystemstech.com/articles/medical-crm-pharma-egypt)
+  - نظام CRM طبي للفرق الميدانية في شركات الأدوية بمصر — https://foxsystemstech.com/ar/articles/medical-crm-pharma-egypt
+- [HR and Payroll Software for Egypt, Saudi Arabia and Kuwait](https://foxsystemstech.com/articles/hr-payroll-software-egypt-gulf)
+  - برنامج الموارد البشرية والرواتب لمصر والسعودية والكويت — https://foxsystemstech.com/ar/articles/hr-payroll-software-egypt-gulf
+- [Payroll in Saudi Arabia: Wage Protection, Mudad and GOSI](https://foxsystemstech.com/articles/saudi-payroll-wps-mudad)
+  - الرواتب في السعودية: حماية الأجور ومدد والتأمينات الاجتماعية — https://foxsystemstech.com/ar/articles/saudi-payroll-wps-mudad
+- [Medical Rep App: What Pharma Reps and Managers Need](https://foxsystemstech.com/articles/medical-rep-app)
+  - برنامج المندوب الطبي: ما يحتاجه المندوب ومدير المبيعات فعلًا — https://foxsystemstech.com/ar/articles/medical-rep-app
+- [E-detailing for Pharma Reps: A Practical Guide](https://foxsystemstech.com/articles/e-detailing-pharma)
+  - العرض الإلكتروني للمنتجات الطبية (e-detailing): دليل عملي للمندوبين — https://foxsystemstech.com/ar/articles/e-detailing-pharma
+- [Enterprise IT Infrastructure in 2026: AI-Native Foundations](https://foxsystemstech.com/articles/ai-infrastructure-2026)
+  - بنية تقنية المعلومات في 2026: أسس قائمة على الذكاء الاصطناعي — https://foxsystemstech.com/ar/articles/ai-infrastructure-2026
+- [Why 2026 is the Definitive Year for SMEs to Adopt Odoo ERP](https://foxsystemstech.com/articles/odoo-erp-sme-2026)
+  - لماذا 2026 هو عام Odoo ERP للشركات الصغيرة والمتوسطة — https://foxsystemstech.com/ar/articles/odoo-erp-sme-2026
+- [Cybersecurity in 2026: Protecting the Distributed Workforce](https://foxsystemstech.com/articles/cybersecurity-distributed-workforce-2026)
+  - الأمن السيبراني في عام 2026: حماية القوى العاملة الموزعة — https://foxsystemstech.com/ar/articles/cybersecurity-distributed-workforce-2026
+- [Understanding VoIP Technology: The Complete Guide](https://foxsystemstech.com/articles/voip-basics)
+  - فهم تقنية VoIP: الدليل الكامل — https://foxsystemstech.com/ar/articles/voip-basics
+- [Private Branch Exchange (PBX) Systems Explained](https://foxsystemstech.com/articles/pbx-systems)
+  - أنظمة PBX المشروحة: دليل شامل — https://foxsystemstech.com/ar/articles/pbx-systems
+- [Asterisk Server: Building Powerful Communication Systems](https://foxsystemstech.com/articles/asterisk-server)
+  - خادم Asterisk: بناء أنظمة اتصالات قوية — https://foxsystemstech.com/ar/articles/asterisk-server
+- [2025 Telecommunications Trends: What's Next?](https://foxsystemstech.com/articles/telecom-trends)
+  - اتجهات الاتصالات لعام 2025: ماذا بعد؟ — https://foxsystemstech.com/ar/articles/telecom-trends
+- [VoIP Security: Protecting Your Communications](https://foxsystemstech.com/articles/voip-security)
+  - أمان VoIP: حماية اتصالاتك — https://foxsystemstech.com/ar/articles/voip-security
+- [Implementing CRM Systems: A Step-by-Step Guide](https://foxsystemstech.com/articles/crm-implementation)
+  - تنفيذ أنظمة CRM: دليل خطوة بخطوة — https://foxsystemstech.com/ar/articles/crm-implementation
+- [Essential Cybersecurity Best Practices for Businesses](https://foxsystemstech.com/articles/cybersecurity-best-practices)
+  - أفضل ممارسات الأمن السيبراني الأساسية للشركات — https://foxsystemstech.com/ar/articles/cybersecurity-best-practices
+- [Building Robust Network Infrastructure](https://foxsystemstech.com/articles/network-infrastructure)
+  - بناء بنية تحتية قوية للشبكة — https://foxsystemstech.com/ar/articles/network-infrastructure
+- [Advanced Firewall Security Solutions](https://foxsystemstech.com/articles/firewall-security)
+  - حلول أمان جدار الحماية المتقدمة — https://foxsystemstech.com/ar/articles/firewall-security
+- [Cloud Infrastructure: Migrating Your Business](https://foxsystemstech.com/articles/cloud-infrastructure)
+  - البنية التحتية السحابية: ترحيل أعمالك — https://foxsystemstech.com/ar/articles/cloud-infrastructure
+- [2025 Website Design Trends & Best Practices](https://foxsystemstech.com/articles/website-design-trends)
+  - اتجهات تصميم المواقع لعام 2025 وأفضل الممارسات — https://foxsystemstech.com/ar/articles/website-design-trends
+- [Complete Guide to Domain and DNS Management](https://foxsystemstech.com/articles/domain-dns-management)
+  - الدليل الكامل لإدارة النطاق و DNS — https://foxsystemstech.com/ar/articles/domain-dns-management
+- [Choosing the Right IT Support Contract](https://foxsystemstech.com/articles/it-support-contracts)
+  - اختيار عقد دعم تكنولوجيا المعلومات المناسب — https://foxsystemstech.com/ar/articles/it-support-contracts
+- [Digital Transformation: Your Roadmap to Success](https://foxsystemstech.com/articles/digital-transformation)
+  - التحول الرقمي: خارطة الطريق للنجاح — https://foxsystemstech.com/ar/articles/digital-transformation
+- [Business Continuity Planning & Disaster Recovery](https://foxsystemstech.com/articles/business-continuity-planning)
+  - تخطيط استمرارية الأعمال والتعافي من الكوارث — https://foxsystemstech.com/ar/articles/business-continuity-planning
+
+## Feeds
+
+- English articles: https://foxsystemstech.com/rss.xml
+- Arabic articles: https://foxsystemstech.com/ar/rss.xml
+- Both languages: https://foxsystemstech.com/rss-all.xml
+- Sitemap: https://foxsystemstech.com/sitemap.xml
+- Everything in one file, articles in full: https://foxsystemstech.com/llms-full.txt
+
+## Company
+
+- [Services](https://foxsystemstech.com/services) · [Pricing](https://foxsystemstech.com/pricing) · [Case studies](https://foxsystemstech.com/case-studies) · [Book a walkthrough](https://foxsystemstech.com/book) · [Contact](https://foxsystemstech.com/contact)
+- Arabic: https://foxsystemstech.com/ar/services · https://foxsystemstech.com/ar/pricing · https://foxsystemstech.com/ar/contact
+
+
+---
+
+# Full article text
+
+Every article below exists in English and Arabic. The text is the same as the published page.
+
+## ERP and Accounting Software in Egypt: Odoo vs SAP vs Local Packages vs Purpose-Built
+
+- URL: https://foxsystemstech.com/articles/erp-accounting-software-egypt-comparison
+- Language: en · Published: 2026-11-29 · Category: Business Software
+- Summary: What separates them is not price - it is who owns tax compliance and how much of your process you give up
+
+The short version: an Egyptian company choosing business software is really picking between four things — Odoo, a global suite like SAP or Oracle, an Egyptian desktop package, or a system built for one industry. Cost is rarely what separates them. What separates them is how much of your way of working you have to abandon, and whether tax compliance is handled or sold to you later.
+
+
+### The four options, side by side
+
+
+| Option | How you pay | ETA e-invoicing | Arabic | Time to live | Who it fits
+
+| Odoo (open source) | Per user per month, plus a one-off implementation fee that is usually larger than the first year of licences | Not built in. Needs an Egyptian localisation module and someone to maintain it against ETA changes | Interface translated; report layouts and RTL often need work | 2 to 6 months depending on modules | Companies with a process worth modelling properly, and the patience for a real implementation
+
+| SAP, Oracle, Dynamics | Licence plus annual maintenance plus a partner project fee. The project is the big number | Available through a partner, priced as part of the project | Full, but configured by the partner | 6 to 18 months | Large groups, multi-country consolidation, audited reporting obligations
+
+| Egyptian desktop package | One-off licence per machine, optional annual support | Usually added, quality varies sharply between vendors | Native, and the reports look the way an Egyptian accountant expects | Days | A single shop or office that needs books and invoices and nothing else
+
+| Purpose-built for one industry | Project fee, or monthly per company rather than per seat | Built in where the industry needs it | Native both ways, because it was written bilingual | Weeks | A business whose core work is the thing the system is about: lending, property, field visits, service rounds
+
+
+
+
+### Where each one actually breaks
+
+Odoo is good software and we implement it. The honest warning is that Odoo is a framework as much as a product. Everything you want that is specific to Egypt — the tax invoice format, withholding, the way social insurance is calculated, a payroll that survives a labour-law change — arrives as a module somebody has to own. If nobody owns it, you discover that the year the rules change.
+
+The global suites rarely fail technically. They fail on effort. The configuration work assumes a company with a process-owner for each area and someone whose job is the system. A 40-person company does not have those people, so the project either stalls or quietly shrinks into an expensive accounting package.
+
+An Egyptian desktop package is the right answer far more often than vendors admit. If you have one branch, one till and an accountant, you do not need a platform. The limit appears at the second branch, or the first time you want the same number visible to the owner and the accountant at the same moment, or when the file lives on one machine that someone turns off.
+
+Purpose-built systems — our own among them — have the opposite risk. They fit the core of the business tightly and have less room at the edges. If your business is a pharmacy chain and a construction contractor and a car showroom under one tax card, a system built for one of those is the wrong shape.
+
+
+### The question that decides it
+
+Not budget. Ask instead: what is the one thing this company does that, if the software gets it wrong, nothing else matters?
+
+
+
+- Lending — the loan lifecycle, provisions, and a ledger that agrees with the portfolio.
+
+
+- Property — instalment plans, collections and commission.
+
+
+- Pharmaceutical field work — whether a visit genuinely happened.
+
+
+- Service rounds — routes, technicians and evidence of attendance.
+
+
+- None of the above, and you mainly need clean books — then you want accounting software, not an ERP, and you should buy the cheapest one that handles ETA properly.
+
+
+
+If that core thing is specific, a system built around it beats a general platform configured towards it, and it goes live in weeks instead of months. If the core thing is ordinary, the general platform wins on flexibility and you should not pay for bespoke.
+
+
+### Three things to settle before you sign anything
+
+Who owns ETA compliance? Get it in writing. Egyptian e-invoicing rules change, and "the module supports it" is not the same as "we update it when ETA changes the format, at no extra cost." We wrote a separate guide to ETA invoices covering signing, rejections and the parts that catch people out.
+
+What happens to your data if you leave? Ask for an export of your own database, in a readable format, as a contract term. A vendor who hesitates is telling you something.
+
+Who answers the phone in month fourteen? Implementation gets attention because it is being sold. Support in the second year is where most of these choices are actually won or lost. Ask for the response time, in hours, written down.
+
+
+### What we do
+
+Both ends of this. We implement Odoo for companies that need a general platform, and we build and run five systems of our own for industries where the core process is the whole business — finance and lending, HR and payroll, real estate, pharmaceutical field teams and pest control. Each has a live demo you can open for three days without talking to anyone.
+
+Tell us what your company does and how many people would use it, and we will say which of the four options above fits — including when the answer is the cheap desktop package.
+
+## برامج ERP والحسابات في مصر: أودو ولا SAP ولا برنامج محلي ولا نظام مخصص؟
+
+- URL: https://foxsystemstech.com/ar/articles/erp-accounting-software-egypt-comparison
+- Language: ar · Published: 2026-11-29 · Category: برامج الشركات
+- Summary: الفارق ليس السعر، بل من يتحمل الالتزام الضريبي وكم ستتخلى عن طريقة عملك
+
+باختصار: الشركة المصرية التي تختار برنامجًا لإدارة أعمالها تختار في الحقيقة بين أربعة أشياء: أودو، أو منظومة عالمية مثل SAP وOracle، أو برنامج مصري يعمل على الأجهزة، أو نظام مبني لقطاع واحد بعينه. والسعر نادرًا ما يكون هو الفارق. الفارق الحقيقي هو كم من طريقة عملك ستتخلى عنها، وهل الالتزام الضريبي مُنفَّذ أصلًا أم سيُباع لك لاحقًا.
+
+
+### الخيارات الأربعة في جدول واحد
+
+
+| الخيار | طريقة الدفع | الفاتورة الإلكترونية | العربية | مدة التشغيل | لمن يصلح
+
+| أودو (مفتوح المصدر) | رسم شهري لكل مستخدم، زائد أجر تنفيذ لمرة واحدة يكون عادةً أكبر من اشتراك السنة الأولى كلها | غير مدمجة. تحتاج موديول توطين مصري وجهة تتابعه مع كل تغيير من مصلحة الضرائب | الواجهة مترجمة، أما تنسيق التقارير والاتجاه من اليمين فيحتاج عملًا غالبًا | من شهرين إلى ستة أشهر حسب الموديولات | شركة لديها طريقة عمل تستحق النمذجة، وصبر على تنفيذ حقيقي
+
+| SAP وOracle وDynamics | ترخيص زائد صيانة سنوية زائد مشروع تنفيذ عند شريك معتمد، والمشروع هو الرقم الكبير | متاحة عبر الشريك وتُسعَّر داخل المشروع | كاملة، لكن يضبطها الشريك | من ستة إلى ثمانية عشر شهرًا | المجموعات الكبيرة، والتجميع بين أكثر من دولة، والالتزامات الرقابية
+
+| برنامج مصري على الأجهزة | ترخيص لمرة واحدة لكل جهاز، ودعم سنوي اختياري | تُضاف عادةً، لكن المستوى يتفاوت بشدة بين المزودين | أصلية، والتقارير تخرج بالشكل الذي يتوقعه المحاسب المصري | أيام | محل أو مكتب واحد يحتاج دفاتر وفواتير ولا شيء غير ذلك
+
+| نظام مبني لقطاع واحد | أجر مشروع، أو اشتراك شهري للشركة كلها لا لكل مستخدم | مدمجة حيث يحتاجها القطاع | أصلية في الاتجاهين، لأنه كُتب بلغتين من البداية | أسابيع | شركة جوهر عملها هو نفسه موضوع النظام: تمويل، عقارات، زيارات ميدانية، جولات خدمة
+
+
+
+
+### أين ينكسر كل خيار فعلًا
+
+أودو برنامج جيد، ونحن ننفّذه. والتحذير الأمين هو أن أودو إطار عمل بقدر ما هو منتج. كل ما يخص مصر تحديدًا — شكل الفاتورة الضريبية، والخصم تحت حساب الضريبة، وحساب التأمينات، ومرتبات تصمد أمام تعديل في قانون العمل — يأتي كموديول لا بد أن تتبناه جهة ما. وإن لم يتبناه أحد، تكتشف ذلك في السنة التي تتغير فيها القواعد.
+
+المنظومات العالمية نادرًا ما تفشل تقنيًا، بل تفشل على الجهد المطلوب. فضبطها يفترض شركة فيها مسؤول لكل عملية، وشخص وظيفته هي النظام نفسه. شركة من أربعين فردًا لا تملك هؤلاء، فيتعطل المشروع أو يتقلص بهدوء إلى برنامج حسابات باهظ الثمن.
+
+البرنامج المصري على الأجهزة هو الجواب الصحيح أكثر مما يعترف به البائعون. لو عندك فرع واحد وكاشير واحد ومحاسب، فأنت لا تحتاج منصة. والحد يظهر عند الفرع الثاني، أو أول مرة تريد أن يرى المالك والمحاسب الرقم نفسه في اللحظة نفسها، أو حين يصبح الملف على جهاز واحد يطفئه أحدهم.
+
+الأنظمة المبنية لقطاع واحد — وأنظمتنا منها — خطرها معاكس: تناسب جوهر العمل بإحكام، ومساحتها في الأطراف أقل. فإن كان نشاطك سلسلة صيدليات ومقاولات ومعرض سيارات تحت بطاقة ضريبية واحدة، فنظام مبني لأحدها شكلٌ خاطئ لك.
+
+
+### السؤال الذي يحسم الاختيار
+
+ليس الميزانية. اسأل بدلًا منها: ما الشيء الواحد الذي تفعله هذه الشركة، وإذا أخطأ فيه البرنامج لم يَعُد لأي شيء آخر قيمة؟
+
+
+
+- التمويل: دورة القرض، والمخصصات، ودفتر يتفق مع المحفظة.
+
+
+- العقارات: خطط الأقساط، والتحصيل، والعمولات.
+
+
+- العمل الميداني الدوائي: هل حدثت الزيارة فعلًا أم لا.
+
+
+- جولات الخدمة: المسارات، والفنيون، وإثبات الحضور.
+
+
+- لا شيء من هذا، وإنما تحتاج دفاتر نظيفة: إذن أنت تريد برنامج حسابات لا ERP، واشترِ الأرخص الذي ينفّذ الفاتورة الإلكترونية بإحكام.
+
+
+
+إن كان هذا الجوهر خاصًا، فنظام مبني حوله يتقدم على منصة عامة مضبوطة باتجاهه، ويعمل في أسابيع لا أشهر. وإن كان الجوهر عاديًا، فالمنصة العامة تكسب على المرونة ولا ينبغي أن تدفع في نظام مخصص.
+
+
+### ثلاثة أمور اتفق عليها قبل أي توقيع
+
+من يتحمل مسؤولية الفاتورة الإلكترونية؟ اطلبها مكتوبة. قواعد الفاتورة في مصر تتغير، و"الموديول يدعمها" ليست مثل "نحدّثه عند كل تغيير من المصلحة بلا تكلفة إضافية". وقد كتبنا دليلًا منفصلًا للفاتورة الإلكترونية يشرح التوقيع والرفض والتفاصيل التي يسقط فيها الناس.
+
+ماذا يحدث لبياناتك إن رحلت؟ اطلب نسخة من قاعدة بياناتك أنت، بصيغة مقروءة، كشرط في العقد. والمزود الذي يتردد في هذا يقول لك شيئًا.
+
+من يرد على الهاتف في الشهر الرابع عشر؟ التنفيذ يأخذ الاهتمام لأنه مرحلة البيع. أما الدعم في السنة الثانية فهو الموضع الذي يُكسب فيه هذا القرار أو يُخسر. اطلب زمن الاستجابة بالساعات، مكتوبًا.
+
+
+### ماذا نفعل نحن
+
+الطرفين. ننفّذ أودو للشركات التي تحتاج منصة عامة، ونبني ونشغّل خمسة أنظمة من عندنا لقطاعات يكون فيها جوهر العملية هو العمل كله: التمويل والحسابات، والموارد البشرية والمرتبات، والعقارات، والفرق الطبية الميدانية، ومكافحة الحشرات. ولكل واحد منها تجربة حقيقية تفتحها ثلاثة أيام دون أن تتكلم مع أحد.
+
+اخبرنا بنشاط شركتك وعدد من سيستخدمه، ونقول لك أي الخيارات الأربعة أعلاه يناسبك — حتى لو كان الجواب هو البرنامج المحلي الرخيص.
+
+## Where to Host a PBX or VoIP Server: What to Check Before You Order
+
+- URL: https://foxsystemstech.com/articles/vps-hosting-voip-pbx-servers
+- Language: en · Published: 2026-11-21 · Category: Infrastructure
+- Summary: Bandwidth, clock speed, the console you need at 2 am, and the billing terms to settle first
+
+### Voice is not a web workload
+
+Most people pick a server for a PBX the way they pick one for a website: count the cores, count the gigabytes, take the cheapest. Then they spend three weeks chasing one-way audio. A phone system fails differently from a web app, so it should be specified differently.
+
+
+### Start with the bandwidth
+
+One G.711 call needs about 85-90 kbps in each direction once IP, UDP and RTP headers sit on top of the 64 kbps payload. So:
+
+
+
+- 10 concurrent calls: roughly 0.9 Mbps up and down
+
+
+- 50 concurrent calls: roughly 4.5 Mbps each way
+
+
+- 100 concurrent calls: roughly 9 Mbps each way
+
+
+
+Those numbers are small. What matters is that they have to be steady — fifty packets a second per call, with nothing pausing to think. A gigabit port on an oversubscribed host serves voice worse than a clean 100 Mbps port.
+
+
+### Clock speed beats core count
+
+Media handling is single-threaded per call, so a 3.8 GHz processor with four cores carries more concurrent calls than a 2.1 GHz processor with sixteen. Read the plan for the actual processor model, then check its single-thread performance.
+
+Two cases behave very differently. Pass-through calls, where the codec matches on both legs and nothing is being recorded, cost almost nothing — a modest VPS handles hundreds. Transcoding is the wall: convert G.711 to G.729 on every leg and the same machine manages a fraction of that. Recording and call-detail writes are disk load rather than CPU, which NVMe solves.
+
+
+### Measure the route, not the brochure
+
+Before paying anyone, ping and traceroute from your own connection to the location you intend to use, and look for jitter under 30 ms, packet loss under 1%, and a one-way trip under 150 ms. A provider that publishes a test IP per location is inviting that check, which tells you something in itself.
+
+Then put the server near whichever end is less flexible — your agents or your carriers. For a team in Egypt or the Gulf terminating to Europe or the United States, a European location is usually the better compromise than either coast.
+
+
+### Root access, and a way back in
+
+You will need root: kernel network tuning, media proxies, firewall rules and NAT handling are not possible behind a managed control panel. You will also, eventually, lock yourself out — everyone who has tightened a firewall on a SIP server late at night has done it. What saves the night is out-of-band access: IPMI on a dedicated server, an emergency VNC console on a VPS. Confirm it exists, and that you can reinstall the operating system from it, before you need it.
+
+
+### Billing, and the part people skip
+
+Card payment is the default and for most buyers that is the end of the matter. Two things are worth settling before you order. The first is whether the host accepts cards issued by your own bank — cards issued in Egypt and parts of the Gulf are declined by overseas providers more often than anyone admits, and finding that out at checkout wastes a day.
+
+The second is when renewal invoices go out, and it matters more than it sounds. A host that raises the renewal ten days before the due date leaves you room to settle it without the server switching off underneath a live phone system. One that bills on the day does not. Ask what the grace period is on a late payment too — that is the difference between a slow bank transfer and a dead PBX at nine in the morning.
+
+
+### What we use
+
+Our own servers sit with PhantomVPS: NVMe and bare-metal machines, full root, IPMI on dedicated and VNC on VPS, delivery usually within minutes, and renewal invoices ten days ahead of the due date. Plans start at $7.99 a month, and every plan states its processor, network port and location before you order — which is exactly the information this article says to look for.
+
+
+### If you would rather not do any of this
+
+We size, deploy and maintain PBX and call-centre servers as part of our call-centre and VoIP work, including the firewall and the monitoring around them. Tell us the number of concurrent calls and where your people sit, and the specification follows from that.
+
+## أين تستضيف سيرفر السنترال أو الـ VoIP؟ ما يجب التأكد منه قبل الطلب
+
+- URL: https://foxsystemstech.com/ar/articles/vps-hosting-voip-pbx-servers
+- Language: ar · Published: 2026-11-21 · Category: البنية التحتية
+- Summary: الباندويدث، وسرعة المعالج، والكونسول الذي ستحتاجه في الثانية صباحًا، وشروط الفاتورة
+
+### الصوت ليس مثل الموقع
+
+معظم الناس يختارون سيرفر السنترال كما يختارون سيرفر موقع: عدد الأنوية، حجم الرام، والأرخص سعرًا. ثم يقضون ثلاثة أسابيع في مطاردة مشكلة الصوت في اتجاه واحد. السنترال يفشل بطريقة مختلفة عن الموقع، فيجب أن تُحدَّد مواصفاته بطريقة مختلفة.
+
+
+### ابدأ من الباندويدث
+
+المكالمة الواحدة بكودك G.711 تحتاج حوالي 85-90 كيلوبت/ث في كل اتجاه بعد إضافة ترويسات IP وUDP وRTP على الـ 64 كيلوبت الأساسية. أي:
+
+
+
+- 10 مكالمات متزامنة: حوالي 0.9 ميجابت/ث صعودًا ونزولًا
+
+
+- 50 مكالمة متزامنة: حوالي 4.5 ميجابت/ث في كل اتجاه
+
+
+- 100 مكالمة متزامنة: حوالي 9 ميجابت/ث في كل اتجاه
+
+
+
+أرقام صغيرة، والمهم أن تكون ثابتة: خمسون حزمة في الثانية لكل مكالمة بلا تردد. بورت جيجابت على سيرفر مزدحم يخدم الصوت أسوأ من بورت 100 ميجابت نظيف.
+
+
+### سرعة المعالج أهم من عدد الأنوية
+
+معالجة الصوت تعمل على نواة واحدة لكل مكالمة، لذلك معالج بسرعة 3.8 جيجاهرتز بأربع أنوية يحمل مكالمات متزامنة أكثر من معالج 2.1 جيجاهرتز بستة عشر نواة. اقرأ موديل المعالج نفسه في الخطة، ثم راجع أداء النواة الواحدة له.
+
+هناك حالتان مختلفتان تمامًا. المكالمات التي تمر كما هي — نفس الكودك على الطرفين وبدون تسجيل — تكاد لا تستهلك شيئًا، وسيرفر متوسط يحمل المئات منها. أما التحويل بين الكودكات فهو الحد الفاصل: تحويل G.711 إلى G.729 على كل مكالمة يخفض الطاقة إلى جزء صغير. التسجيل وكتابة تفاصيل المكالمات حمل على القرص لا على المعالج، وNVMe يحل ذلك.
+
+
+### قِس المسار بنفسك
+
+قبل الدفع لأي مزوّد، اعمل ping وtraceroute من خطك إلى الموقع الذي تنوي استخدامه، وابحث عن jitter أقل من 30 ملّي ثانية، وفقد حزم أقل من 1%، وزمن اتجاه واحد أقل من 150 ملّي ثانية. المزوّد الذي ينشر IP للاختبار في كل موقع يدعوك إلى هذا القياس، وهذا في ذاته مؤشر.
+
+ثم ضع السيرفر قريبًا من الطرف الأقل مرونة: فريقك أو شبكات التوصيل. لفريق في مصر أو الخليج يتعامل مع أوروبا أو أمريكا، الموقع الأوروبي عادةً حل وسط أفضل من أي من الساحلين.
+
+
+### صلاحية root ومنفذ للعودة
+
+ستحتاج صلاحية root: ضبط الشبكة على مستوى النواة، وبروكسي الوسائط، وقواعد الفايروول، ومعالجة NAT — لا شيء من ذلك ممكن خلف لوحة تحكم مُدارة. وستغلق على نفسك الوصول في وقت ما؛ كل من ضبط فايروول على سيرفر SIP ليلًا فعلها. ما ينجّي الليلة هو وصول خارج النطاق: IPMI على السيرفر المخصص، وكونسول VNC للطوارئ على الـ VPS. تأكد من وجوده وأنك تستطيع إعادة تثبيت النظام منه، قبل أن تحتاجه.
+
+
+### الفاتورة والجزء الذي يتجاهله الناس
+
+الدفع بالكارت هو الأساس ويكفي معظم الناس. لكن هناك أمران يستحقان الاتفاق عليهما قبل الطلب. الأول: هل يقبل المزوّد الكروت الصادرة من بنكك؟ الكروت الصادرة من مصر وبعض دول الخليج تُرفض من المزوّدين في الخارج أكثر مما يُقال، ومعرفة ذلك عند الدفع تضيّع يومًا كاملًا.
+
+والثاني: متى تُصدر فواتير التجديد، وهو أهم مما يبدو. المزوّد الذي يُصدر فاتورة التجديد قبل عشرة أيام من الاستحقاق يترك لك وقتًا لسدادها دون أن يتوقف السيرفر تحت سنترال شغّال. والذي يطالب في يوم الاستحقاق لا يفعل. واسأل كذلك عن مدة السماح بعد التأخير — هي الفرق بين تحويل بنكي بطيء وسنترال متوقف في التاسعة صباحًا.
+
+
+### ما نستخدمه نحن
+
+سيرفراتنا عند PhantomVPS: أجهزة NVMe وبير ميتال، صلاحية root كاملة، IPMI على المخصص وVNC على الـ VPS، والتسليم عادةً في دقائق، وفواتير التجديد تُصدر قبل عشرة أيام من الاستحقاق. الخطط تبدأ من 7.99 دولار شهريًا، وكل خطة تذكر معالجها وبورت الشبكة والموقع قبل الطلب — وهي بالضبط المعلومات التي يطلب هذا المقال البحث عنها.
+
+
+### إذا لم ترغب في عمل كل هذا
+
+نحدد المواصفات وننفّذ ونصين سيرفرات السنترال والكول سنتر ضمن أعمال الكول سنتر والـ VoIP عندنا، مع الفايروول والمراقبة حولها. أخبرنا بعدد المكالمات المتزامنة وأين يجلس فريقك، وتخرج المواصفة من ذلك.
+
+## Flat vs Reducing Interest Rate: What a Financing Offer Really Costs
+
+- URL: https://foxsystemstech.com/articles/flat-vs-reducing-interest-rate
+- Language: en · Published: 2026-09-29 · Category: Finance
+- Summary: Why 20% flat and 20% reducing are very different prices, with a worked example
+
+### The same number, two different prices
+
+Car, personal and SME financing in Egypt and the Gulf is often quoted as a flat rate. A flat rate charges profit on the original amount for the whole term, even though you repay part of that amount every month. A reducing-balance rate charges profit only on what you still owe. The quoted percentage can be the same; the cost is not.
+
+
+### A worked example
+
+Take 200,000 over 36 months at 20% a year, with a 1.5% admin fee taken at disbursement:
+
+
+
+- Flat 20%: the profit is 200,000 × 20% × 3 years = 120,000. The installment is (200,000 + 120,000) ÷ 36 = 8,888.89 a month.
+
+
+- Reducing 20%: the installment is 7,432.72 a month, and the total profit is about 67,600.
+
+
+
+Counting the admin fee, the flat offer's true annual rate (APR) is about 34.8% — close to double the 20% on the offer. Murabaha pricing works like flat in the numbers: the profit is fixed up front and spread evenly.
+
+
+### How to compare two offers
+
+
+
+- Ask whether the rate is flat, reducing or murabaha. It changes the cost more than any other term.
+
+
+- Ask for every fee taken at disbursement: admin fee, insurance, stamp duty.
+
+
+- Compare the APR, not the quoted rate. Our free financing calculator gives it for both methods, fees included.
+
+
+- Check what early settlement costs: with flat pricing, is the unearned profit waived, and is there a fee?
+
+
+
+
+### Can you afford it?
+
+Lenders cap the share of your income that may go to installments. The debt-burden ratio calculator shows your ratio today and the largest amount you can finance at a given rate and term.
+
+
+### For finance companies
+
+Fox Finance handles flat, reducing-balance and murabaha products, shows the schedule before approval, and quotes early settlement with future profit waived — all on the same ledger as the accounts. You can try it in the live demo.
+
+## الفائدة الثابتة أم المتناقصة: كم يكلّفك عرض التمويل فعلًا؟
+
+- URL: https://foxsystemstech.com/ar/articles/flat-vs-reducing-interest-rate
+- Language: ar · Published: 2026-09-29 · Category: التمويل
+- Summary: لماذا يختلف سعر 20% ثابتة عن 20% متناقصة كثيرًا، مع مثال محسوب
+
+### الرقم نفسه وسعران مختلفان
+
+كثيرًا ما يُعرض تمويل السيارات والتمويل الشخصي وتمويل المشروعات في مصر والخليج بعائد ثابت. والعائد الثابت يُحسب على المبلغ الأصلي طوال المدة، رغم أنك تسدد جزءًا منه كل شهر. أما العائد المتناقص فيُحسب على ما تبقى عليك فقط. وقد تكون النسبة المعلنة واحدة، لكن التكلفة ليست كذلك.
+
+
+### مثال محسوب
+
+لنفترض 200,000 على 36 شهرًا بعائد 20% سنويًا، مع مصاريف إدارية 1.5% تُخصم عند الصرف:
+
+
+
+- 20% ثابتة: العائد = 200,000 × 20% × 3 سنوات = 120,000، والقسط = (200,000 + 120,000) ÷ 36 = 8,888.89 شهريًا.
+
+
+- 20% متناقصة: القسط 7,432.72 شهريًا، وإجمالي العائد نحو 67,600.
+
+
+
+وباحتساب المصاريف الإدارية، يبلغ معدل التكلفة السنوي الحقيقي للعرض الثابت نحو 34.8%، أي قرابة ضعف نسبة 20% المعلنة. والمرابحة تعمل في الأرقام كالعائد الثابت: يُحدد الربح مسبقًا ويُوزَّع بالتساوي.
+
+
+### كيف تقارن بين عرضين
+
+
+
+- اسأل: هل العائد ثابت أم متناقص أم مرابحة؟ فهذا يغيّر التكلفة أكثر من أي بند آخر.
+
+
+- اسأل عن كل ما يُخصم عند الصرف: المصاريف الإدارية والتأمين والدمغة.
+
+
+- قارن معدل التكلفة الحقيقي لا النسبة المعلنة، وتحسبه لك حاسبة التمويل المجانية بالطريقتين شاملًا المصاريف.
+
+
+- اعرف تكلفة السداد المعجل: في العائد الثابت، هل يُعفى العائد غير المستحق؟ وهل توجد رسوم؟
+
+
+
+
+### هل تقدر على القسط؟
+
+تضع الجهات المموّلة حدًا لما يذهب من دخلك إلى الأقساط، وتعرض حاسبة نسبة عبء الدين نسبتك الحالية وأكبر مبلغ يمكنك تمويله بعائد ومدة معينين.
+
+
+### لشركات التمويل
+
+يدير فوكس للتمويل منتجات العائد الثابت والمتناقص والمرابحة، ويعرض الجدول قبل الاعتماد، ويحسب السداد المعجل مع الإعفاء من العائد المستقبلي، وكل ذلك على دفتر الأستاذ نفسه مع الحسابات. ويمكنك تجربته في النسخة التجريبية الحية.
+
+## ETA Tax Invoices in Egypt: Setup, Signing, Rejections
+
+- URL: https://foxsystemstech.com/articles/eta-e-invoicing-egypt-guide
+- Language: en · Published: 2026-09-29 · Category: Finance
+- Summary: What the Egyptian Tax Authority (ETA) needs on every e-invoice, how signing works, why documents get rejected, and how to connect your system
+
+### What e-invoicing means in Egypt
+
+Under the Egyptian Tax Authority's (ETA) e-invoicing system, a registered company does not just issue an invoice to its customer: it submits the invoice to ETA as a structured electronic document, signed with the company's e-seal, and ETA validates it. Each accepted document gets a unique ID and a public link, and your customer can see the same document you submitted.
+
+
+### What you need before the first invoice
+
+
+
+- Registration on the ETA portal, with your tax registration number and activity code.
+
+
+- An ERP system registered on the portal, which gives you the API client ID and secret your accounting system uses to connect.
+
+
+- Item codes for what you sell: GS1 codes for goods that carry them, or EGS codes you register for your own items and services.
+
+
+- An e-seal on a USB token from an approved provider, used to sign each document.
+
+
+- Structured addresses for your branches and your business customers, and the customer's tax number (or national ID for larger invoices to individuals).
+
+
+
+
+### How a document is signed
+
+The system turns the invoice into ETA's canonical text form and signs it with the e-seal (a CAdES-BES signature). Because the token is a physical device, signing happens on the computer it is plugged into. Cloud systems solve this with a small signing agent on that computer: it collects the documents waiting for a signature, signs them locally and sends back only the signature.
+
+
+### Common reasons ETA rejects a document
+
+
+
+- An item without a valid code, or a code not registered to your company.
+
+
+- A business customer without a valid tax registration number or address.
+
+
+- Totals that do not add up line by line, often from rounding or discounts.
+
+
+- A document issued too long before it is submitted; send invoices as they are posted.
+
+
+- A credit note that does not reference the original invoice's ETA ID.
+
+
+
+
+### Start on pre-production
+
+ETA provides a pre-production (testing) environment. Connect and send test documents there first, fix what it rejects, and switch to production once your integration is approved.
+
+
+### How Fox Finance handles it
+
+Fox Finance checks each posted invoice and credit note against ETA's rules before sending, builds and signs the document through the Fox signer agent in your office, submits it, and shows on the invoice whether ETA marked it valid, with the reasons if not. We set up the connection with you on pre-production first.
+
+## الفاتورة الإلكترونية في مصر ETA: التسجيل والتوقيع وأسباب الرفض
+
+- URL: https://foxsystemstech.com/ar/articles/eta-e-invoicing-egypt-guide
+- Language: ar · Published: 2026-09-29 · Category: التمويل
+- Summary: ما تحتاجه مصلحة الضرائب من كل فاتورة، وكيف يتم التوقيع، وكيف تربط نظامك
+
+### ماذا تعني الفاتورة الإلكترونية في مصر
+
+في منظومة الفاتورة الإلكترونية لدى مصلحة الضرائب المصرية، لا تكتفي الشركة المسجلة بإصدار الفاتورة لعميلها، بل ترسلها إلى المصلحة مستندًا إلكترونيًا منظمًا موقّعًا بالختم الإلكتروني للشركة، فتتحقق منه المصلحة. ويحصل كل مستند مقبول على رقم فريد ورابط عام، ويرى العميل المستند نفسه الذي أرسلته.
+
+
+### ما تحتاجه قبل أول فاتورة
+
+
+
+- التسجيل على بوابة المنظومة برقم التسجيل الضريبي وكود النشاط.
+
+
+- تسجيل نظام ERP على البوابة، وهو ما يعطيك معرّف النظام والرمز السري اللذين يستخدمهما برنامج الحسابات للربط.
+
+
+- أكواد الأصناف لما تبيعه: أكواد GS1 للسلع التي تحملها، أو أكواد EGS تسجلها لأصنافك وخدماتك.
+
+
+- ختم إلكتروني على وحدة USB من جهة معتمدة، يُوقَّع به كل مستند.
+
+
+- عناوين منظمة لفروعك وللعملاء من الشركات، والرقم الضريبي للعميل (أو الرقم القومي للفواتير الأكبر للأفراد).
+
+
+
+
+### كيف يُوقَّع المستند
+
+يحوّل النظام الفاتورة إلى الصيغة النصية المعتمدة لدى المصلحة ويوقّعها بالختم الإلكتروني (توقيع CAdES-BES). ولأن الوحدة جهاز مادي، يتم التوقيع على الجهاز المتصل بها. وتحل الأنظمة السحابية ذلك بوكيل توقيع صغير على هذا الجهاز: يستلم المستندات المنتظرة للتوقيع، ويوقّعها محليًا، ولا يعيد إلا التوقيع.
+
+
+### أسباب شائعة لرفض المستند
+
+
+
+- صنف بلا كود صحيح، أو كود غير مسجل باسم شركتك.
+
+
+- عميل من الشركات بلا رقم تسجيل ضريبي أو عنوان صحيح.
+
+
+- إجماليات لا تتطابق سطرًا بسطر، غالبًا بسبب التقريب أو الخصومات.
+
+
+- مستند صدر قبل إرساله بمدة طويلة؛ أرسل الفواتير فور ترحيلها.
+
+
+- إشعار دائن لا يشير إلى رقم الفاتورة الأصلية لدى المصلحة.
+
+
+
+
+### ابدأ ببيئة الاختبار
+
+توفر المصلحة بيئة اختبار (Pre-production). اربط نظامك وأرسل مستندات تجريبية إليها أولًا، وعالج ما ترفضه، ثم انتقل إلى الإنتاج بعد اعتماد الربط.
+
+
+### كيف يتعامل فوكس للتمويل مع ذلك
+
+يفحص فوكس للتمويل كل فاتورة وإشعار دائن مرحَّل وفق قواعد المصلحة قبل الإرسال، ويبني المستند ويوقّعه عبر وكيل التوقيع في مكتبك، ثم يرسله، ويعرض على الفاتورة إن اعتبرته المصلحة صالحًا مع الأسباب إن رُفض. ونجهّز الربط معك على بيئة الاختبار أولًا.
+
+## Loan Accounting Software for Lending Businesses
+
+- URL: https://foxsystemstech.com/articles/loan-management-software-finance-companies
+- Language: en · Published: 2026-09-29 · Category: Finance
+- Summary: What loan management and accounting software must do for a finance company, from the credit check to provisions, on one ledger
+
+### The problem with a loan sheet next to the books
+
+Many consumer, auto and SME finance companies still run the loan book in spreadsheets or a lending tool that does not post to the accounts. At month end someone re-keys disbursements, installments and fees as journal entries, and the two never quite agree. The fix is not a better spreadsheet: it is a system where every lending event posts its own entry.
+
+
+### What the lending side needs
+
+
+
+- Products with their pricing: flat, reducing-balance or murabaha, with limits, admin and late fees, grace periods and a debt-burden ceiling.
+
+
+- A credit check on every application: product limits, verified income, debt-burden ratio, current arrears and past write-offs, with the decision recorded by role.
+
+
+- Daily accrual of profit and late fees, and payments allocated in a fixed order: fees, then profit, then principal.
+
+
+- Collections by days past due, with call and WhatsApp from the list and promises to pay tracked.
+
+
+- Provisions by overdue bucket at your policy's rates, booked monthly and traceable to each contract.
+
+
+- Servicing: collateral and guarantors, early settlement that waives unearned profit, and rescheduling.
+
+
+
+
+### What the finance side needs
+
+The same system should keep the general ledger, receivables and payables, bank reconciliation, fixed assets, budgets and the VAT return, and in Egypt connect to ETA e-invoicing. Institutions licensed to take deposits also need deposit accounts, a teller and AML monitoring on the same ledger.
+
+
+### Questions to ask a vendor
+
+
+
+- Does every disbursement, installment, fee and provision post its own journal entry?
+
+
+- Can I see the credit check and who approved each application?
+
+
+- How are provisions calculated, and can the auditor trace them to each contract?
+
+
+- Is it in Arabic, and who sets it up and answers the phone?
+
+
+
+
+### What we built
+
+Fox Finance does all of the above on one ledger, in Arabic and English, with modules switched on per company. Watch the video tour or open the live demo on the product page, or compare it with Odoo, Zoho Books and lending platforms.
+
+## برنامج إدارة القروض لشركات التمويل: ما الذي تبحث عنه
+
+- URL: https://foxsystemstech.com/ar/articles/loan-management-software-finance-companies
+- Language: ar · Published: 2026-09-29 · Category: التمويل
+- Summary: من التقييم الائتماني حتى المخصصات، ولماذا يجب أن تكون المحفظة ودفتر الأستاذ نظامًا واحدًا
+
+### مشكلة جدول القروض بجوار الدفاتر
+
+ما زالت شركات كثيرة للتمويل الاستهلاكي وتمويل السيارات والمشروعات تدير محفظتها في جداول بيانات أو أداة تمويل لا ترحّل إلى الحسابات. وفي نهاية الشهر يعيد أحدهم إدخال الصرف والأقساط والرسوم قيودًا يومية، فلا يتطابق الاثنان تمامًا أبدًا. والحل ليس جدولًا أفضل، بل نظام يرحّل فيه كل حدث تمويلي قيده بنفسه.
+
+
+### ما يحتاجه جانب التمويل
+
+
+
+- منتجات بتسعيرها: عائد ثابت أو متناقص أو مرابحة، بحدود ومصاريف إدارية وغرامات تأخير وفترات سماح وحد لعبء الدين.
+
+
+- تقييم ائتماني لكل طلب: حدود المنتج والدخل الموثّق ونسبة عبء الدين والمتأخرات الحالية والإعدامات السابقة، مع تسجيل القرار حسب الدور.
+
+
+- استحقاق يومي للعائد وغرامات التأخير، وتوزيع السداد بترتيب ثابت: الرسوم ثم العائد ثم الأصل.
+
+
+- تحصيل حسب أيام التأخير، مع الاتصال وواتساب من القائمة ومتابعة الوعود بالسداد.
+
+
+- مخصصات حسب عمر التأخر بنسب سياستك، تُقيَّد شهريًا ويمكن تتبعها حتى كل عقد.
+
+
+- خدمة العقود: الضمانات والضامنون، والسداد المعجل مع الإعفاء من العائد غير المستحق، وإعادة الجدولة.
+
+
+
+
+### ما يحتاجه الجانب المالي
+
+يجب أن يحتفظ النظام نفسه بدفتر الأستاذ والعملاء والموردين والتسوية البنكية والأصول الثابتة والموازنات وإقرار القيمة المضافة، وأن يرتبط في مصر بمنظومة الفاتورة الإلكترونية. وتحتاج الجهات المرخّص لها بقبول الودائع أيضًا إلى حسابات الودائع والصرافة ومراقبة غسل الأموال على الدفتر نفسه.
+
+
+### أسئلة تطرحها على المورّد
+
+
+
+- هل يرحّل كل صرف وقسط ورسوم ومخصص قيده الخاص؟
+
+
+- هل أرى التقييم الائتماني ومن اعتمد كل طلب؟
+
+
+- كيف تُحسب المخصصات، وهل يستطيع المراجع تتبعها حتى كل عقد؟
+
+
+- هل النظام بالعربية، ومن يجهّزه ويرد على الهاتف؟
+
+
+
+
+### ما بنيناه
+
+يقدّم فوكس للتمويل كل ما سبق على دفتر أستاذ واحد، بالعربية والإنجليزية، مع تفعيل الوحدات لكل شركة. شاهد الجولة بالفيديو أو افتح النسخة التجريبية من صفحة المنتج، أو قارنه بـ Odoo وZoho Books ومنصات الإقراض.
+
+## Managing Property Instalments Without a Spreadsheet
+
+- URL: https://foxsystemstech.com/articles/real-estate-installment-management
+- Language: en · Published: 2026-09-24 · Category: CRM
+- Summary: Why payment plans break, and what tracking them properly looks like
+
+### The sale is not the end of the deal
+
+In most industries a closed deal means the money arrived. In property it means a payment schedule just started — a down payment, then instalments running three or four years. The commercial risk moves from winning the sale to collecting it, and that is where most brokerages are running on a spreadsheet.
+
+
+### Why the spreadsheet fails
+
+It rarely fails loudly. It fails in three quiet ways:
+
+
+
+- Nobody owns it. The file belongs to whoever built it. When they are on leave, overdue payments go unnoticed for weeks.
+
+
+- It has no memory. A cell gets overwritten and the previous value is gone. When a client disputes what they paid, there is no trail.
+
+
+- It cannot chase. A spreadsheet never rang a client the day before a payment was due. Someone has to remember, every time, for every unit.
+
+
+
+The cost is not the spreadsheet. It is that an overdue instalment is typically found a month late, when recovering it is already harder.
+
+
+### What a payment plan needs to hold
+
+
+| Field | Why it matters
+
+| Down payment and terms | The plan should generate from these, not be typed row by row.
+
+| Schedule with due dates | Monthly, quarterly or annual — with the final instalment absorbing rounding.
+
+| Status per instalment | Collected, due, overdue. Not a colour someone applied by hand.
+
+| Payment record | Who marked it paid, when. This is what settles a dispute.
+
+| Link to the unit and the buyer | So the schedule survives an agent leaving.
+
+
+
+
+### Reminders are the point
+
+Everything above is bookkeeping. The part that changes cash flow is automatic reminders — before a due date, and again when it slips. A client who gets a courteous message three days before a payment is due usually pays on time. The same client, contacted a month after missing it, is now a collections problem.
+
+
+### What to measure
+
+
+
+- Total scheduled against total collected — your real position, not your contracted one.
+
+
+- Overdue amount and age — 30 days is a reminder, 90 days is a different conversation.
+
+
+- Due in the next 30 days — the number that should drive this week's calls.
+
+
+
+
+### Doing this properly
+
+Our real estate CRM generates a plan from a down payment and a term, tracks collected, due and overdue, and sends reminders before and after a due date. If you are still choosing a system, start with how to choose a real estate CRM in Egypt.
+
+## إدارة أقساط العقارات دون جداول إكسل
+
+- URL: https://foxsystemstech.com/ar/articles/real-estate-installment-management
+- Language: ar · Published: 2026-09-24 · Category: CRM
+- Summary: لماذا تتعثّر خطط السداد، وكيف يبدو تتبّعها على نحو صحيح
+
+### البيع ليس نهاية الصفقة
+
+في معظم المجالات، تعني الصفقة المُبرمة أن الأموال قد وصلت. أما في العقارات فتعني أن جدول سداد قد بدأ للتو: مقدَّم تتبعه أقساط على مدى ثلاث أو أربع سنوات. وتنتقل المخاطرة التجارية من كسب البيع إلى تحصيله، وهو الموضع الذي تعمل فيه معظم شركات التسويق على جداول إكسل.
+
+
+### لماذا يخذلك جدول إكسل
+
+نادرًا ما يفشل على نحو لافت، بل يفشل بثلاث طرق صامتة:
+
+
+
+- لا مالك له. الملف ملك لمن أنشأه، وحين يكون في إجازة تظل الأقساط المتأخرة دون انتباه لأسابيع.
+
+
+- لا ذاكرة له. تُكتب خانة فوق أخرى فتضيع القيمة السابقة، وحين يعترض العميل على ما دفعه لا يوجد سجل.
+
+
+- لا يتابع. لم يتصل جدول إكسل يومًا بعميل قبل موعد استحقاق بيوم. لا بد أن يتذكّر أحدهم، في كل مرة، ولكل وحدة.
+
+
+
+التكلفة ليست في إكسل ذاته، بل في أن القسط المتأخر يُكتشف بعد شهر، حين يصبح تحصيله أصعب.
+
+
+### ما ينبغي أن تحتويه خطة السداد
+
+
+| البيان | لماذا يهم
+
+| المقدَّم والشروط | تتولّد الخطة منهما، لا تُكتب سطرًا سطرًا.
+
+| جدول بتواريخ استحقاق | شهري أو ربع سنوي أو سنوي — والقسط الأخير يستوعب التقريب.
+
+| حالة كل قسط | محصَّل، أو مستحق، أو متأخر. لا لون وضعه أحدهم يدويًا.
+
+| سجل السداد | من وسمه مدفوعًا ومتى. هذا ما يحسم الخلاف.
+
+| الربط بالوحدة والمشتري | ليبقى الجدول قائمًا إن غادر المندوب.
+
+
+
+
+### التذكيرات هي بيت القصيد
+
+كل ما سبق مسك دفاتر. أما ما يغيّر التدفق النقدي فعلًا فهو التذكيرات التلقائية: قبل الاستحقاق، ثم مرة أخرى عند التأخر. فالعميل الذي تصله رسالة مهذّبة قبل الاستحقاق بثلاثة أيام يدفع في موعده غالبًا، والعميل نفسه إن خاطبته بعد شهر من التأخير يكون قد تحوّل إلى مشكلة تحصيل.
+
+
+### ما ينبغي قياسه
+
+
+
+- إجمالي المجدوَل مقابل إجمالي المحصَّل: وضعك الحقيقي لا التعاقدي.
+
+
+- المبلغ المتأخر وعمره — عند 30 يومًا يكفي التذكير، وعند 90 يومًا يلزم حديث مختلف تمامًا.
+
+
+- المستحق خلال 30 يومًا: الرقم الذي ينبغي أن يحدّد مكالمات هذا الأسبوع.
+
+
+
+
+### كيف يُنفَّذ هذا على نحو صحيح
+
+يولّد نظام CRM العقاري لدينا خطةً من مقدَّم ومدة، ويتابع المحصَّل والمستحق والمتأخر، ويرسل تذكيرات قبل الاستحقاق وبعده. وإن كنت ما زلت تختار نظامًا، فابدأ بـكيف تختار نظام CRM عقاري في مصر.
+
+## Why Property Leads Go Cold, and How to Stop It
+
+- URL: https://foxsystemstech.com/articles/real-estate-lead-response-time
+- Language: en · Published: 2026-09-24 · Category: CRM
+- Summary: Lead routing, response clocks, and the duplicate problem nobody notices
+
+### Leads are rarely lost on price
+
+Ask any sales director why a lead did not convert and you will hear "the price". Look at the record and you will usually find something duller: nobody called for two days, or two agents called and neither knew the other had.
+
+A buyer enquiring about a property is usually enquiring about three. Whoever reaches them first frames the comparison. That is not a sales-skill problem — it is a routing problem.
+
+
+### Three places leads leak
+
+
+#### 1. Nobody owns the lead
+
+A form submitted at 9pm sits unassigned until someone notices it the next afternoon. By then the buyer has spoken to competitors. Automatic assignment to an available agent in the right branch closes this, and it closes it at 9pm rather than at 2pm the next day.
+
+
+#### 2. No clock is running
+
+"We respond quickly" is not a measurement. A visible first-response target — thirty minutes is a reasonable starting point — turns a vague intention into something a manager can see slipping while it still matters. What gets displayed gets done.
+
+
+#### 3. The same buyer, three times
+
+Egyptian mobile numbers get entered as 01012345678, +201012345678, and with spaces. If your system treats those as three people, three agents may work the same buyer — and every conversion report you produce is wrong. Normalising the number on entry and flagging near-matches while typing fixes it at the source, which is the only place it can be fixed cheaply.
+
+
+### What to measure
+
+
+| Metric | What it tells you
+
+| Time to first response | The single best predictor of conversion in fast-moving sales.
+
+| Unassigned leads right now | Should be near zero. Anything else is money sitting still.
+
+| Leads with no activity in 7 days | Your quiet leak.
+
+| Duplicate rate | If this is high, every other number here is unreliable.
+
+
+
+
+### Where the ad budget fits
+
+If you are paying for traffic, sending it to a general website wastes it. A page for the specific unit someone enquired about — with a form and the assigned agent's contact details — converts far better than a homepage, because it answers the question they actually asked.
+
+
+### How we handle it
+
+Our real estate CRM auto-assigns new leads to the least-loaded active agent in the right branch, runs a 30-minute first-response clock, normalises phone numbers on entry and warns on near-duplicates. Related: managing property instalments.
+
+## لماذا يفتُر العملاء المحتملون في العقارات، وكيف توقف ذلك
+
+- URL: https://foxsystemstech.com/ar/articles/real-estate-lead-response-time
+- Language: ar · Published: 2026-09-24 · Category: CRM
+- Summary: توزيع العملاء، وعدّاد الاستجابة، ومشكلة التكرار التي لا ينتبه إليها أحد
+
+### نادرًا ما يُفقَد العملاء بسبب السعر
+
+اسأل أي مدير مبيعات عن سبب عدم تحوّل العميل، فسيجيبك بـ"السعر". لكن انظر في السجل تجد سببًا أبسط: لم يتصل أحد ليومين، أو اتصل مندوبان ولم يعلم أيٌّ منهما باتصال الآخر.
+
+المشتري الذي يسأل عن عقار يسأل عن ثلاثة غالبًا، ومن يصل إليه أولًا هو من يحدّد إطار المقارنة. وليست هذه مشكلة مهارة بيع، بل مشكلة توزيع.
+
+
+### ثلاثة مواضع يتسرّب منها العملاء
+
+
+#### 1. لا مالك للعميل
+
+يظل نموذج أُرسل في التاسعة مساءً دون توزيع حتى ينتبه إليه أحد بعد ظهر اليوم التالي، وقد يكون المشتري خاطب المنافسين. والتوزيع التلقائي على مندوب متاح في الفرع المناسب يعالج ذلك، ويعالجه في التاسعة مساءً لا في الثانية من ظهر اليوم التالي.
+
+
+#### 2. لا عدّاد يعمل
+
+عبارة "نحن نردّ بسرعة" ليست قياسًا. أما هدف استجابة أولى ظاهر — وثلاثون دقيقة بداية معقولة — فيحوّل نيّة غامضة إلى أمر يرى المدير تأخّره وهو ما زال قابلًا للتدارك. فما يُعرَض هو ما يُنجَز.
+
+
+#### 3. المشتري نفسه، 3 مرات
+
+تُدخَل أرقام الهواتف المصرية بصيغ متعددة: 01012345678 و+201012345678 وبمسافات. فإن عدّها نظامك ثلاثة أشخاص، فقد يعمل ثلاثة مندوبين على المشتري نفسه، ويصبح كل تقرير تحويل تُصدره خاطئًا. وتوحيد الرقم عند الإدخال والتنبيه على المتشابه يعالج ذلك من المصدر، وهو الموضع الوحيد الذي تكون المعالجة فيه زهيدة التكلفة.
+
+
+### ما ينبغي قياسه
+
+
+| المؤشر | ماذا يخبرك
+
+| وقت أول استجابة | أفضل مؤشر للتحويل في المبيعات السريعة.
+
+| العملاء غير الموزَّعين حاليًا | ينبغي أن يكون قريبًا من الصفر. وأي رقم غيره أموال متوقفة.
+
+| عملاء دون نشاط منذ 7 أيام | تسرّبك الصامت.
+
+| نسبة التكرار | إن كانت مرتفعة، فكل رقم آخر هنا غير موثوق.
+
+
+
+
+### أين تذهب ميزانية الإعلانات
+
+إن كنت تدفع مقابل الزيارات، فتوجيهها إلى موقع عام يهدرها. أما صفحة مخصّصة للوحدة التي سأل عنها الزائر تحديدًا، تتضمن نموذجًا وبيانات المندوب المسؤول، فتحوّل أفضل بكثير من الصفحة الرئيسية، لأنها تجيب عن السؤال الذي طرحه فعلًا.
+
+
+### كيف نعالج ذلك
+
+يوزّع نظام CRM العقاري لدينا العملاء الجدد تلقائيًا على أقل المندوبين النشطين حِملًا في الفرع المناسب، ويشغّل عدّاد استجابة مدته 30 دقيقة، ويوحّد أرقام الهواتف عند الإدخال وينبّه على المتشابه. اقرأ أيضًا: إدارة أقساط العقارات.
+
+## Scheduling Pest Control Rounds When Everything Changes
+
+- URL: https://foxsystemstech.com/articles/pest-control-route-optimisation
+- Language: en · Published: 2026-09-24 · Category: Software
+- Summary: Dispatch boards, route optimisation and the cost of a whiteboard
+
+### The plan is not the problem. The replan is.
+
+Any dispatcher can plan a week when nothing changes. The work is in what happens at 7am when a technician calls in sick, a client moves a visit, and a van will not start — all before the first job.
+
+A whiteboard handles the plan. It handles the replan badly, because the plan lives in one person's head and rebuilding it means holding every constraint at once.
+
+
+### What the board has to show
+
+
+
+- Technicians against days, so capacity is visible rather than remembered.
+
+
+- Move a job in one action — between technicians or days — because in a reshuffle you do a dozen of these.
+
+
+- SLA pressure, so you can see which move breaks a commitment before you make it.
+
+
+- Each site's service days and preferred technician, because some clients only accept certain days and some sites need someone who knows them.
+
+
+
+
+### Route optimisation, honestly
+
+Optimisation orders a day's jobs to cut driving between sites. It is genuinely useful and it is routinely oversold. Two things are worth knowing:
+
+
+
+- It is a planning aid, not a decision. The dispatcher knows things the algorithm does not — which client tolerates an early arrival, which site has a loading bay free only before ten.
+
+
+- The gain depends on density. Eight jobs across a city is where it pays. Two jobs in the same district is a route that cannot be improved, and any tool claiming a big saving there is measuring something else.
+
+
+
+
+### Check-in is what makes the schedule real
+
+A schedule records intent. Check-in and check-out record what happened. Without them you are comparing plan to plan, and you will never learn that a particular site reliably takes ninety minutes rather than the sixty you keep allotting it.
+
+
+### What to measure
+
+
+| Metric | Why
+
+| Visits completed against planned | The honest completion rate.
+
+| SLA breaches | What the client experiences, regardless of how busy you were.
+
+| Planned vs actual time on site | Where your estimates are wrong, per site.
+
+| Jobs moved after planning | High churn means the plan is being made too early or too optimistically.
+
+
+
+
+### How this works in practice
+
+Our pest control system plans the week as a grid by technician and day, moves jobs by drag, shows SLA pressure, optimises a day's route and records check-in and check-out from the field. See also what field service teams actually need.
+
+## جدولة خطوط سير مكافحة الآفات حين يتغيّر كل شيء
+
+- URL: https://foxsystemstech.com/ar/articles/pest-control-route-optimisation
+- Language: ar · Published: 2026-09-24 · Category: البرمجيات
+- Summary: لوحات التوزيع، وتحسين المسارات، وتكلفة السبورة
+
+### المشكلة ليست في الخطة، بل في إعادة التخطيط
+
+يستطيع أي موزِّع تخطيط أسبوع إن لم يتغيّر شيء. أما العمل الحقيقي فيكمن فيما يحدث في السابعة صباحًا حين يمرض فنيّ، ويؤجّل عميل زيارته، ولا تدور مركبة، وكل ذلك قبل أول مهمة.
+
+السبورة تستوعب الخطة، لكنها لا تُحسن التعامل مع إعادة التخطيط، لأن الخطة تعيش في ذهن شخص واحد، وإعادة بنائها تعني استحضار كل القيود في اللحظة نفسها.
+
+
+### ما ينبغي أن تعرضه اللوحة
+
+
+
+- الفنيون مقابل الأيام، لتكون الطاقة الاستيعابية ظاهرة لا محفوظة في الذاكرة.
+
+
+- نقل المهمة بحركة واحدة — بين الفنيين أو الأيام — لأنك تُجري عشرًا منها عند إعادة الترتيب.
+
+
+- ضغط اتفاقية مستوى الخدمة، لترى أي نقلة ستُخِلّ بالتزام قبل أن تُجريها.
+
+
+- أيام الخدمة والفني المفضّل لكل موقع، لأن بعض العملاء لا يقبلون إلا أيامًا بعينها، وبعض المواقع تحتاج إلى فنيّ يعرفها.
+
+
+
+
+### تحسين المسار، بصراحة
+
+يرتّب التحسين مهام اليوم لتقليل القيادة بين المواقع. وهو مفيد فعلًا، ويُسوَّق له بأكثر من قيمته. وثمة أمران يستحقان المعرفة:
+
+
+
+- هو مساعد تخطيط لا قرار. فالموزِّع يعرف ما لا تعرفه الخوارزمية: أي عميل يقبل وصولًا مبكرًا، وأي موقع يكون رصيف التحميل فيه شاغرًا قبل العاشرة فقط.
+
+
+- يعتمد المكسب على الكثافة. ثماني مهام موزّعة على مدينة هي الحالة التي يثمر فيها التحسين. أما مهمتان في الحي نفسه فمسار لا يقبل التحسين، وأي أداة تدّعي توفيرًا كبيرًا هناك إنما تقيس شيئًا آخر.
+
+
+
+
+### تسجيل الحضور هو ما يجعل الجدول حقيقيًا
+
+يسجّل الجدول النيّة، بينما يسجّل الحضور والانصراف ما حدث فعلًا. وبدونهما تقارن خطة بخطة، ولن تعرف أبدًا أن موقعًا بعينه يستغرق ساعة ونصفًا بدل الساعة التي تخصّصها له في كل مرة.
+
+
+### ما ينبغي قياسه
+
+
+| المؤشر | لماذا يهم
+
+| الزيارات المنفّذة مقابل المخططة | نسبة الإنجاز الصادقة.
+
+| خروقات اتفاقية مستوى الخدمة | ما يشعر به العميل، بصرف النظر عن مدى انشغالك.
+
+| الوقت المخطط مقابل الفعلي في الموقع | مكان الخطأ في تقديراتك، لكل موقع.
+
+| المهام المنقولة بعد التخطيط | كثرة التغيير تعني أن الخطة تُعَدّ مبكرًا جدًا أو بتفاؤل مفرط.
+
+
+
+
+### كيف يعمل هذا عمليًا
+
+يخطّط نظام مكافحة الآفات لدينا الأسبوع كشبكة بالفني واليوم، وينقل المهام بالسحب، ويعرض ضغط اتفاقية مستوى الخدمة، ويحسّن مسار اليوم، ويسجّل الحضور والانصراف من الموقع. اقرأ أيضًا: ما تحتاجه فرق الخدمات الميدانية فعلًا.
+
+## QR-Coded Devices and the Evidence Problem in Pest Control
+
+- URL: https://foxsystemstech.com/articles/pest-control-device-monitoring
+- Language: en · Published: 2026-09-24 · Category: Software
+- Summary: Proving a bait station was reached, and turning scans into a trend
+
+### The audit question you cannot answer
+
+An auditor, a client or an insurer asks: was this bait station checked on the twelfth, and what was found? With paper, the honest answer is "there is a sheet that says so, signed at the end of the day". That is a record of a claim, not of an event.
+
+This matters most for the clients you most want — food production, hospitality, pharmaceutical and logistics sites, where documentation is a condition of their own certification.
+
+
+### What a QR code changes
+
+Put a code on every bait station, trap and monitor, and scanning it on site becomes evidence the device was physically reached. Three things follow:
+
+
+
+- The visit becomes verifiable at device level, not just "the technician attended".
+
+
+- Each device gets a history. Every scan, with findings, accumulating over months.
+
+
+- Gaps become visible. A device that has not been scanned in three rounds is a question the system can raise on its own.
+
+
+
+
+### From records to trends
+
+This is where the value stops being compliance and becomes advice you can sell. With a scan history per device, activity resolves to a location rather than a building: not "there is a rodent problem at the warehouse", but "three devices near the loading bay show activity every month, the other forty do not".
+
+That is a finding a client can act on — seal a gap, change a process, move a bin. It is also the difference between a supplier who treats and a supplier who advises, which is the difference in what you can charge.
+
+
+### Recording what was applied
+
+Chemical usage belongs to the same record. Captured at the visit, it answers the incident question — what was applied, how much, by whom — and survives scrutiny. Recorded later from memory, it does not.
+
+
+### Practical notes
+
+
+
+- Codes need to survive the environment. A label in a cold store or a wash-down area has a hard life; plan for replacements.
+
+
+- Map the devices once, properly. The register is the foundation — a device nobody recorded cannot be scanned.
+
+
+- Signal is the usual constraint. Basements and cold stores are where this gets tested. Ask the question before you buy.
+
+
+
+
+### How we do it
+
+Our pest control system keeps a device register with QR codes and location, builds a scan history per device, records chemical usage at the visit, and surfaces activity by site over time. Related: scheduling rounds when everything changes.
+
+## أجهزة برموز QR ومشكلة الإثبات في مكافحة الآفات
+
+- URL: https://foxsystemstech.com/ar/articles/pest-control-device-monitoring
+- Language: ar · Published: 2026-09-24 · Category: البرمجيات
+- Summary: إثبات الوصول لمحطة الطُعم، وتحويل المسح لاتجاه
+
+### سؤال التدقيق الذي لا تستطيع الإجابة عنه
+
+يسأل مدقّق أو عميل أو شركة تأمين: هل فُحصت محطة الطُعم هذه في الثاني عشر، وماذا وُجد فيها؟ وبالورق يكون الجواب الصادق: "ثمة ورقة تقول ذلك، وُقّعت في نهاية اليوم". وهذا سجل لادّعاء لا لحدث.
+
+وهذا أهم ما يعني العملاء الذين تسعى إليهم: الإنتاج الغذائي والضيافة والأدوية والخدمات اللوجستية، لأن التوثيق شرط في اعتماداتهم هم.
+
+
+### ما الذي يغيّره رمز QR
+
+ضع رمزًا على كل محطة طُعم ومصيدة وجهاز مراقبة، فيصبح مسحه في الموقع دليلًا على الوصول إلى الجهاز فعليًا. ويترتب على ذلك ثلاثة أمور:
+
+
+
+- تصبح الزيارة قابلة للتحقق على مستوى الجهاز، لا مجرد "حضر الفني".
+
+
+- يصبح لكل جهاز تاريخ. كل عملية مسح بنتائجها، متراكمةً على مدى شهور.
+
+
+- تظهر الفجوات. جهاز لم يُمسح في ثلاث جولات سؤال يستطيع النظام طرحه من تلقاء نفسه.
+
+
+
+
+### من السجلات إلى الاتجاهات
+
+هنا تتحوّل القيمة من امتثالٍ إلى استشارة يمكنك بيعها. فبوجود سجل مسح لكل جهاز، يتحدّد النشاط بموقعٍ لا بمبنى: ليس "ثمة مشكلة قوارض في المخزن"، بل "ثلاثة أجهزة قرب رصيف التحميل تُظهر نشاطًا كل شهر، والأربعون الباقية لا".
+
+هذه نتيجة يستطيع العميل التصرّف بناءً عليها: سدّ فتحة، أو تغيير إجراء، أو نقل حاوية قمامة. وهي أيضًا الفارق بين مورّد يعالج ومورّد ينصح، وهو نفسه الفارق فيما تستطيع تقاضيه.
+
+
+### تسجيل ما استُخدم
+
+استهلاك المبيدات جزء من السجل نفسه. فإن سُجّل وقت الزيارة أجاب عن سؤال الحادثة — ما الذي استُخدم، وبأي كمية، وبواسطة من — وصمد أمام المراجعة. أما إن سُجّل لاحقًا من الذاكرة فلا يصمد.
+
+
+### ملاحظات عملية
+
+
+
+- ينبغي أن تحتمل الرموز بيئتها. فالملصق في ثلاجة أو منطقة غسيل يواجه ظروفًا قاسية؛ فخطّط للاستبدال.
+
+
+- وثّق الأجهزة مرة واحدة على نحو صحيح. فالسجل هو الأساس، والجهاز الذي لم يسجّله أحد لا يمكن مسحه.
+
+
+- الشبكة هي القيد المعتاد. فالطوابق السفلية والثلاجات هي موضع الاختبار. اطرح هذا السؤال قبل الشراء.
+
+
+
+
+### كيف ننفّذ ذلك
+
+يحتفظ نظام مكافحة الآفات لدينا بسجل أجهزة برموز QR ومواقع، ويبني سجل مسح لكل جهاز، ويسجّل استهلاك المبيدات وقت الزيارة، ويُظهر النشاط حسب الموقع عبر الزمن. اقرأ أيضًا: جدولة خطوط السير حين يتغيّر كل شيء.
+
+## When a Visit Report Is Just a Claim
+
+- URL: https://foxsystemstech.com/articles/pharma-visit-verification
+- Language: en · Published: 2026-09-24 · Category: CRM
+- Summary: GPS verification, coverage you can trust, and what it does to a field team
+
+### The problem is not dishonesty
+
+It is worth saying plainly: most reps report accurately. The problem is that an unverified report cannot be told apart from an inaccurate one, so a manager who suspects a handful ends up discounting all of it. The data stops being used, and decisions go back to instinct and personality.
+
+Verification is not about catching people. It is about making the honest majority's work count for something.
+
+
+### What geofenced check-in actually does
+
+A rep checks in from their phone, and only from inside the institution's geofence. Location and accuracy are recorded with the visit. The report stops being a claim and becomes an event with evidence attached.
+
+Two consequences follow, and the second matters more:
+
+
+
+- Coverage figures become trustworthy enough to plan with.
+
+
+- Good reps stop being tarred with the same brush. When everyone's visits are verifiable, effort is visible — which is usually welcomed by the people doing the work.
+
+
+
+
+### Introducing it without a fight
+
+This lands badly if it arrives as surveillance. What works:
+
+
+
+- Say what it is for — proving coverage to management and clients, not watching individuals.
+
+
+- Be precise about what is recorded — a check-in location at the visit, not continuous tracking. If that is the design, say so; if it is not, expect resistance and deserve it.
+
+
+- Give something back. If check-in also removes the evening paperwork, adoption takes care of itself.
+
+
+- Handle the edge cases first. Poor signal, a moved appointment, a clinic inside a hospital complex. Reps will test these on day one, and an unanswered edge case becomes the reason the whole thing is "broken".
+
+
+
+
+### Coverage and frequency, measured while it matters
+
+Most coverage plans live in a spreadsheet that is already stale when read. The point of a field-force system is measuring against the plan while the month is running — which HCPs and institutions are covered, how often, by whom — so a gap can still be closed rather than explained afterwards.
+
+
+### A note on the data you are holding
+
+These systems hold information about named healthcare professionals and their prescribing behaviour. That is commercially sensitive and, depending on what you record, personal data. Know where it is stored, who can read it, and what the audit log shows. If a vendor cannot answer those three questions, that is your answer.
+
+
+### How we build it
+
+Our medical CRM records geofenced check-in with location and accuracy, measures coverage and frequency against plan, and keeps an audit trail. Related: sample and batch accountability.
+
+## حين يكون تقرير الزيارة مجرد ادّعاء
+
+- URL: https://foxsystemstech.com/ar/articles/pharma-visit-verification
+- Language: ar · Published: 2026-09-24 · Category: CRM
+- Summary: التحقق عبر GPS، وتغطية يمكن الوثوق بها، وأثر ذلك على الفريق الميداني
+
+### المشكلة ليست انعدام الأمانة
+
+يجدر قولها بوضوح: معظم المندوبين يبلّغون بدقة. لكن المشكلة أن التقرير غير الموثَّق لا يمكن تمييزه عن التقرير غير الدقيق، فينتهي المدير الذي يشك في قلّة إلى إهمال الجميع. عندئذ يتوقف استخدام البيانات، وتعود القرارات إلى الحدس والعلاقات الشخصية.
+
+ليس التوثيق وسيلةً للإيقاع بالناس، بل وسيلةٌ لأن يكون لعمل الأغلبية الأمينة قيمة.
+
+
+### ما الذي يفعله تسجيل الحضور بالنطاق الجغرافي فعلًا
+
+يسجّل المندوب حضوره من هاتفه، ومن داخل النطاق الجغرافي للمؤسسة فقط. ويُسجَّل الموقع ودقته مع الزيارة، فيتحوّل التقرير من ادّعاء إلى حدث يسنده دليل.
+
+ويترتب على ذلك نتيجتان، والثانية أهم:
+
+
+
+- تصبح أرقام التغطية موثوقة بما يكفي للتخطيط بها.
+
+
+- يتوقف الحكم على المندوبين المجتهدين بالنظرة نفسها. فحين تصبح زيارات الجميع قابلة للتحقق، يظهر الجهد، وهذا ما يرحّب به من يعمل فعلًا.
+
+
+
+
+### تطبيقه دون صدام
+
+يُستقبل هذا استقبالًا سيئًا إن قُدّم بوصفه مراقبة. وما ينفع هو:
+
+
+
+- أوضِح الغرض منه: إثبات التغطية للإدارة والعملاء، لا مراقبة الأفراد.
+
+
+- كن دقيقًا فيما يُسجَّل: موقع تسجيل الحضور وقت الزيارة، لا تتبّعًا مستمرًا. فإن كان هذا هو التصميم فصرّح به؛ وإن لم يكن، فتوقّع مقاومةً تستحقها.
+
+
+- قدِّم مقابلًا. فإن كان تسجيل الحضور يُعفي كذلك من أوراق نهاية اليوم، حدث التبنّي من تلقاء نفسه.
+
+
+- عالج الحالات الاستثنائية أولًا: شبكة ضعيفة، أو موعد تغيّر، أو عيادة داخل مجمع مستشفى. سيصادف المندوبون هذه الحالات في اليوم الأول، والحالة التي لا جواب لها تصبح سببًا للقول إن "النظام لا يعمل".
+
+
+
+
+### التغطية والتكرار، مقيسان وهما ما زالا قابلين للتدارك
+
+تعيش معظم خطط التغطية في ملف إكسل يصبح قديمًا وقت قراءته. والغرض من نظام الفريق الميداني هو القياس على الخطة والشهر جارٍ: أي الأطباء والمؤسسات جرت تغطيتهم، وبأي تواتر، وبواسطة من، لتُسدّ الفجوة بدل أن تُفسَّر لاحقًا.
+
+
+### ملاحظة عن البيانات التي تحتفظ بها
+
+تحتفظ هذه الأنظمة بمعلومات عن أطباء بأسمائهم وعن سلوكهم في الوصف. وهذا حساس تجاريًا، وقد يُعدّ بيانات شخصية بحسب ما تسجّله. فاعرف أين تُخزَّن، ومن يستطيع قراءتها، وما الذي يوضّحه سجل التدقيق. وإن عجز المورّد عن الإجابة عن الثلاثة، فتلك هي إجابتك.
+
+
+### كيف نبنيه
+
+يسجّل نظام CRM الطبي لدينا الحضور بنطاق جغرافي مع الموقع ودقته، ويقيس التغطية والتكرار على الخطة، ويحتفظ بسجل تدقيق. اقرأ أيضًا: المحاسبة على العيّنات والتشغيلات.
+
+## Sample Accountability Is a Custody Problem, Not a Stock One
+
+- URL: https://foxsystemstech.com/articles/pharma-sample-management
+- Language: en · Published: 2026-09-24 · Category: CRM
+- Summary: Batch tracking, expiry and the audit trail that makes both useful
+
+### Why ordinary stock control does not fit
+
+Warehouse inventory answers "how many do we have". Sample stock has to answer something harder: where is this specific batch now, who has held it, and what happens when it expires. It moves from a warehouse to a rep's car to a physician's office, often over weeks, and it carries regulatory weight the whole way.
+
+Count-based stock control cannot answer that. It can tell you 500 units left the warehouse. It cannot tell you which batch is sitting in a car boot three weeks from expiry.
+
+
+### Three things to track
+
+
+#### 1. Batch, not just quantity
+
+Every issue and receipt recorded against a batch number. This is the whole basis of accountability: without it, a query about one batch becomes a query about all your stock.
+
+
+#### 2. Expiry, with warning
+
+Expiry dates are only useful early. A batch flagged at sixty days can still be redistributed to a rep who will use it. The same batch discovered at expiry is a write-off and, in some cases, a disposal record you must produce.
+
+
+#### 3. Custody
+
+Who issued it, who received it, when. Not to assign blame, but because "we think it went to the northern team in March" is not an answer anyone can act on.
+
+
+### The audit trail is the product
+
+Everything above is only as good as its history. An audit trail — who changed what, when — is what turns a stock screen into a defensible record. It is also what protects your reps: when the record shows exactly what was issued and signed for, an unexplained discrepancy stops being a suspicion about a person and becomes a gap in a process.
+
+
+### What good looks like
+
+
+| Capability | Why it matters
+
+| Issue and receipt by batch | Every unit accounted for from warehouse to physician.
+
+| Expiry alerts in advance | Redistribution instead of disposal.
+
+| Per-rep holdings | You can see what is in the field right now.
+
+| Full audit trail | Answers the question an auditor actually asks.
+
+| Recorded at the visit | Written down later from memory is not a record.
+
+
+
+
+### The practical test
+
+When evaluating any system, ask for one thing: pick a batch number and show me its full history — received, issued to whom, remaining, expiry. If that takes more than a few seconds, or needs an export to Excel, it will not help you when someone is actually asking.
+
+
+### How we handle it
+
+Our medical CRM tracks sample stock by batch and expiry with a full audit trail, raises alerts before a batch is wasted, and records issues against the rep who received them. Related: when a visit report is just a claim.
+
+## المحاسبة على العيّنات: مسألة عهدة لا مسألة مخزون
+
+- URL: https://foxsystemstech.com/ar/articles/pharma-sample-management
+- Language: ar · Published: 2026-09-24 · Category: CRM
+- Summary: تتبّع التشغيلات، وتواريخ الانتهاء، وسجل التدقيق الذي يجعل الاثنين مفيدين
+
+### لماذا لا تصلح مراقبة المخزون المعتادة
+
+يجيب مخزون المستودع عن سؤال "كم لدينا". أما مخزون العيّنات فعليه أن يجيب عن سؤال أصعب: أين هذه التشغيلة الآن، ومن استلمها، وماذا يحدث حين تنتهي صلاحيتها. فهي تنتقل من المخزن إلى مركبة المندوب إلى عيادة الطبيب، على مدى أسابيع غالبًا، وتحمل وزنًا تنظيميًا طوال الطريق.
+
+لا تجيب المراقبة بالعدد عن ذلك. فهي تخبرك أن 500 وحدة غادرت المخزن، لكنها لا تخبرك أي تشغيلة ترقد في حقيبة مركبة على بُعد ثلاثة أسابيع من انتهاء صلاحيتها.
+
+
+### ثلاثة أمور ينبغي تتبّعها
+
+
+#### 1. التشغيلة، لا الكمية وحدها
+
+كل صرف واستلام مسجَّل على رقم تشغيلة. هذا أساس المحاسبة كلها: فبدونه يتحوّل السؤال عن تشغيلة واحدة إلى سؤال عن مخزونك بأكمله.
+
+
+#### 2. تاريخ الانتهاء، مقترنًا بتحذير
+
+لا تفيد تواريخ الانتهاء إلا مبكرًا. فالتشغيلة التي يُنبَّه عليها قبل ستين يومًا ما زال ممكنًا إعادة توزيعها على مندوب يستخدمها، والتشغيلة نفسها إن اكتُشفت عند انتهائها صارت خسارة، وصارت في بعض الحالات سجل إعدام عليك إصداره.
+
+
+#### 3. العهدة
+
+من صرفها، ومن استلمها، ومتى. لا لتحميل أحد اللوم، بل لأن "نظن أنها ذهبت إلى فريق الشمال في مارس" ليست إجابة يمكن التصرف بناءً عليها.
+
+
+### سجل التدقيق هو المنتج
+
+كل ما سبق تساوي قيمته قيمة تاريخه. وسجل التدقيق — من غيّر ماذا ومتى — هو ما يحوّل شاشة مخزون إلى سجل قابل للدفاع عنه. وهو كذلك ما يحمي مندوبيك: فحين يوضّح السجل بدقة ما صُرف وما استُلم وبتوقيع من، يتحوّل الفارق غير المفسَّر من شك في شخص إلى فجوة في إجراء.
+
+
+### ما شكل النظام الجيد
+
+
+| الخاصية | لماذا تهم
+
+| الصرف والاستلام بالتشغيلة | كل وحدة محسوبة من المخزن للدكتور.
+
+| تنبيهات انتهاء مسبقة | إعادة توزيع بدل إعدام.
+
+| أرصدة كل مندوب | ترى ما هو في الميدان الآن.
+
+| سجل تدقيق كامل | يجيب عن السؤال الذي يطرحه المدقّق فعلًا.
+
+| التسجيل وقت الزيارة | ما يُكتب لاحقًا من الذاكرة ليس سجلًا.
+
+
+
+
+### الاختبار العملي
+
+وأنت تقيّم أي نظام، اطلب أمرًا واحدًا: اختر رقم تشغيلة وأرني تاريخها كاملًا — متى استُلمت، ولمن صُرفت، وما المتبقي منها، ومتى تنتهي صلاحيتها. فإن استغرق ذلك أكثر من ثوانٍ، أو تطلّب تصديرًا إلى إكسل، فلن يعينك حين يسأل أحدهم فعلًا.
+
+
+### كيف نعالج ذلك
+
+يتتبّع نظام CRM الطبي لدينا مخزون العيّنات بالتشغيلة وتاريخ الانتهاء مع سجل تدقيق كامل، ويرفع تنبيهات قبل أن تُهدَر التشغيلة، ويسجّل الصرف على المندوب الذي استلمه. اقرأ أيضًا: حين يكون تقرير الزيارة مجرد ادّعاء.
+
+## How to Choose Accounting Software for Your Shop
+
+- URL: https://foxsystemstech.com/articles/shop-accounting-software
+- Language: en · Published: 2026-10-31 · Category: Software
+- Summary: Sales are good but the month-end profit is missing: what shop accounting and inventory software must do
+
+### Good sales, empty drawer
+
+Many shops sell well and still cannot say where the profit went at the end of the month. The cause is rarely the sales themselves. It is three silent leaks: credit sales written in a notebook, stock that leaves without an invoice, and small daily expenses that nobody records.
+
+
+### Six things shop accounting software must do
+
+
+#### 1. An invoice for every sale
+
+A fast cashier or sales invoice, with returns, discounts and VAT, printed or sent on WhatsApp. If an invoice takes longer than the sale, staff will skip it.
+
+
+#### 2. Stock that moves with the invoice
+
+Every sale reduces stock automatically, every purchase increases it, and a minimum-stock alert tells you what to reorder before you run out.
+
+
+#### 3. Credit sales with a statement
+
+Each customer has a balance, a list of what they owe and since when, and a statement you can send. This alone recovers money most shops have quietly written off.
+
+
+#### 4. Purchases and suppliers
+
+Purchase invoices, supplier balances and what is due this week, so payments are planned rather than discovered.
+
+
+#### 5. Today's real profit
+
+Sales minus the cost of what was sold, minus expenses, every day. Not the cash in the drawer, which is a different number.
+
+
+#### 6. Accounting entries without an accountant typing them
+
+Each invoice posts its own double-entry journal, so the trial balance, profit and loss and balance sheet are always up to date.
+
+
+### When is Excel no longer enough?
+
+Excel works when there are a few dozen items and one person. Once you have hundreds of items, more than one cashier or a second branch, files start to disagree and nobody trusts the totals. That is the point to move.
+
+
+### Questions to ask before you buy
+
+
+
+- Can I try it on my own items and opening stock before paying?
+
+
+- Does it work on a phone as well as a computer, in Arabic?
+
+
+- Can I export all my data at any time?
+
+
+- Who helps me load my items and balances on day one?
+
+
+
+
+### Try it on your shop
+
+Fox Systems sets up accounting, sales and inventory software for shops in Egypt, Saudi Arabia and Kuwait, in Arabic and English, with a free 3-day trial on your own data.
+
+## كيف تختار برنامج حسابات للمحلات
+
+- URL: https://foxsystemstech.com/ar/articles/shop-accounting-software
+- Language: ar · Published: 2026-10-31 · Category: البرمجيات
+- Summary: المبيعات جيدة والربح غائب آخر الشهر: ما يجب أن يقدمه برنامج الحسابات والمخازن لمحلك
+
+### مبيعات جيدة ودرج فارغ
+
+كثير من المحلات مبيعاتها جيدة، ومع ذلك لا يعرف صاحبها في آخر الشهر أين ذهب الربح. والسبب نادرًا ما يكون البيع نفسه، بل ثلاثة تسريبات صامتة: البيع الآجل المكتوب في دفتر، وبضاعة تخرج بلا فاتورة، ومصاريف صغيرة يومية لا يسجلها أحد.
+
+
+### ستة أمور يجب أن يؤديها برنامج حسابات المحل
+
+
+#### 1. فاتورة لكل بيع
+
+فاتورة بيع أو كاشير سريعة مع المرتجعات والخصومات وضريبة القيمة المضافة، تُطبع أو تُرسل على واتساب. فإن استغرقت الفاتورة وقتًا أطول من البيع، تجاوزها الموظفون.
+
+
+#### 2. مخزون يتحرك مع الفاتورة
+
+كل بيع ينقص المخزون تلقائيًا، وكل شراء يزيده، وتنبيه حد الطلب يخبرك بما يجب طلبه قبل أن ينفد.
+
+
+#### 3. بيع آجل بكشف حساب
+
+لكل عميل رصيد وقائمة بما عليه ومنذ متى، وكشف حساب يمكن إرساله. وهذا وحده يستعيد أموالًا تعدها كثير من المحلات ضائعة.
+
+
+#### 4. المشتريات والموردون
+
+فواتير الشراء وأرصدة الموردين وما يستحق هذا الأسبوع، فتُخطط المدفوعات بدل أن تُفاجئك.
+
+
+#### 5. ربح اليوم الحقيقي
+
+المبيعات ناقص تكلفة ما بيع ناقص المصاريف، يوميًا. وهو رقم يختلف عن النقدية الموجودة في الدرج.
+
+
+#### 6. قيود محاسبية دون إدخال يدوي
+
+كل فاتورة تُنشئ قيدها بالقيد المزدوج تلقائيًا، فيبقى ميزان المراجعة وقائمة الدخل والميزانية محدَّثة دائمًا.
+
+
+### متى لا يكفي الإكسل؟
+
+الإكسل مناسب حين تكون الأصناف عشرات قليلة ويعمل عليه شخص واحد. فإذا وصلت الأصناف إلى المئات، أو صار لديك أكثر من كاشير أو فرع ثانٍ، تبدأ الملفات في التعارض ولا يثق أحد في الإجماليات. وهذه هي لحظة الانتقال.
+
+
+### أسئلة تطرحها قبل الشراء
+
+
+
+- هل أستطيع تجربته على أصنافي ومخزوني الافتتاحي قبل الدفع؟
+
+
+- هل يعمل على الهاتف والكمبيوتر وبالعربية؟
+
+
+- هل أستطيع تصدير بياناتي كاملة في أي وقت؟
+
+
+- من يساعدني في إدخال الأصناف والأرصدة في اليوم الأول؟
+
+
+
+
+### جرّبه على محلك
+
+تجهّز فوكس سيستمز برنامج حسابات ومبيعات ومخازن للمحلات في مصر والسعودية والكويت، بالعربية والإنجليزية، مع تجربة مجانية لمدة 3 أيام على بياناتك. اقرأ أيضًا: حاسبة ضريبة القيمة المضافة ومولّد الفواتير المجاني.
+
+## Cashier Software for Shops: Is a Free One Enough?
+
+- URL: https://foxsystemstech.com/articles/shop-cashier-software
+- Language: en · Published: 2026-11-01 · Category: Software
+- Summary: What a shop POS must do, where free cashier programs stop, and the questions to ask before you choose
+
+### The first question every shop asks
+
+Most shop owners looking for cashier software start with one word: free. That is a fair start. A free cashier program can print a receipt and total the day. The real question is what happens after the receipt: does the sale reduce stock, does a credit sale reach the customer's account, and can you see today's profit, not only today's cash?
+
+
+### What shop cashier software must do
+
+
+#### 1. A fast sale at the counter
+
+Barcode or quick search, discounts, returns and VAT on the same screen, with a printed receipt or one sent on WhatsApp. If the cashier screen is slower than the queue, staff will skip it.
+
+
+#### 2. Stock that follows every sale
+
+Each sale reduces the item's balance and each purchase increases it, with a reorder alert before an item runs out.
+
+
+#### 3. Cash per drawer and per shift
+
+Opening balance, cash and card sales, and the closing count for each cashier, so a difference is found the same day.
+
+
+#### 4. Credit sales with a customer balance
+
+When a regular customer pays later, the amount must land on their account with a statement, not on a piece of paper next to the till.
+
+
+#### 5. Reports the owner actually reads
+
+Today's profit after cost, best and slowest items, and sales by cashier and by branch.
+
+
+### Where free cashier programs usually stop
+
+
+
+- One device only, with the data stored on that computer and no backup if it fails.
+
+
+- No link between the cashier, the stock and the accounts, so the books are kept somewhere else.
+
+
+- No support when a printer or barcode reader stops working in the middle of the day.
+
+
+- Limits on items, invoices or users that appear once the shop grows.
+
+
+
+For a small shop with one cashier and a few dozen items, a free program can be enough. Once there are hundreds of items, credit customers, a second cashier or a second branch, the cost of the gaps is usually higher than the cost of a proper system.
+
+
+### Questions to ask before you choose
+
+
+
+- Can I try it on my own items before paying?
+
+
+- Does it work in Arabic, on a computer and on a phone?
+
+
+- Where is my data kept, and can I export all of it at any time?
+
+
+- Who helps me load my items and opening stock on day one?
+
+
+
+
+### Try it on your shop
+
+Fox Systems sets up cashier, sales, inventory and accounting software for shops in Egypt, Saudi Arabia and Kuwait, in Arabic and English, with a free 3-day trial on your own data. See also the free invoice generator.
+
+## برنامج كاشير للمحلات: هل يكفي البرنامج المجاني؟
+
+- URL: https://foxsystemstech.com/ar/articles/shop-cashier-software
+- Language: ar · Published: 2026-11-01 · Category: البرمجيات
+- Summary: ما يجب أن يؤديه برنامج الكاشير للمحل، وأين تتوقف البرامج المجانية، وأسئلة تطرحها قبل الاختيار
+
+### السؤال الأول لكل صاحب محل
+
+يبدأ أغلب أصحاب المحلات البحث عن برنامج كاشير للمحلات بكلمة واحدة: مجاني. وهذه بداية مفهومة، فالبرنامج المجاني يطبع الإيصال ويجمع إيراد اليوم. لكن السؤال الحقيقي هو ما يحدث بعد الإيصال: هل ينقص المخزون مع البيع؟ وهل يصل البيع الآجل إلى حساب العميل؟ وهل ترى ربح اليوم، لا نقدية اليوم فقط؟
+
+
+### ماذا يجب أن يؤدي برنامج الكاشير للمحل؟
+
+
+#### 1. بيع سريع عند الكاشير
+
+باركود أو بحث سريع، مع الخصومات والمرتجعات وضريبة القيمة المضافة في الشاشة نفسها، وإيصال مطبوع أو مرسل على واتساب. فإذا كانت شاشة الكاشير أبطأ من طابور العملاء، تجاوزها الموظفون.
+
+
+#### 2. مخزون يتبع كل عملية بيع
+
+كل بيع ينقص رصيد الصنف، وكل شراء يزيده، مع تنبيه حد الطلب قبل أن ينفد الصنف.
+
+
+#### 3. نقدية كل درج وكل وردية
+
+رصيد افتتاحي، ومبيعات نقدية وبطاقات، وجرد إغلاق لكل كاشير، فيظهر أي فرق في اليوم نفسه.
+
+
+#### 4. بيع آجل برصيد للعميل
+
+عندما يدفع العميل الدائم لاحقًا، يجب أن يُسجل المبلغ في حسابه مع كشف حساب، لا في ورقة بجوار الدرج.
+
+
+#### 5. تقارير يقرؤها صاحب المحل فعلًا
+
+ربح اليوم بعد التكلفة، والأصناف الأكثر والأقل بيعًا، والمبيعات لكل كاشير ولكل فرع.
+
+
+### أين تتوقف برامج الكاشير المجانية عادةً؟
+
+
+
+- جهاز واحد فقط، والبيانات محفوظة على ذلك الكمبيوتر بلا نسخة احتياطية إذا تعطل.
+
+
+- لا ربط بين الكاشير والمخزون والحسابات، فتُمسك الدفاتر في مكان آخر.
+
+
+- لا دعم عندما تتوقف الطابعة أو قارئ الباركود في منتصف اليوم.
+
+
+- حدود على عدد الأصناف أو الفواتير أو المستخدمين تظهر عندما يكبر المحل.
+
+
+
+للمحل الصغير بكاشير واحد وعشرات قليلة من الأصناف قد يكفي البرنامج المجاني. أما حين تصل الأصناف إلى المئات، أو يوجد عملاء آجل، أو كاشير ثانٍ أو فرع ثانٍ، فإن تكلفة هذه الثغرات تكون عادةً أعلى من تكلفة نظام مناسب.
+
+
+### أسئلة تطرحها قبل اختيار برنامج الكاشير
+
+
+
+- هل أستطيع تجربته على أصنافي قبل الدفع؟
+
+
+- هل يعمل بالعربية على الكمبيوتر والهاتف؟
+
+
+- أين تُحفظ بياناتي، وهل أستطيع تصديرها كاملة في أي وقت؟
+
+
+- من يساعدني في إدخال الأصناف والمخزون الافتتاحي في اليوم الأول؟
+
+
+
+
+### جرّبه على محلك
+
+تجهّز فوكس سيستمز برنامج كاشير ومبيعات ومخازن وحسابات للمحلات في مصر والسعودية والكويت، بالعربية والإنجليزية، مع تجربة مجانية لمدة 3 أيام على بياناتك. اقرأ أيضًا: كيف تختار برنامج حسابات للمحلات، وجرّب مولّد الفواتير المجاني.
+
+## CCTV Installation for Companies: How to Choose the Right System
+
+- URL: https://foxsystemstech.com/articles/cctv-installation-for-companies
+- Language: en · Published: 2026-11-08 · Category: Infrastructure
+- Summary: Cameras are cheap; a system that records the right thing, keeps it long enough and works from your phone is not. What to check before you install
+
+### The camera was there, the footage was not
+
+Most companies think about CCTV installation only after an incident, and then discover the real problem: the camera was there, but it was pointed at the wrong place, the recorder had overwritten the day they needed, or nobody could open the footage from outside the office. Choosing a system for a company is less about the camera and more about what you need to see, for how long, and who can reach it.
+
+
+### CCTV installation for companies: start with what you need to see
+
+Walk the site before you count cameras. For each point, decide what the picture must show:
+
+
+
+- Identify a face or a plate at entrances, the cashier and the gate. This needs a closer, sharper view.
+
+
+- See what happened in a warehouse aisle, a corridor or a car park. A wider view is enough.
+
+
+- Watch a process such as loading, the production line or the cash drawer.
+
+
+
+One well-placed camera at the door is worth more than three cameras that all look at the ceiling.
+
+
+### Analogue HD or network (IP) cameras?
+
+
+#### Analogue HD (with a DVR)
+
+Lower cost, simple to install and a good fit for shops, small offices and up to about eight cameras on one site.
+
+
+#### Network IP cameras (with an NVR)
+
+Sharper images, easier to extend, can run over the company network and suit larger sites, several buildings or many cameras. They need a properly planned network and switch, which is where most bad installations fail.
+
+
+### Recording: how many days do you really keep?
+
+Ask how many days of footage the recorder keeps before it overwrites, at the resolution you chose. It depends on the number of cameras, the resolution, the recording mode (continuous or on motion) and the video compression (H.265 uses far less space than H.264). Many disputes are discovered a week or more after they happen, so size the hard disk for the period you actually need, not the cheapest disk that fits.
+
+
+### Viewing from your phone, safely
+
+Remote viewing is now expected. Make sure it is set up with a strong password changed from the default, a separate user for each person, and updated recorder firmware. A recorder left on its factory password and open to the internet is a security risk, not a convenience.
+
+
+### Mistakes we see on site
+
+
+
+- Cameras facing a bright door or window, so faces appear as dark shapes.
+
+
+- No infrared or night coverage outdoors.
+
+
+- Cheap cable and unprotected outdoor connections that fail after the first winter.
+
+
+- No backup power for the recorder, so the footage stops exactly when the power cuts.
+
+
+- Nobody knows how to export a clip when it is needed.
+
+
+
+
+### Questions to ask the installer
+
+
+
+- Will you visit the site before quoting, and show me the planned camera positions?
+
+
+- How many days will the recorder keep at this resolution?
+
+
+- Which brand of cameras and recorder, and what warranty?
+
+
+- Will you set up phone viewing and train us to export footage?
+
+
+
+
+### Get a site visit
+
+Fox Systems supplies and installs CCTV and surveillance systems for companies (Hikvision and Dahua cameras and recorders), sets up phone viewing and gives a 1-year warranty on supplied equipment. The site visit before the quote is free, and the published packages are on our pricing page. If the cameras will run on your network, check your capacity with the free bandwidth calculator.
+
+## تركيب كاميرات مراقبة للشركات: كيف تختار النظام المناسب
+
+- URL: https://foxsystemstech.com/ar/articles/cctv-installation-for-companies
+- Language: ar · Published: 2026-11-08 · Category: البنية التحتية
+- Summary: الكاميرا رخيصة، أما النظام الذي يسجّل ما تحتاجه ويحتفظ به مدة كافية ويعمل من هاتفك فهو المهم. ما يجب أن تتأكد منه قبل التركيب
+
+### الكاميرا موجودة والتسجيل غائب
+
+تفكر معظم الشركات في تركيب كاميرات مراقبة للشركات بعد وقوع مشكلة، ثم تكتشف المشكلة الحقيقية: الكاميرا كانت موجودة، لكنها موجهة إلى المكان الخطأ، أو أن جهاز التسجيل مسح اليوم المطلوب، أو أن أحدًا لا يستطيع فتح التسجيل من خارج المكتب. فاختيار نظام المراقبة لشركة لا يتعلق بالكاميرا بقدر ما يتعلق بما تحتاج أن تراه، والمدة التي تحتفظ فيها بالتسجيل، ومن يستطيع الوصول إليه.
+
+
+### تركيب كاميرات مراقبة للشركات: ابدأ بما تحتاج أن تراه
+
+تجوّل في الموقع قبل أن تعد الكاميرات، وحدد لكل نقطة ما يجب أن تُظهره الصورة:
+
+
+
+- التعرف على وجه أو لوحة سيارة عند المداخل والكاشير والبوابة، وهذا يحتاج إلى زاوية أقرب وصورة أوضح.
+
+
+- معرفة ما حدث في ممر المخزن أو الطرقة أو الجراج، وتكفي هنا زاوية أوسع.
+
+
+- متابعة عملية مثل التحميل أو خط الإنتاج أو درج النقدية.
+
+
+
+كاميرا واحدة في مكان صحيح عند الباب أنفع من ثلاث كاميرات تنظر إلى السقف.
+
+
+### كاميرات تناظرية عالية الدقة أم كاميرات شبكية IP؟
+
+
+#### الكاميرات التناظرية عالية الدقة (مع جهاز DVR)
+
+تكلفة أقل وتركيب أبسط، وهي مناسبة للمحلات والمكاتب الصغيرة وحتى نحو ثماني كاميرات في موقع واحد.
+
+
+#### الكاميرات الشبكية IP (مع جهاز NVR)
+
+صورة أوضح وتوسع أسهل، ويمكن تشغيلها على شبكة الشركة، وتناسب المواقع الكبيرة أو المباني المتعددة أو العدد الكبير من الكاميرات. لكنها تحتاج إلى شبكة وسويتش مخطط لهما جيدًا، وهنا تفشل معظم التركيبات السيئة.
+
+
+### التسجيل: كم يومًا تحتفظ فعلًا؟
+
+اسأل عن عدد أيام التسجيل التي يحتفظ بها الجهاز قبل أن يكتب فوقها، بالدقة التي اخترتها. ويعتمد ذلك على عدد الكاميرات والدقة ونمط التسجيل (مستمر أو عند الحركة) وضغط الفيديو، إذ يستهلك H.265 مساحة أقل بكثير من H.264. وكثير من الخلافات لا تُكتشف إلا بعد أسبوع أو أكثر، لذا اختر سعة القرص للمدة التي تحتاجها فعلًا، لا أرخص قرص متاح.
+
+
+### المشاهدة من الهاتف بأمان
+
+أصبحت المشاهدة عن بعد أمرًا متوقعًا. تأكد أنها مهيأة بكلمة مرور قوية غير كلمة المصنع، ومستخدم منفصل لكل شخص، وتحديث برنامج جهاز التسجيل. فجهاز تسجيل بكلمة مرور المصنع ومفتوح على الإنترنت خطر أمني وليس ميزة.
+
+
+### أخطاء نراها في المواقع
+
+
+
+- كاميرات موجهة إلى باب أو نافذة مضيئة، فتظهر الوجوه ظلالًا داكنة.
+
+
+- غياب الرؤية الليلية بالأشعة تحت الحمراء في الأماكن الخارجية.
+
+
+- كابلات رخيصة ووصلات خارجية غير محمية تتعطل بعد أول شتاء.
+
+
+- عدم وجود مصدر طاقة احتياطي لجهاز التسجيل، فيتوقف التسجيل لحظة انقطاع الكهرباء تحديدًا.
+
+
+- لا أحد يعرف كيف يستخرج مقطعًا حين يحتاج إليه.
+
+
+
+
+### أسئلة تطرحها على شركة التركيب
+
+
+
+- هل ستزورون الموقع قبل عرض السعر وتوضحون أماكن الكاميرات المقترحة؟
+
+
+- كم يومًا سيحتفظ الجهاز بالتسجيل بهذه الدقة؟
+
+
+- ما ماركة الكاميرات وجهاز التسجيل، وما مدة الضمان؟
+
+
+- هل ستهيئون المشاهدة من الهاتف وتدربوننا على استخراج التسجيلات؟
+
+
+
+
+### اطلب زيارة للموقع
+
+توفر فوكس سيستمز توريد وتركيب كاميرات المراقبة للشركات (كاميرات وأجهزة تسجيل Hikvision وDahua)، وتهيئ المشاهدة من الهاتف، مع ضمان لمدة عام على المعدات الموردة. زيارة الموقع قبل عرض السعر مجانية، والباقات المنشورة موجودة في صفحة الأسعار. وإن كانت الكاميرات ستعمل على شبكتك، فاحسب سعتها بـحاسبة سرعة الإنترنت المجانية.
+
+## Warehouse and Inventory Software: What to Look For
+
+- URL: https://foxsystemstech.com/articles/warehouse-inventory-software
+- Language: en · Published: 2026-11-15 · Category: Software
+- Summary: How to choose warehouse software (برنامج مخازن) that keeps stock, incoming and outgoing goods accurate
+
+### Why stock numbers stop matching
+
+If you are looking for warehouse software (برنامج مخازن), you probably have one of two problems: the count on the shelf differs from the count in the file, or you only discover a shortage when a customer is already waiting. Both come from goods moving without a record.
+
+
+### What good warehouse software must do
+
+
+#### 1. Record every movement
+
+Receipts, issues, transfers between stores, returns and adjustments, each with a date, a user and a reason. Stock should never change without a document behind it.
+
+
+#### 2. Several stores and locations
+
+Main warehouse, branch store, van stock. You need the balance per location and a transfer document that reduces one and increases the other.
+
+
+#### 3. Minimum levels and reorder alerts
+
+A minimum quantity per item, and a list of what to buy this week, so you reorder before the shelf is empty.
+
+
+#### 4. Cost and stock value
+
+The value of what you hold, using a clear costing method. Without it, the balance sheet and the physical stock never agree.
+
+
+#### 5. Batches and expiry dates where they matter
+
+For food, cosmetics and medical items, track batch numbers and expiry so the oldest stock leaves first.
+
+
+#### 6. Stock counts that adjust cleanly
+
+A periodic count screen that shows the difference and posts the adjustment with a reason, rather than overwriting numbers.
+
+
+#### 7. Link to sales and purchases
+
+When a sales invoice is issued stock drops, and when a purchase invoice is received it rises. Separate systems mean double entry and mistakes.
+
+
+### Common mistakes
+
+
+
+- Loading items without opening quantities, so every balance starts wrong.
+
+
+- Letting staff issue goods verbally and record them later.
+
+
+- Using one shared login, so nobody is accountable for a movement.
+
+
+- Never counting the shelf against the system.
+
+
+
+
+### Questions to ask before you buy
+
+
+
+- Can I import my item list from Excel?
+
+
+- Can I try it on my own items before paying?
+
+
+- Does it work in Arabic and on a phone?
+
+
+- Can I export all my data at any time?
+
+
+
+
+### Try it on your stock
+
+Fox Systems sets up accounting, sales and inventory software in Egypt, Saudi Arabia and Kuwait, in Arabic and English, with a free 3-day trial on your own data. See also the free invoice generator.
+
+## برنامج مخازن: ما الذي تبحث عنه قبل أن تختار
+
+- URL: https://foxsystemstech.com/ar/articles/warehouse-inventory-software
+- Language: ar · Published: 2026-11-15 · Category: البرمجيات
+- Summary: كيف تختار برنامج مخازن يضبط المخزون والوارد والمنصرف ويكشف النقص قبل أن يطلبه العميل
+
+### لماذا لا يطابق المخزون الأرقام؟
+
+إذا كنت تبحث عن برنامج مخازن، فغالبًا لديك إحدى مشكلتين: عدد البضاعة على الرف يختلف عن الرقم في الملف، أو لا تعرف بوجود نقص إلا والعميل ينتظر. والسبب في الحالتين واحد: بضاعة تتحرك دون سجل.
+
+
+### ما الذي يجب أن يؤديه برنامج المخازن الجيد؟
+
+
+#### 1. تسجيل كل حركة
+
+استلام وصرف وتحويل بين المخازن ومرتجعات وتسويات، لكل منها تاريخ ومستخدم وسبب. ولا ينبغي أن يتغير المخزون دون مستند خلفه.
+
+
+#### 2. أكثر من مخزن وموقع
+
+مخزن رئيسي ومخزن فرع وبضاعة السيارة. تحتاج رصيدًا لكل موقع، وإذن تحويل ينقص من موقع ويزيد في آخر.
+
+
+#### 3. حد أدنى وتنبيهات إعادة الطلب
+
+كمية دنيا لكل صنف، وقائمة بما يجب شراؤه هذا الأسبوع، فتطلب قبل أن يفرغ الرف.
+
+
+#### 4. التكلفة وقيمة المخزون
+
+قيمة ما تملكه بطريقة تكلفة واضحة. وبدونها لا يتفق رصيد الميزانية مع المخزون الفعلي أبدًا.
+
+
+#### 5. التشغيلات وتواريخ الصلاحية حيث تلزم
+
+في الأغذية ومستحضرات التجميل والمستلزمات الطبية، تتبَّع رقم التشغيلة وتاريخ الانتهاء ليخرج الأقدم أولًا.
+
+
+#### 6. جرد يُسوَّى بوضوح
+
+شاشة جرد دوري تعرض الفرق وتسجل التسوية مع سببها، بدل الكتابة فوق الأرقام.
+
+
+#### 7. ربط بالمبيعات والمشتريات
+
+عند إصدار فاتورة بيع ينقص المخزون، وعند استلام فاتورة شراء يزيد. أما الأنظمة المنفصلة فتعني إدخالًا مزدوجًا وأخطاء.
+
+
+### أخطاء شائعة
+
+
+
+- إدخال الأصناف دون كميات افتتاحية، فيبدأ كل رصيد خاطئًا.
+
+
+- صرف البضاعة شفهيًا وتسجيلها لاحقًا.
+
+
+- استخدام حساب دخول واحد مشترك، فلا يُحاسَب أحد على حركة.
+
+
+- عدم مطابقة الرف بالنظام مطلقًا.
+
+
+
+
+### أسئلة تطرحها قبل الشراء
+
+
+
+- هل أستطيع استيراد قائمة أصنافي من الإكسل؟
+
+
+- هل أستطيع تجربته على أصنافي قبل الدفع؟
+
+
+- هل يعمل بالعربية وعلى الهاتف؟
+
+
+- هل أستطيع تصدير بياناتي كاملة في أي وقت؟
+
+
+
+
+### جرّبه على مخزونك
+
+تجهّز فوكس سيستمز برنامج حسابات ومبيعات ومخازن في مصر والسعودية والكويت، بالعربية والإنجليزية، مع تجربة مجانية لمدة 3 أيام على بياناتك. جرّب أيضًا مولّد الفواتير المجاني.
+
+## Installment Sales Software for Shops: How to Choose One
+
+- URL: https://foxsystemstech.com/articles/installment-sales-software
+- Language: en · Published: 2026-11-22 · Category: Software
+- Summary: Selling phones, appliances or furniture on installments? What the software must track so the money you are owed actually comes back
+
+Installment sales software is what separates a shop that grows on credit from a shop that slowly runs out of cash. Selling on installments brings customers who cannot pay in full today, but every contract is money that sits outside the shop until it is collected. If the schedule lives in a notebook or a spreadsheet, some of that money never comes back.
+
+
+### Why installment sales get out of control
+
+The problem is rarely the sale. It is what happens after it: a missed payment nobody notices for two months, a guarantor whose number was never saved, a partial payment recorded against the wrong month, and no single view of how much is due this week. When the owner asks "how much is outside with customers?", nobody can answer quickly.
+
+
+### What installment sales software must do
+
+
+#### 1. A contract with a clear schedule
+
+Price, down payment, number of months, profit or markup method, and the due date of every payment, generated automatically and printed or sent to the customer.
+
+
+#### 2. Customer and guarantor files
+
+National ID, phone numbers, address and guarantor details stored with the contract, not on paper in a drawer.
+
+
+#### 3. Collection that matches the schedule
+
+Every payment, full or partial, is posted against the right installment, with a receipt. Early payments and settlements are calculated, not guessed.
+
+
+#### 4. Today's and this week's due list
+
+A daily list of who must pay today, who is late and by how many days, so collection becomes a routine instead of a memory exercise.
+
+
+#### 5. Reminders before and after the due date
+
+SMS or WhatsApp reminders reduce late payments far more than calls made after the customer is already late.
+
+
+#### 6. The real position of the shop
+
+Total receivables, aging (current, 30, 60, 90 days), collections per collector and per branch, and the stock that was sold on installments.
+
+
+### Common mistakes to avoid
+
+
+
+- Recording the contract but not the guarantor.
+
+
+- Accepting partial payments without a rule for which month they cover.
+
+
+- Mixing cash sales and installment receivables in one cash book.
+
+
+- Waiting until month end to discover who did not pay.
+
+
+
+
+### Questions to ask before you choose
+
+
+
+- Can I load my existing customers and their remaining balances on day one?
+
+
+- Does it handle partial payments, early settlement and rescheduling?
+
+
+- Can collectors use it from a phone, with each one seeing only his customers?
+
+
+- Can I export everything at any time?
+
+
+
+
+### See it on your own contracts
+
+Fox Systems sets up an installments and finance system for shops and finance companies in Egypt, Saudi Arabia and Kuwait, with a free 3-day trial on your own data. To plan a schedule before you sell, try the free installment plan generator.
+
+## برنامج تقسيط للمحلات: كيف تختار نظام أقساط يحمي أموالك
+
+- URL: https://foxsystemstech.com/ar/articles/installment-sales-software
+- Language: ar · Published: 2026-11-22 · Category: البرمجيات
+- Summary: تبيع الموبايلات أو الأجهزة أو الأثاث بالتقسيط؟ ما الذي يجب أن يتابعه البرنامج حتى تعود إليك أموالك فعلًا
+
+برنامج تقسيط للمحلات هو ما يفرّق بين محل يكبر بالبيع الآجل ومحل تنفد سيولته بهدوء. فالبيع بالتقسيط يجلب عملاء لا يستطيعون الدفع كاملًا اليوم، لكن كل عقد هو مال خارج المحل حتى يُحصَّل. وإذا كان جدول الأقساط في دفتر أو ملف إكسل، فإن جزءًا من هذا المال لا يعود.
+
+
+### لماذا يخرج البيع بالتقسيط عن السيطرة؟
+
+المشكلة نادرًا ما تكون في البيع نفسه، بل فيما بعده: قسط متأخر لا ينتبه إليه أحد شهرين، وضامن لم يُسجَّل رقمه، ودفعة جزئية سُجلت على شهر خطأ، ولا توجد صورة واحدة لما يستحق هذا الأسبوع. وحين يسأل صاحب المحل: كم لنا عند العملاء؟ لا يجد إجابة سريعة.
+
+
+### ما الذي يجب أن يقدمه برنامج الأقساط؟
+
+
+#### 1. عقد بجدول أقساط واضح
+
+السعر والمقدم وعدد الشهور وطريقة حساب الربح أو الزيادة، وتاريخ استحقاق كل قسط، تُولَّد تلقائيًا وتُطبع أو تُرسل للعميل.
+
+
+#### 2. ملف للعميل والضامن
+
+الرقم القومي وأرقام الهاتف والعنوان وبيانات الضامن محفوظة مع العقد، لا على ورقة في الدرج.
+
+
+#### 3. تحصيل مطابق للجدول
+
+كل دفعة، كاملة أو جزئية، تُسجَّل على القسط الصحيح مع إيصال، ويُحسب السداد المبكر والتسوية بدل التقدير.
+
+
+#### 4. قائمة مستحقات اليوم والأسبوع
+
+قائمة يومية بمن يجب أن يدفع اليوم، ومن تأخر وبكم يومًا، فيصبح التحصيل روتينًا لا يعتمد على الذاكرة.
+
+
+#### 5. تذكير قبل الاستحقاق وبعده
+
+رسائل التذكير عبر SMS أو واتساب تقلل التأخير أكثر بكثير من الاتصال بعد أن يتأخر العميل بالفعل.
+
+
+#### 6. الموقف الحقيقي للمحل
+
+إجمالي المستحقات، وأعمار الديون (جارية، 30، 60، 90 يومًا)، والتحصيل لكل محصّل ولكل فرع، والبضاعة التي بيعت بالتقسيط.
+
+
+### أخطاء شائعة يجب تجنبها
+
+
+
+- تسجيل العقد دون تسجيل الضامن.
+
+
+- قبول دفعات جزئية دون قاعدة واضحة لأي شهر تُحتسب.
+
+
+- خلط المبيعات النقدية بمستحقات التقسيط في دفتر خزنة واحد.
+
+
+- انتظار نهاية الشهر لاكتشاف من لم يدفع.
+
+
+
+
+### أسئلة تطرحها قبل أن تختار
+
+
+
+- هل أستطيع إدخال عملائي الحاليين وأرصدتهم المتبقية من اليوم الأول؟
+
+
+- هل يدعم الدفعات الجزئية والسداد المبكر وإعادة الجدولة؟
+
+
+- هل يستطيع المحصّلون استخدامه من الهاتف، بحيث يرى كل منهم عملاءه فقط؟
+
+
+- هل أستطيع تصدير كل البيانات في أي وقت؟
+
+
+
+
+### جرّبه على عقودك
+
+تجهّز فوكس سيستمز نظام تقسيط وتمويل وأقساط للمحلات وشركات التمويل في مصر والسعودية والكويت، مع تجربة مجانية 3 أيام على بياناتك. ولتخطيط جدول الأقساط قبل البيع، جرّب أداة إنشاء جدول الأقساط المجانية.
+
+## How to Calculate Social Insurance from Salary in Egypt
+
+- URL: https://foxsystemstech.com/articles/social-insurance-calculation-egypt
+- Language: en · Published: 2026-11-29 · Category: Software
+- Summary: The employee and employer shares, the insurable wage, and the mistakes that cost companies fines
+
+### Why the social insurance line is often wrong
+
+In many Egyptian companies the payroll is right but the social insurance line is not. The usual reason is not the percentage. It is the wage the percentage is applied to, and limits that change every year while the payroll sheet stays the same.
+
+
+### How to calculate social insurance from salary in Egypt
+
+Under Social Insurance and Pensions Law No. 148 of 2019, contributions are calculated on the employee's insurable wage (the contribution wage), not simply on the basic salary:
+
+
+
+- Employee share: 11% of the insurable wage, deducted from the salary.
+
+
+- Employer share: 18.75% of the insurable wage, paid by the company on top of the salary.
+
+
+
+The insurable wage must sit between a minimum and a maximum that the National Organization for Social Insurance updates every year. Check the values approved for 2026 before running January payroll.
+
+
+### A worked example
+
+Suppose an employee's insurable wage is EGP 8,000 and that it falls inside this year's limits:
+
+
+
+- Employee share: 8,000 × 11% = EGP 880 deducted from the salary.
+
+
+- Employer share: 8,000 × 18.75% = EGP 1,500 paid by the company.
+
+
+- Total monthly contribution for this employee: EGP 2,380.
+
+
+
+If the wage is above the maximum, the calculation uses the maximum. If it is below the minimum, it uses the minimum.
+
+
+### Five mistakes that cost companies money
+
+
+#### 1. Using the basic salary only
+
+The law moved to the comprehensive (insurable) wage. Calculating on the basic salary under-declares the employee and creates differences that appear at inspection.
+
+
+#### 2. Not updating the yearly limits
+
+The minimum and maximum change every January. A sheet that still uses last year's numbers is wrong for every employee near the limits.
+
+
+#### 3. Late registration of new hires
+
+An employee who starts work must be registered from the start date. Late registration is one of the most common reasons for fines.
+
+
+#### 4. Mixing social insurance with salary tax
+
+Social insurance and payroll income tax are two different calculations with different bases. The insurance share is deducted first, then tax is calculated on what remains according to the tax brackets.
+
+
+#### 5. Manual changes nobody records
+
+A raise or a job change that is applied in payroll but not in the insurance file creates a gap between what you pay and what is declared.
+
+
+### When to stop doing it in Excel
+
+Excel works for a handful of employees. With dozens of employees, joiners and leavers every month, and limits that change yearly, a payroll system that applies the rules automatically saves time and protects you from fines.
+
+
+### Calculate it automatically
+
+Fox Systems provides HR and payroll software for Egypt, Saudi Arabia and Kuwait that calculates the insurable wage, both shares and salary tax from attendance, in Arabic and English, with a free 3-day trial. See also our free end-of-service calculator.
+
+## حساب التأمينات الاجتماعية من الراتب في مصر
+
+- URL: https://foxsystemstech.com/ar/articles/social-insurance-calculation-egypt
+- Language: ar · Published: 2026-11-29 · Category: البرمجيات
+- Summary: حصة العامل وحصة صاحب العمل وأجر الاشتراك، والأخطاء التي تكلف الشركات غرامات
+
+### لماذا يخطئ بند التأمينات كثيرًا؟
+
+في كثير من الشركات المصرية يكون كشف الرواتب صحيحًا بينما بند التأمينات خاطئ. والسبب في الغالب ليس النسبة نفسها، بل الأجر الذي تُطبق عليه النسبة، وحدود تتغير كل عام بينما يبقى شيت الرواتب كما هو.
+
+
+### طريقة حساب التأمينات الاجتماعية من الراتب في مصر
+
+وفقًا لقانون التأمينات الاجتماعية والمعاشات رقم 148 لسنة 2019، تُحسب الاشتراكات على أجر الاشتراك للعامل، وليس على الأجر الأساسي وحده:
+
+
+
+- حصة العامل: 11% من أجر الاشتراك، تُخصم من الراتب.
+
+
+- حصة صاحب العمل: 18.75% من أجر الاشتراك، تتحملها الشركة إضافة إلى الراتب.
+
+
+
+ويجب أن يقع أجر الاشتراك بين حد أدنى وحد أقصى تحدّثهما الهيئة القومية للتأمين الاجتماعي سنويًا، لذا راجع القيم المعتمدة لسنة 2026 قبل إعداد رواتب يناير.
+
+
+### مثال عملي
+
+لنفترض أن أجر الاشتراك لموظف هو 8000 جنيه، وأنه يقع داخل حدود هذا العام:
+
+
+
+- حصة العامل: 8000 × 11% = 880 جنيهًا تُخصم من راتبه.
+
+
+- حصة صاحب العمل: 8000 × 18.75% = 1500 جنيه تدفعها الشركة.
+
+
+- إجمالي الاشتراك الشهري لهذا الموظف: 2380 جنيهًا.
+
+
+
+وإذا تجاوز الأجر الحد الأقصى يُحسب على الحد الأقصى، وإذا قل عن الحد الأدنى يُحسب على الحد الأدنى.
+
+
+### خمسة أخطاء تكلف الشركات أموالًا
+
+
+#### 1. الحساب على الأجر الأساسي فقط
+
+انتقل القانون إلى أجر الاشتراك الشامل، والحساب على الأساسي وحده يعني التأمين على الموظف بأقل من حقه، وتظهر الفروق عند التفتيش.
+
+
+#### 2. عدم تحديث الحدود السنوية
+
+يتغير الحد الأدنى والأقصى في يناير من كل عام، والشيت الذي ما زال يستخدم أرقام العام الماضي يخطئ في كل موظف قريب من الحدود.
+
+
+#### 3. التأخر في تسجيل الموظفين الجدد
+
+يجب التأمين على الموظف من تاريخ بدء عمله، والتأخر في التسجيل من أكثر أسباب الغرامات شيوعًا.
+
+
+#### 4. الخلط بين التأمينات وضريبة المرتبات
+
+التأمينات وضريبة كسب العمل حسابان مختلفان على أساسين مختلفين؛ تُخصم حصة التأمينات أولًا، ثم تُحسب الضريبة على المتبقي وفق الشرائح.
+
+
+#### 5. تعديلات يدوية لا يسجلها أحد
+
+زيادة أو تغيير وظيفة يُطبق في الرواتب ولا يُحدَّث في ملف التأمينات يصنع فجوة بين ما تدفعه وما هو مُعلن.
+
+
+### متى تتوقف عن الحساب بالإكسل؟
+
+الإكسل يكفي لعدد قليل من الموظفين، أما مع عشرات الموظفين وتعيينات واستقالات كل شهر وحدود تتغير سنويًا، فإن نظام رواتب يطبق القواعد تلقائيًا يوفر الوقت ويحميك من الغرامات.
+
+
+### احسبها تلقائيًا
+
+تقدم فوكس سيستمز برنامج موارد بشرية ورواتب لمصر والسعودية والكويت يحسب أجر الاشتراك والحصتين وضريبة المرتبات من الحضور مباشرة، بالعربية والإنجليزية، مع تجربة مجانية لمدة 3 أيام. اقرأ أيضًا: حاسبة مكافأة نهاية الخدمة المجانية.
+
+## How to Choose a Real Estate CRM in Egypt
+
+- URL: https://foxsystemstech.com/articles/real-estate-crm-egypt
+- Language: en · Published: 2026-09-23 · Category: CRM
+- Summary: What property sales actually needs from a CRM — and what generic systems miss
+
+### Why a generic CRM struggles with property
+
+Most CRM systems are built around a deal that closes once, is paid once, and involves one salesperson. Property breaks all three assumptions. The money arrives over three or four years in instalments, the inventory is a specific unit that can only be sold once, and the commission is usually split between people who each remember the split differently.
+
+That mismatch is why so many brokerages in Egypt end up running a CRM for contacts and a spreadsheet for everything that matters.
+
+
+### The five things a real estate CRM must do
+
+
+#### 1. Route leads before they go cold
+
+A property enquiry has a short half-life. If a buyer fills in a form at 9pm and nobody owns that lead until someone notices it the next afternoon, they have already spoken to two other developers. Automatic assignment to an available agent in the right branch, with a first-response clock running, is the single highest-value feature.
+
+
+#### 2. Stop the same buyer entering three times
+
+Egyptian mobile numbers get typed in at least three ways: 01012345678, +201012345678, and with spaces or a country prefix. A CRM that treats those as different people will quietly build a duplicate problem that makes every report wrong. Phone normalisation on entry plus a near-match warning while typing solves it at the source.
+
+
+#### 3. Track instalments, not just the sale
+
+A signed contract is the start of a payment schedule, not the end of the deal. The system needs to generate a plan from a down payment and a term, then track what is collected, what is due and what is overdue — with reminders before a due date rather than a discovery a month after it was missed.
+
+
+#### 4. Make commission calculable, not negotiable
+
+Month end becomes an argument when nobody can show what closed, at what rate, and what has already been paid out. Per-agent earned, paid and outstanding figures — with a printable statement — remove the argument entirely.
+
+
+#### 5. Give every unit somewhere to send traffic
+
+If you are paying for ads, sending that traffic to a general website is waste. Being able to publish any unit as its own page, with a lead form and the assigned agent's contact details, turns ad spend into attributable enquiries.
+
+
+### The Arabic question
+
+"Supports Arabic" can mean translated menu labels or a genuinely mirrored right-to-left interface. Test it with real data: enter a buyer's name in Arabic, log an activity in Arabic, then search for both. If search fails or the layout breaks, your team will be back in Excel within a month.
+
+
+### Questions worth asking any vendor
+
+
+
+- Show me what happens when two agents open the same lead at once.
+
+
+- Generate a payment plan in front of me, then show me the overdue view.
+
+
+- Can I export everything, in an open format, without raising a ticket?
+
+
+- Who sees commission figures, and is that enforced in the database or just hidden in the interface?
+
+
+
+
+### See a system built for this
+
+Fox Systems builds and runs a real estate CRM covering lead routing with a response clock, a seven-stage pipeline with weighted forecasting, instalment plans with reminders, commission payouts, and a publishable page for every unit. It runs in production today, in Arabic and English.
+
+## كيف تختار نظام CRM عقاري في مصر
+
+- URL: https://foxsystemstech.com/ar/articles/real-estate-crm-egypt
+- Language: ar · Published: 2026-09-23 · Category: CRM
+- Summary: ما تحتاجه مبيعات العقارات فعليًا من الـ CRM — وما تفتقده الأنظمة العامة
+
+### لماذا يتعثّر نظام CRM العام مع العقارات
+
+بُنيت معظم أنظمة CRM على صفقة تُبرَم مرة، وتُدفع مرة، ويقف وراءها مندوب واحد. والعقارات تكسر الافتراضات الثلاثة: فالأموال تَرِد على مدى ثلاث أو أربع سنوات أقساطًا، والمخزون وحدة بعينها لا تُباع إلا مرة واحدة، والعمولة مقسّمة غالبًا بين أشخاص يتذكّرها كل منهم على نحو مختلف.
+
+ولهذا ينتهي كثير من شركات التسويق العقاري في مصر إلى استخدام نظام CRM لجهات الاتصال وإكسل لكل ما يهم فعلًا.
+
+
+### خمسة أمور ينبغي أن يؤدّيها النظام العقاري
+
+
+#### 1. توزيع العملاء قبل أن يفتُروا
+
+عمر الاستفسار العقاري قصير. فإن ملأ مشترٍ نموذجًا في التاسعة مساءً ولم يكن أحد مسؤولًا عنه حتى بعد الظهر، فقد خاطب مطوّرين آخرين. والتوزيع التلقائي على مندوب متاح في الفرع المناسب، مع عدّاد استجابة أولى، هو أهم خاصية على الإطلاق.
+
+
+#### 2. منع تسجيل المشتري نفسه ثلاث مرات
+
+تُكتب أرقام الهواتف المصرية بثلاث صيغ على الأقل: 01012345678 و+201012345678 وبمسافات أو مقدّمة دولية. والنظام الذي يعدّها أشخاصًا مختلفين يراكم مشكلة تكرار تجعل كل تقرير خاطئًا. وتوحيد صيغة الرقم عند الإدخال مع تنبيه على المتشابه يحل المشكلة من مصدرها.
+
+
+#### 3. تتبّع الأقساط لا البيع وحده
+
+العقد الموقَّع بداية جدول سداد لا نهاية صفقة. وينبغي أن يولّد النظام خطةً من مقدَّم ومدة، وأن يتابع المحصَّل والمستحق والمتأخر، بتذكيرات قبل موعد الاستحقاق لا باكتشافٍ بعد شهر من التأخر.
+
+
+#### 4. اجعل العمولة محسوبة لا قابلة للتفاوض
+
+تتحوّل نهاية الشهر إلى نزاع حين يعجز الجميع عن توضيح ما أُبرم، وبكم، وما خُصم منه. أما أرقام المستحق والمدفوع والمتبقي لكل مندوب، مع كشف حساب قابل للطباعة، فتنهي النقاش.
+
+
+#### 5. امنح كل وحدة صفحةً تقصدها الزيارات
+
+إن كنت تدفع مقابل الإعلانات، فتوجيه الزيارات إلى موقع عام هدر. أما نشر أي وحدة كصفحة تتضمن نموذج تواصل وبيانات المندوب المسؤول فيحوّل ميزانية الإعلانات إلى استفسارات محسوبة.
+
+
+### مسألة اللغة العربية
+
+قد تعني عبارة "يدعم العربية" ترجمة القوائم فحسب، أو واجهةً معكوسة فعليًا من اليمين إلى اليسار. فاختبرها ببيانات حقيقية: اكتب اسم مشترٍ بالعربية، وسجّل نشاطًا بالعربية، وابحث عن الاثنين. فإن أخفق البحث أو انكسر التصميم، عاد فريقك إلى إكسل خلال شهر.
+
+
+### أسئلة تستحق أن تُطرح على أي مورّد
+
+
+
+- أرني ما يحدث حين يفتح مندوبان العميل نفسه في الوقت نفسه.
+
+
+- ولّد خطة سداد أمامي، ثم أرني شاشة المتأخرات.
+
+
+- هل أستطيع تصدير كل البيانات بصيغة مفتوحة دون فتح تذكرة دعم؟
+
+
+- من يرى أرقام العمولات، وهل ذلك مفروض في قاعدة البيانات أم مجرد إخفاء من الواجهة؟
+
+
+
+
+### اطّلع على نظام مبنيّ لهذا الغرض
+
+تبني فوكس سيستمز وتشغّل نظام CRM عقاري يتضمن توزيع العملاء بعدّاد استجابة، ومسارًا من سبع مراحل بتوقّع مرجَّح، وخطط أقساط بتذكيرات، وصرف عمولات، وصفحة قابلة للنشر لكل وحدة. وهو يعمل في بيئة الإنتاج اليوم، بالعربية والإنجليزية.
+
+## Pest Control Software: What Field Teams Actually Need
+
+- URL: https://foxsystemstech.com/articles/pest-control-software-egypt
+- Language: en · Published: 2026-09-23 · Category: Software
+- Summary: Routes, devices and proof — the three things a whiteboard cannot give you
+
+### This is not a sales pipeline
+
+A CRM built for closing deals does not help a dispatcher standing in front of a whiteboard at 7am, reshuffling a day because one technician called in sick. Pest control and facility hygiene are routing businesses with an evidence problem attached: you have to get people to sites efficiently, and you have to prove what was done when a client or an auditor asks.
+
+
+### Three problems software has to solve
+
+
+#### 1. Planning the round, and replanning it
+
+Tomorrow's work is a grid of technicians against days. When something changes, you need to move a job in seconds and see immediately whether an SLA is now at risk. Route optimisation on a day's jobs reduces driving time, but the more valuable part is simply that the plan lives somewhere other than one person's head.
+
+
+#### 2. Proving a device was reached
+
+A tick on a paper sheet signed at the end of the day proves nothing. Putting a QR code on every bait station, trap and monitor changes that: scanning it on site is the evidence the device was physically reached, and it builds a scan history per device over time. That history is what turns "we think there is a problem near the loading bay" into a pattern you can show a client.
+
+
+#### 3. Recording what was applied
+
+Chemical usage that lives nowhere becomes a serious problem the first time an incident or an audit asks what was applied, how much, and by whom. Capturing it at the visit is the only approach that survives scrutiny.
+
+
+### The client portal is a support-cost decision
+
+Most calls to a pest control office are customers asking when the next visit is, or requesting a copy of a report. A portal where clients see their own sites, visits, reports and invoices removes that traffic — and in a market where many clients operate in Arabic, it needs full right-to-left support, not translated labels.
+
+
+### What to check before buying
+
+
+
+- Can a technician use it in a phone browser, or does it need an app install on personal devices?
+
+
+- What happens where there is no signal — basements and cold stores are the usual problem?
+
+
+- Are permissions enforced in the database, so a client can never see another client's sites?
+
+
+- Can you export your own client and device register without asking the vendor?
+
+
+- Does the report format match what you issue today, or does it force you to change it?
+
+
+
+
+### A system built for this work
+
+Fox Systems runs a pest control CRM with a dispatch board by technician and day, route optimisation, technician check-in and out, QR-coded devices, structured service reports, contracts and invoicing, and a client portal in Arabic or English.
+
+## برنامج مكافحة الحشرات: ما تحتاجه فرق الخدمات الميدانية فعلًا
+
+- URL: https://foxsystemstech.com/ar/articles/pest-control-software-egypt
+- Language: ar · Published: 2026-09-23 · Category: البرمجيات
+- Summary: خطوط السير والأجهزة والإثبات — ثلاثة أمور لن تمنحك إياها السبورة
+
+### هذا ليس مسار مبيعات
+
+لا يعين نظام CRM المبني لإبرام الصفقات موزِّعًا يقف أمام سبورة في السابعة صباحًا يعيد ترتيب اليوم لأن فنيًّا مرض. فمكافحة الآفات ونظافة المنشآت عمل خطوط سير تعلوه مشكلة إثبات: عليك إيصال أشخاص إلى مواقع بكفاءة، وعليك إثبات ما جرى تنفيذه حين يسأل عميل أو مدقّق.
+
+
+### ثلاث مشكلات ينبغي أن يحلّها البرنامج
+
+
+#### 1. تخطيط خط السير، وإعادة تخطيطه
+
+عمل الغد شبكة من الفنيين في الأيام. وحين يتغيّر شيء، تحتاج إلى نقل مهمة في ثوانٍ وإلى أن ترى فورًا إن صارت اتفاقية مستوى خدمة في خطر. ويقلّل تحسين المسار وقت القيادة، لكن الأهم أن تبقى الخطة موجودة في مكان غير ذهن شخص واحد.
+
+
+#### 2. إثبات الوصول إلى الجهاز
+
+لا تثبت علامة على ورقة تُوقَّع في نهاية اليوم شيئًا. أما رمز QR على كل محطة طُعم ومصيدة وجهاز مراقبة فيغيّر ذلك: مسحه في الموقع إثبات على الوصول إلى الجهاز فعلًا، ويبني سجل مسح لكل جهاز مقترنًا بالوقت. وهذا السجل هو ما يحوّل "نظن أن ثمة مشكلة قرب رصيف التحميل" إلى نمط تستطيع عرضه على العميل.
+
+
+#### 3. تسجيل ما استُخدم
+
+يصبح استهلاك المبيدات غير المسجَّل في أي مكان مشكلةً كبيرة فور أن تسأل حادثة أو تدقيق عما استُخدم، وبأي كمية، وبواسطة من. وتسجيله وقت الزيارة هو الأسلوب الوحيد الذي يصمد أمام المراجعة.
+
+
+### بوابة العملاء قرار يتعلق بتكلفة الدعم
+
+معظم المكالمات الواردة إلى مكتب شركة مكافحة عملاءٌ يسألون عن موعد الزيارة التالية أو يطلبون نسخة من تقرير. وبوابة يرى فيها العميل مواقعه وزياراته وتقاريره وفواتيره ترفع هذا الضغط، وفي سوق يعمل كثير من عملائه بالعربية تحتاج البوابة إلى دعم كامل من اليمين إلى اليسار لا إلى ترجمة قوائم.
+
+
+### ما ينبغي التأكد منه قبل الشراء
+
+
+
+- هل يستطيع الفنيّ استخدامه من متصفح الهاتف أم يحتاج إلى تطبيق على جهازه الشخصي؟
+
+
+- ماذا يحدث عند انقطاع الشبكة، والطوابق السفلية والثلاجات هي المشكلة المعتادة؟
+
+
+- هل الصلاحيات مفروضة في قاعدة البيانات بحيث لا يرى عميل مواقع عميل آخر؟
+
+
+- هل تستطيع تصدير سجل عملائك وأجهزتك دون الرجوع إلى المورّد؟
+
+
+- هل يطابق شكل التقرير ما تُصدره حاليًا أم سيضطرك إلى تغييره؟
+
+
+
+
+### نظام مبنيّ لهذا العمل
+
+تشغّل فوكس سيستمز نظام إدارة مكافحة الآفات ويتضمن لوحة توزيع بالفني واليوم، وتحسين مسارات، وحضور الفنيين وانصرافهم، وأجهزة برموز QR، وتقارير خدمة منظَّمة، وعقودًا وفواتير، وبوابة عملاء بالعربية أو الإنجليزية.
+
+## Medical CRM for Pharmaceutical Field Teams in Egypt
+
+- URL: https://foxsystemstech.com/articles/medical-crm-pharma-egypt
+- Language: en · Published: 2026-09-23 · Category: CRM
+- Summary: Verified visits, sample accountability, and coverage you can measure
+
+### The reporting problem
+
+Every medical rep team runs on visit reports. The difficulty is that a report is a claim. A general CRM will happily record that a rep visited a clinic at 10am — because the rep typed it in, possibly from home. Once a manager suspects that, the whole dataset loses authority, and decisions go back to being made on instinct.
+
+GPS-verified check-in changes the nature of the record. When a rep can only check in from inside the institution's geofence, and location and accuracy are captured with the visit, a visit report stops being a claim and becomes evidence.
+
+
+### Samples are a custody problem, not a stock problem
+
+Sample stock is not ordinary inventory. It moves from a warehouse to a rep to a physician, it expires, and at any point you may need to account for a specific batch. That requires tracking by batch and expiry with a full audit trail — every unit issued to a rep accounted for, and alerts before a batch expires rather than a write-off discovered afterwards.
+
+
+### Coverage and frequency have to be measured, not reconstructed
+
+Coverage plans usually live in a spreadsheet that is already out of date by the time anyone reads it. The value of a field-force system is that it measures against the plan while the month is running — which HCPs and institutions are covered, how often, and by whom — so a gap can still be closed.
+
+
+### What to look for
+
+
+
+- Geofenced check-in with recorded location and accuracy, not just a timestamp.
+
+
+- Batch-level sample tracking with expiry alerts and an audit trail.
+
+
+- Order capture in the same place the visit is logged, so nothing is re-typed into another system.
+
+
+- Role-based access enforced properly — a rep sees their territory, a manager sees their team.
+
+
+- Genuine Arabic support with right-to-left layout, set per user.
+
+
+- A mobile experience a rep can use one-handed between appointments.
+
+
+
+
+### A note on data and privacy
+
+Field-force systems hold information about named healthcare professionals and their prescribing behaviour. That is commercially sensitive and, depending on what you record, personal data. Ask any vendor where it is stored, who can read it, and what the audit trail shows. A system that cannot answer those questions is a liability regardless of its features.
+
+
+### The system we build
+
+Fox Systems builds and runs a medical and pharmaceutical CRM with GPS-verified visits, sample batch tracking with audit trail, order management, coverage and frequency measurement, and an AI assistant that drafts follow-ups and detailing in Arabic or English.
+
+## نظام CRM طبي للفرق الميدانية في شركات الأدوية بمصر
+
+- URL: https://foxsystemstech.com/ar/articles/medical-crm-pharma-egypt
+- Language: ar · Published: 2026-09-23 · Category: CRM
+- Summary: زيارات موثَّقة، ومحاسبة على العيّنات، وتغطية يمكن قياسها
+
+### مشكلة التقارير
+
+يعمل كل فريق دعاية طبية على تقارير الزيارات. والمشكلة أن التقرير ادّعاء. فنظام CRM العام سيسجّل ببساطة أن المندوب زار العيادة في العاشرة، لأن المندوب كتب ذلك، وربما كتبه من منزله. وفور أن يشك مدير في ذلك تفقد البيانات كلها قيمتها، وتعود القرارات لتُتَّخذ بالحدس.
+
+ويغيّر تسجيل الحضور الموثَّق بـ GPS طبيعة السجل. فحين لا يستطيع المندوب تسجيل حضوره إلا من داخل النطاق الجغرافي للمؤسسة، ومع تسجيل الموقع ودقته، يتحوّل تقرير الزيارة من ادّعاء إلى دليل.
+
+
+### العيّنات مسألة عهدة لا مسألة مخزون
+
+مخزون العيّنات ليس مخزونًا عاديًا. فهو ينتقل من المخزن إلى المندوب إلى الطبيب، وتنتهي صلاحيته، وقد تحتاج في أي لحظة إلى المحاسبة على تشغيلة بعينها. ويستلزم ذلك تتبّعًا بالتشغيلة وتاريخ الانتهاء مع سجل تدقيق كامل: كل وحدة تُصرف للمندوب محسوبة، وتنبيهات قبل انتهاء التشغيلة بدل خسارة تُكتشف لاحقًا.
+
+
+### التغطية والتكرار ينبغي أن يُقاسا لا أن يُعاد تركيبهما
+
+تعيش خطط التغطية غالبًا في ملف إكسل يصبح قديمًا قبل أن يقرأه أحد. وقيمة نظام الفريق الميداني أنه يقيس على الخطة والشهر ما زال جاريًا: أي الأطباء والمؤسسات جرت تغطيتهم، وبأي تواتر، وبواسطة من، لتبقى الفجوة قابلة للسدّ.
+
+
+### ما ينبغي البحث عنه
+
+
+
+- تسجيل حضور بنطاق جغرافي مع تسجيل الموقع ودقته، لا مجرد توقيت.
+
+
+- تتبّع العيّنات بالتشغيلة مع تنبيهات انتهاء وسجل تدقيق.
+
+
+- تسجيل الطلبات في المكان نفسه الذي سُجّلت فيه الزيارة، فلا تُعاد كتابتها في نظام آخر.
+
+
+- صلاحيات حسب الدور مفروضة على نحو صحيح: يرى المندوب منطقته، ويرى المدير فريقه.
+
+
+- دعم عربي حقيقي باتجاه من اليمين إلى اليسار، لكل مستخدم على حدة.
+
+
+- تجربة على الهاتف يستطيع المندوب استخدامها بيد واحدة بين المواعيد.
+
+
+
+
+### ملاحظة عن البيانات والخصوصية
+
+تحتفظ أنظمة الفرق الميدانية بمعلومات عن أطباء بأسمائهم وعن سلوكهم في الوصف. وهذا حساس تجاريًا، وقد يُعدّ بيانات شخصية بحسب ما تسجّله. فاسأل أي مورّد: أين تُخزَّن البيانات، ومن يستطيع قراءتها، وما الذي يوضّحه سجل التدقيق. والنظام العاجز عن الإجابة عن ذلك مسؤولية عليك مهما بلغت مزاياه.
+
+
+### النظام الذي نبنيه
+
+تبني فوكس سيستمز وتشغّل نظام CRM طبي ودوائي يتضمن زيارات موثَّقة بـ GPS، وتتبّع تشغيلات العيّنات بسجل تدقيق، وإدارة طلبات، وقياس التغطية والتكرار، ومساعدًا بالذكاء الاصطناعي يكتب المتابعات والعروض بالعربية أو الإنجليزية.
+
+## HR and Payroll Software for Egypt, Saudi Arabia and Kuwait
+
+- URL: https://foxsystemstech.com/articles/hr-payroll-software-egypt-gulf
+- Language: en · Published: 2026-09-28 · Category: Software
+- Summary: Why regional payroll is a legal calculation, and what the software has to get right
+
+### Payroll is the law, applied every month
+
+A payslip in this region is the result of several legal rules at once: social insurance with its own ceilings, salary tax in bands, and deductions for unpaid leave. Each country has different rules, and each rule changes on a known date. A spreadsheet can hold one version of them. A company with staff in more than one country, or that keeps records for more than a year, needs the software to hold every version and know which one applied in which month.
+
+
+### Three countries, three systems
+
+
+
+- Egypt: social insurance on the insurable wage within the yearly ceiling, and salary tax calculated in the bands set by Law 7 of 2024.
+
+
+- Saudi Arabia: GOSI contributions for Saudi nationals, where employees who joined before and after July 2024 are on different schedules, and the new schedule rises each July until 2028.
+
+
+- Kuwait: PIFSS contributions for Kuwaiti nationals, including the supplementary part with its own ceiling.
+
+
+
+What matters is not only that these rates are right today, but that each is stored with the date it took effect. When the law changes, it should take one update, and last year's payslips must still show last year's figures.
+
+
+### Leave is also a legal entitlement
+
+Egypt's Labour Law 14 of 2025 sets annual leave at 15, 21, 30 or 45 days depending on service, age and the kind of work. Saudi and Kuwaiti law have their own entitlements. Leave also has to skip weekends and public holidays, and unpaid leave has to flow into payroll without anyone re-typing it. When the balance an employee sees and the deduction payroll makes come from the same rules, arguments about leave mostly disappear.
+
+
+### Attendance you can trust
+
+Attendance data is only as good as how it is collected. Fingerprint and face machines that push each punch straight to the system remove the monthly export and re-entry. For staff who work away from a machine, phone check-in should only be accepted inside the branch's geofence, with the location recorded.
+
+
+### Documents that expire
+
+In Saudi Arabia and Kuwait especially, an expired iqama or work permit means fines. HR software should store passports, residence permits, work permits and contracts privately per employee and warn well before each one expires.
+
+
+### What to look for
+
+
+
+- Dated legal rules for social insurance, tax and leave, per country.
+
+
+- A payroll run you can review: draft, check and approve, then locked.
+
+
+- Bilingual payslips that show each deduction and the rule behind it.
+
+
+- Fingerprint machine integration without manual imports.
+
+
+- Strict access: only HR and payroll see salaries; employees see their own.
+
+
+- Self-service on the phone for leave requests, payslips and check-in.
+
+
+- An API to pass payroll totals to your ERP or accounting system.
+
+
+
+
+### The system we build
+
+Fox Systems builds and runs Fox HR, an HR and payroll system for Egypt, Saudi Arabia and Kuwait. It includes dated legal rules, leave by law, ZKTeco-compatible attendance, document expiry alerts, recruitment and performance reviews, and the FoxBot assistant. You can watch the video tour or open a live demo on the product page. Plans are listed on our pricing page.
+
+## برنامج الموارد البشرية والرواتب لمصر والسعودية والكويت
+
+- URL: https://foxsystemstech.com/ar/articles/hr-payroll-software-egypt-gulf
+- Language: ar · Published: 2026-09-28 · Category: البرمجيات
+- Summary: لماذا تُعد الرواتب في المنطقة حسابًا قانونيًا، وما الذي يجب أن يُتقنه البرنامج
+
+### الرواتب قانونٌ يُطبَّق كل شهر
+
+قسيمة الراتب في منطقتنا نتيجة عدة قواعد قانونية معًا: تأمينات اجتماعية لها حدودها، وضريبة على شرائح، واستقطاعات للإجازات بدون أجر. ولكل دولة قواعدها، وكل قاعدة تتغير في تاريخ معروف. وقد يستوعب جدول إكسل نسخة واحدة منها، أما الشركة التي لديها موظفون في أكثر من دولة، أو تحتفظ بسجلات لأكثر من عام، فتحتاج إلى برنامج يحفظ كل نسخة ويعرف أيها طُبِّق في أي شهر.
+
+
+### ثلاث دول وثلاثة أنظمة
+
+
+
+- مصر: التأمينات الاجتماعية على الأجر التأميني في حدود الحد الأقصى السنوي، وضريبة كسب العمل وفق شرائح القانون 7 لسنة 2024.
+
+
+- السعودية: اشتراكات التأمينات الاجتماعية (GOSI) للمواطنين السعوديين، ويخضع من التحق بالعمل قبل يوليو 2024 وبعده لجدولين مختلفين، ويرتفع الجدول الجديد كل يوليو حتى 2028.
+
+
+- الكويت: اشتراكات المؤسسة العامة للتأمينات الاجتماعية للمواطنين الكويتيين، بما فيها الاشتراك التكميلي وحدّه الخاص.
+
+
+
+والمهم ليس صحة هذه النسب اليوم فقط، بل أن تُحفظ كل نسبة بتاريخ سريانها. فعندما يتغير القانون يكفي تحديث واحد، وتبقى قسائم العام الماضي بأرقام العام الماضي.
+
+
+### الإجازات حق قانوني كذلك
+
+يحدد قانون العمل المصري 14 لسنة 2025 الإجازة السنوية بـ 15 أو 21 أو 30 أو 45 يومًا بحسب مدة الخدمة والسن وطبيعة العمل، وللقانونين السعودي والكويتي استحقاقاتهما. ويجب ألا تُحتسب عطلات نهاية الأسبوع والعطلات الرسمية، وأن تنتقل الإجازات بدون أجر إلى الرواتب دون إعادة إدخال. وحين يأتي الرصيد الذي يراه الموظف والاستقطاع الذي تُجريه الرواتب من القواعد نفسها، تختفي معظم الخلافات حول الإجازات.
+
+
+### حضور يمكن الوثوق به
+
+لا تكون بيانات الحضور أدق من طريقة جمعها. فأجهزة البصمة والوجه التي ترسل كل بصمة إلى النظام مباشرةً تُغني عن التصدير الشهري وإعادة الإدخال. أما من يعمل بعيدًا عن الجهاز فلا يُقبل تسجيله من الهاتف إلا داخل النطاق الجغرافي للفرع، مع حفظ الموقع.
+
+
+### مستندات تنتهي صلاحيتها
+
+في السعودية والكويت خاصةً، تعني الإقامة أو تصريح العمل المنتهي غرامات. لذا يجب أن يحفظ البرنامج جوازات السفر والإقامات وتصاريح العمل والعقود بخصوصية لكل موظف، وأن ينبّه قبل انتهاء كل منها بوقت كافٍ.
+
+
+### ما ينبغي البحث عنه
+
+
+
+- قواعد قانونية مؤرّخة للتأمينات والضريبة والإجازات في كل دولة.
+
+
+- دورة رواتب قابلة للمراجعة: مسودة ثم مراجعة ثم اعتماد، فتُقفل بعده.
+
+
+- قسائم رواتب بالعربية والإنجليزية توضح كل استقطاع والقاعدة التي يستند إليها.
+
+
+- ربط أجهزة البصمة دون استيراد يدوي.
+
+
+- صلاحيات صارمة: لا يرى الرواتب إلا الموارد البشرية والرواتب، ويرى كل موظف بياناته.
+
+
+- خدمة ذاتية من الهاتف لطلب الإجازات وعرض القسائم وتسجيل الحضور.
+
+
+- واجهة API لنقل إجماليات الرواتب إلى نظام ERP أو برنامج الحسابات.
+
+
+
+
+### النظام الذي نبنيه
+
+تبني فوكس سيستمز وتشغّل فوكس للموارد البشرية، نظام الموارد البشرية والرواتب لمصر والسعودية والكويت. ويتضمن قواعد قانونية مؤرّخة، وإجازات وفق القانون، وحضورًا متوافقًا مع أجهزة ZKTeco، وتنبيهات انتهاء المستندات، والتوظيف وتقييم الأداء، والمساعد فوكس بوت. ويمكنك مشاهدة الجولة بالفيديو أو فتح نسخة تجريبية حية من صفحة المنتج، والباقات موضحة في صفحة الأسعار.
+
+## Payroll in Saudi Arabia: Wage Protection, Mudad and GOSI
+
+- URL: https://foxsystemstech.com/articles/saudi-payroll-wps-mudad
+- Language: en · Published: 2026-09-29 · Category: Software
+- Summary: What a Saudi payroll has to produce each month, and where companies usually slip
+
+### Paying salaries is only half the job
+
+In Saudi Arabia, paying staff on time is not enough: the company also has to prove it. The Wage Protection System of the Ministry of Human Resources and Social Development compares what each employee was actually paid with what their contract and records say. Gaps between the two, late salaries or missing files can lead to penalties and restrictions on the ministry's services. So a Saudi payroll has to produce three things every month: the salaries, the bank payment and the wage file.
+
+
+### The wage file and Mudad
+
+Wage files are submitted through an approved platform, most commonly Mudad. The file lists each employee with their ID or iqama number, bank account (IBAN), basic salary, housing allowance, other earnings and deductions. The layout your account expects is shown inside the platform, and it can differ from one account to another, so the safest approach is a payroll system that exports the file directly from the approved run, with the columns set once to match your template.
+
+Most rejected files come from a small list of causes: an IBAN that fails its check digits, an iqama number that does not match the employee, a salary that differs from the registered contract, or an employee who left but is still in the file. A good payroll system checks these before the file is exported, not after the bank or the platform rejects it.
+
+
+### GOSI contributions
+
+For Saudi employees, both the employer and the employee contribute to GOSI, and employees who joined the labour market after July 2024 follow a newer schedule that rises each July until 2028. For non-Saudi employees, the employer pays the occupational hazards contribution. Each rate applies from a date, so payroll software should store every rate with the date it took effect and apply the right one for each month, including when you recalculate an old month.
+
+
+### Overtime and end of service
+
+The Saudi Labour Law pays overtime at the hourly wage plus 50% of the basic hourly wage, and work on rest days and official holidays counts as overtime. End-of-service benefit is half a month's wage for each of the first five years and a full month for each year after that, reduced on resignation depending on years of service. Both are easy to get wrong in a spreadsheet, and both are easy to check once the system shows how each figure was calculated.
+
+
+### A monthly checklist
+
+
+
+- Attendance and approved overtime closed for the month.
+
+
+- New joiners, leavers and salary changes entered before the run.
+
+
+- Payroll run reviewed as a draft, then approved and locked.
+
+
+- IBANs and ID numbers checked, then the wage file exported from the approved run.
+
+
+- Salaries paid, and the wage file submitted on time.
+
+
+- Payslips released to employees, showing each earning and deduction.
+
+
+
+
+### The system we build
+
+Fox HR runs Saudi payroll next to Egyptian and Kuwaiti payroll: GOSI with dated rules, overtime from attendance, loans and advances, and a Mudad/WPS export with IBAN and ID checks. You can compare it with other HR platforms on our comparison page, open a live demo, or book a walkthrough.
+
+## الرواتب في السعودية: حماية الأجور ومدد والتأمينات الاجتماعية
+
+- URL: https://foxsystemstech.com/ar/articles/saudi-payroll-wps-mudad
+- Language: ar · Published: 2026-09-29 · Category: البرمجيات
+- Summary: ما الذي يجب أن تُخرجه دورة الرواتب السعودية كل شهر، وأين تتعثر الشركات عادةً
+
+### صرف الرواتب نصف المهمة فقط
+
+في السعودية لا يكفي أن تصرف الرواتب في موعدها، بل يجب أن تُثبت ذلك. فنظام حماية الأجور التابع لوزارة الموارد البشرية والتنمية الاجتماعية يقارن ما صُرف فعلًا لكل موظف بما يرد في عقده وسجلاته. وقد يؤدي الفرق بينهما، أو تأخر الرواتب، أو عدم رفع الملفات، إلى غرامات وقيود على خدمات الوزارة. لذا يجب أن تُخرج دورة الرواتب السعودية ثلاثة أشياء كل شهر: الرواتب، والتحويل البنكي، وملف الأجور.
+
+
+### ملف الأجور ومنصة مدد
+
+تُرفع ملفات الأجور عبر منصة معتمدة، وأكثرها استخدامًا منصة مدد. ويتضمن الملف كل موظف برقم الهوية أو الإقامة، والحساب البنكي (IBAN)، والراتب الأساسي، وبدل السكن، والإضافات والاستقطاعات الأخرى. ويظهر التنسيق المطلوب داخل المنصة، وقد يختلف من حساب إلى آخر، لذا فالأسلم نظام رواتب يُصدر الملف مباشرةً من الدورة المعتمدة، مع ضبط الأعمدة مرة واحدة لتطابق نموذجك.
+
+وترجع معظم الملفات المرفوضة إلى أسباب قليلة: رقم IBAN لا يجتاز خانات التحقق، أو رقم إقامة لا يطابق الموظف، أو راتب يختلف عن العقد المسجل، أو موظف ترك العمل وما زال في الملف. والنظام الجيد يفحص هذه الأخطاء قبل التصدير، لا بعد أن يرفض البنك أو المنصة الملف.
+
+
+### اشتراكات التأمينات الاجتماعية
+
+يشترك صاحب العمل والموظف السعودي معًا في التأمينات الاجتماعية، ويخضع من دخل سوق العمل بعد يوليو 2024 لجدول أحدث يرتفع كل يوليو حتى 2028. أما الموظف غير السعودي فيدفع عنه صاحب العمل اشتراك الأخطار المهنية. ولكل نسبة تاريخ سريان، لذا يجب أن يحفظ برنامج الرواتب كل نسبة بتاريخها ويطبّق الصحيحة على كل شهر، حتى عند إعادة احتساب شهر قديم.
+
+
+### العمل الإضافي ومكافأة نهاية الخدمة
+
+يحسب نظام العمل السعودي أجر العمل الإضافي بأجر الساعة مضافًا إليه 50% من أجر الساعة الأساسي، ويُعد العمل في أيام الراحة والعطلات الرسمية عملًا إضافيًا. وتُحتسب مكافأة نهاية الخدمة بنصف شهر عن كل سنة من السنوات الخمس الأولى وشهر كامل عن كل سنة بعدها، وتُخفَّض عند الاستقالة بحسب مدة الخدمة. وكلاهما سهل الخطأ في جدول إكسل، وسهل المراجعة حين يوضح النظام طريقة حساب كل رقم.
+
+
+### قائمة مراجعة شهرية
+
+
+
+- إقفال الحضور والعمل الإضافي المعتمد للشهر.
+
+
+- إدخال الموظفين الجدد والمغادرين وتغييرات الرواتب قبل الدورة.
+
+
+- مراجعة دورة الرواتب مسودةً، ثم اعتمادها وإقفالها.
+
+
+- فحص أرقام IBAN والهويات، ثم تصدير ملف الأجور من الدورة المعتمدة.
+
+
+- صرف الرواتب ورفع ملف الأجور في موعده.
+
+
+- إتاحة قسائم الرواتب للموظفين موضحًا فيها كل إضافة واستقطاع.
+
+
+
+
+### النظام الذي نبنيه
+
+يدير فوكس للموارد البشرية رواتب السعودية إلى جانب رواتب مصر والكويت: التأمينات بقواعد مؤرّخة، والعمل الإضافي من الحضور، والقروض والسلف، وتصدير ملف مدد وحماية الأجور مع فحص IBAN والهويات. ويمكنك مقارنته بمنصات الموارد البشرية الأخرى في صفحة المقارنة، أو فتح نسخة تجريبية حية، أو حجز عرض عملي.
+
+## Medical Rep App: What Pharma Reps and Managers Need
+
+- URL: https://foxsystemstech.com/articles/medical-rep-app
+- Language: en · Published: 2026-09-29 · Category: Software
+- Summary: How to choose a medical representative app: what the rep needs in the field, what the manager needs to measure, and why Arabic and offline matter
+
+### Two people, two different needs
+
+A medical rep wants an app that is quick: see today's doctors, record the visit, give samples, take an order and move on. The sales manager wants to know whether the visits really happened, whether the right doctors were covered, and whether the calls are turning into sales. A good medical rep app serves both without making the rep type twice.
+
+
+### What the rep needs
+
+
+
+- A daily plan built from the cycle plan: which doctors and pharmacies, in which order.
+
+
+- One-tap check-in at the clinic or hospital, confirmed by location.
+
+
+- Product presentation on the phone or tablet, with the right slides for each specialty.
+
+
+- Samples with a signature: the batch comes out of the rep's stock and the doctor signs on screen.
+
+
+- Orders from pharmacies, sent to the distributor without paperwork.
+
+
+- Work without signal: hospitals and basements have none, and nothing should be lost.
+
+
+- Expenses with a photo of the receipt.
+
+
+
+
+### What the manager needs
+
+
+
+- Proof of visits: check-in accepted only within the institution's area, with the location recorded.
+
+
+- Coverage and frequency per doctor class, against the plan.
+
+
+- Sample custody from warehouse to rep to doctor, by batch and expiry date.
+
+
+- Sales against calls: distributor sales imported and compared with the visits made.
+
+
+- Targets and incentives calculated from verified work, so the bonus discussion is about facts.
+
+
+
+
+### Why Arabic and offline matter
+
+Many reps in Egypt and the Gulf prefer to work in Arabic, and many spend a large part of the day in buildings with no signal. An app that fails on either point is quietly abandoned, and the data goes back to WhatsApp messages and Excel sheets. Before choosing, test both: switch the phone to Arabic, turn on airplane mode, record a full visit, then turn the signal back on and check that it arrived.
+
+
+### The system we build
+
+Fox Medical CRM covers the list above: GPS-verified visits, e-detailing, samples by batch with signatures, orders, expenses, offline work, sales-data import, and targets and incentives, in Arabic and English. See how it compares with global pharma CRMs on our comparison page, open a live demo, or book a walkthrough.
+
+## برنامج المندوب الطبي: ما يحتاجه المندوب ومدير المبيعات فعلًا
+
+- URL: https://foxsystemstech.com/ar/articles/medical-rep-app
+- Language: ar · Published: 2026-09-29 · Category: البرمجيات
+- Summary: العمل اليومي لمندوب الأدوية، والخصائص التي تجعله قابلًا للقياس
+
+### شخصان واحتياجان مختلفان
+
+يريد المندوب الطبي تطبيقًا سريعًا: يرى أطباء اليوم، ويسجل الزيارة، ويسلّم العينات، ويأخذ الطلبية، ثم ينتقل إلى التالي. أما مدير المبيعات فيريد أن يعرف هل تمت الزيارات فعلًا، وهل غُطّي الأطباء المستهدفون، وهل تتحول الزيارات إلى مبيعات. وبرنامج المندوب الطبي الجيد يخدم الاثنين دون أن يكتب المندوب البيانات مرتين.
+
+
+### ما يحتاجه المندوب
+
+
+
+- خطة يومية مأخوذة من خطة الدورة: أي الأطباء والصيدليات، وبأي ترتيب.
+
+
+- تسجيل وصول بلمسة واحدة في العيادة أو المستشفى، مؤكد بالموقع.
+
+
+- عرض المنتجات على الهاتف أو الجهاز اللوحي، بالشرائح المناسبة لكل تخصص.
+
+
+- عينات بتوقيع الطبيب: تُخصم التشغيلة من مخزون المندوب ويوقّع الطبيب على الشاشة.
+
+
+- طلبيات الصيدليات تُرسل إلى الموزع دون أوراق.
+
+
+- العمل دون إشارة: المستشفيات والطوابق السفلية بلا إشارة، ويجب ألا يضيع شيء.
+
+
+- المصروفات مع صورة الإيصال.
+
+
+
+
+### ما يحتاجه المدير
+
+
+
+- إثبات الزيارات: لا يُقبل تسجيل الوصول إلا داخل نطاق المؤسسة، مع حفظ الموقع.
+
+
+- التغطية ومعدل الزيارات لكل فئة من الأطباء مقارنةً بالخطة.
+
+
+- عهدة العينات من المخزن إلى المندوب إلى الطبيب، بالتشغيلة وتاريخ الصلاحية.
+
+
+- المبيعات مقابل الزيارات: استيراد مبيعات الموزع ومقارنتها بالزيارات المنفذة.
+
+
+- الأهداف والحوافز محسوبة من العمل الموثّق، فيكون نقاش الحافز حول حقائق.
+
+
+
+
+### لماذا تهم العربية والعمل دون اتصال
+
+يفضّل كثير من المندوبين في مصر والخليج العمل بالعربية، ويقضي كثير منهم جزءًا كبيرًا من يومه في مبانٍ بلا إشارة. والتطبيق الذي يتعثر في أي منهما يُهجر بهدوء، فتعود البيانات إلى رسائل واتساب وجداول إكسل. لذا اختبر الأمرين قبل الاختيار: حوّل الهاتف إلى العربية، وفعّل وضع الطيران، وسجّل زيارة كاملة، ثم أعد الإشارة وتحقق من وصولها.
+
+
+### النظام الذي نبنيه
+
+يغطي فوكس للمبيعات الطبية القائمة السابقة: زيارات موثّقة بالموقع، وعرض إلكتروني للمنتجات، وعينات بالتشغيلة مع التوقيع، وطلبيات، ومصروفات، وعمل دون اتصال، واستيراد بيانات المبيعات، والأهداف والحوافز، بالعربية والإنجليزية. اطّلع على مقارنته بأنظمة الأدوية العالمية في صفحة المقارنة، أو افتح نسخة تجريبية حية، أو احجز عرضًا عمليًا.
+
+## E-detailing for Pharma Reps: A Practical Guide
+
+- URL: https://foxsystemstech.com/articles/e-detailing-pharma
+- Language: en · Published: 2026-09-29 · Category: Software
+- Summary: How to move product presentations to the tablet, and what to measure once you do
+
+### What e-detailing is
+
+E-detailing means presenting a product to a doctor from a phone or tablet instead of a printed leaflet. The slides are the same message the marketing team approved, but now every presentation is recorded: which product, which slides, and how long the doctor spent on each one.
+
+
+### Why it is worth doing
+
+
+
+- One approved message: every rep shows the current version; old leaflets disappear.
+
+
+- Evidence the product was presented, attached to the visit itself.
+
+
+- Learning which slides work: if doctors skip the efficacy slide and linger on dosing, the next deck changes.
+
+
+- Lower printing costs and faster updates when a message changes.
+
+
+
+
+### Starting well
+
+
+
+- Begin with your top two or three products and eight to twelve slides each. Shorter decks get finished.
+
+
+- Keep one idea per slide, with large text readable at arm's length.
+
+
+- Order the slides for a three-minute conversation, and put the key message in the first three.
+
+
+- Add a short note for the rep on each slide: what to say and which question to ask.
+
+
+- Make sure the presentation works without signal: it will be used in hospitals.
+
+
+
+
+### What to measure
+
+
+
+- Share of visits with a presentation, by rep and by product.
+
+
+- Average time per slide, to find the slides doctors actually read.
+
+
+- Completion: how often the deck is shown to the end.
+
+
+- Presentations against sales, once distributor sales are imported.
+
+
+
+Read these as signals, not as grades: a short presentation to a busy consultant can be a good visit. Use them to improve the decks and to coach, not to punish.
+
+
+### The system we build
+
+Fox Medical CRM includes e-detailing: slide decks per product, a presenter that records the time on each slide with the visit, works offline, and reports on the slides that hold attention. You can try it in the live demo or book a walkthrough.
+
+## العرض الإلكتروني للمنتجات الطبية (e-detailing): دليل عملي للمندوبين
+
+- URL: https://foxsystemstech.com/ar/articles/e-detailing-pharma
+- Language: ar · Published: 2026-09-29 · Category: البرمجيات
+- Summary: كيف تنقل عروض المنتجات إلى الجهاز اللوحي، وماذا تقيس بعد ذلك
+
+### ما العرض الإلكتروني للمنتجات؟
+
+العرض الإلكتروني (e-detailing) هو أن يعرض المندوب المنتج على الطبيب من الهاتف أو الجهاز اللوحي بدلًا من النشرة المطبوعة. والشرائح هي الرسالة نفسها التي اعتمدها فريق التسويق، لكن كل عرض يُسجَّل الآن: أي منتج، وأي شرائح، وكم من الوقت قضى الطبيب على كل منها.
+
+
+### لماذا يستحق التطبيق
+
+
+
+- رسالة معتمدة واحدة: يعرض كل مندوب النسخة الحالية، وتختفي النشرات القديمة.
+
+
+- دليل على عرض المنتج مرتبط بالزيارة نفسها.
+
+
+- معرفة الشرائح المؤثرة: إذا تجاوز الأطباء شريحة الفعالية وتوقفوا عند الجرعات، تتغير النسخة التالية.
+
+
+- تكلفة طباعة أقل وتحديث أسرع عند تغيّر الرسالة.
+
+
+
+
+### بداية صحيحة
+
+
+
+- ابدأ بأهم منتجين أو ثلاثة، من ثماني شرائح إلى اثنتي عشرة لكل منتج؛ فالعروض الأقصر تُستكمل.
+
+
+- فكرة واحدة لكل شريحة، بخط كبير يُقرأ من مسافة ذراع.
+
+
+- رتّب الشرائح لمحادثة مدتها ثلاث دقائق، وضع الرسالة الأساسية في الشرائح الثلاث الأولى.
+
+
+- أضف ملاحظة قصيرة للمندوب على كل شريحة: ماذا يقول وأي سؤال يطرح.
+
+
+- تأكد من أن العرض يعمل دون إشارة، فسيُستخدم داخل المستشفيات.
+
+
+
+
+### ماذا تقيس
+
+
+
+- نسبة الزيارات التي تضمنت عرضًا لكل مندوب ولكل منتج.
+
+
+- متوسط الوقت لكل شريحة لمعرفة الشرائح التي يقرؤها الأطباء فعلًا.
+
+
+- الاكتمال: كم مرة يُعرض العرض حتى نهايته.
+
+
+- العروض مقابل المبيعات بعد استيراد مبيعات الموزع.
+
+
+
+اقرأ هذه الأرقام مؤشرات لا درجات: فالعرض القصير لاستشاري مشغول قد يكون زيارة جيدة. استخدمها لتحسين العروض وتوجيه المندوبين، لا للعقاب.
+
+
+### النظام الذي نبنيه
+
+يتضمن فوكس للمبيعات الطبية العرض الإلكتروني: عروض شرائح لكل منتج، وأداة عرض تسجل الوقت على كل شريحة ضمن الزيارة، وتعمل دون اتصال، وتقارير عن الشرائح التي تجذب الانتباه. يمكنك تجربته في النسخة التجريبية الحية أو حجز عرض عملي.
+
+## Enterprise IT Infrastructure in 2026: AI-Native Foundations
+
+- URL: https://foxsystemstech.com/articles/ai-infrastructure-2026
+- Language: en · Published: 2026-04-10 · Category: Infrastructure
+- Summary: Build a resilient foundation for the AI era
+
+### The Paradigm Shift to AI-Native Infrastructure
+
+In 2026, the landscape of enterprise IT has undergone a fundamental transformation. We have moved beyond simply "using AI" to building "AI-native" foundations. This means that the underlying infrastructure—servers, networks, and storage—is designed from the ground up to support the massive data processing and real-time inference requirements of modern artificial intelligence.
+
+For businesses in Egypt and the Middle East, this shift represents a unique opportunity to leapfrog legacy systems. At Fox Systems, we are seeing a surge in demand for infrastructure that doesn't just host applications but actively manages them using intelligent automation.
+
+
+### Key Pillars of 2026 IT Infrastructure
+
+
+#### 1. Self-Healing Networks
+
+Modern networks now utilize predictive analytics to identify potential bottlenecks or hardware failures before they occur. By the time a human administrator would have noticed a slowdown, an AI-native network has already rerouted traffic and initiated a support ticket. This level of resilience is critical for companies operating across multiple branches where downtime translates directly to lost revenue.
+
+
+#### 2. Edge Computing Integration
+
+As IoT devices proliferate, processing data at the "edge"—closer to where it's generated—has become essential. Whether it's a manufacturing plant in 6th of October City or a retail chain in Cairo, edge computing reduces latency and bandwidth costs by filtering data locally before sending only the most relevant insights to the central cloud.
+
+
+#### 3. Sustainable Data Centers
+
+With global focus on ESG (Environmental, Social, and Governance) goals, 2026 is the year of the "Green Data Center." Modern infrastructure now prioritizes energy efficiency, using AI to optimize cooling systems and power distribution. This not only helps the planet but significantly reduces the operational costs for large-scale enterprises.
+
+
+### Why the Foundation Matters
+
+Many organizations make the mistake of trying to run advanced AI models on aging hardware. This leads to "technical debt" that can stifle innovation for years. A robust, AI-native foundation ensures that your business can scale rapidly, integrate new technologies seamlessly, and maintain a high level of security.
+
+
+### Conclusion
+
+The future of IT is not just about faster processors; it's about smarter systems. By investing in AI-native infrastructure today, enterprises are securing their place in the digital economy of tomorrow. Fox Systems is committed to being your partner in this journey, providing the expertise and hardware needed to build a truly resilient foundation.
+
+## بنية تقنية المعلومات في 2026: أسس قائمة على الذكاء الاصطناعي
+
+- URL: https://foxsystemstech.com/ar/articles/ai-infrastructure-2026
+- Language: ar · Published: 2026-04-10 · Category: البنية التحتية
+- Summary: بناء أساس مرن لعصر الذكاء الاصطناعي
+
+### التحول الجذري نحو البنية التحتية القائمة على الذكاء الاصطناعي
+
+في عام 2026، شهد مشهد تكنولوجيا المعلومات للمؤسسات تحولاً جوهرياً. لقد انتقلنا إلى ما هو أبعد من مجرد "استخدام الذكاء الاصطناعي" إلى بناء أسس "قائمة على الذكاء الاصطناعي". وهذا يعني أن البنية التحتية الأساسية - الخوادم والشبكات والتخزين - مصممة من الألف إلى الياء لدعم متطلبات معالجة البيانات الضخمة والاستدلال في الوقت الفعلي للذكاء الاصطناعي الحديث.
+
+بالنسبة للشركات في مصر والشرق الأوسط، يمثل هذا التحول فرصة فريدة لتجاوز الأنظمة القديمة. في فوكس سيستمز، نشهد طفرة في الطلب على البنية التحتية التي لا تستضيف التطبيقات فحسب، بل تديرها بنشاط باستخدام الأتمتة الذكية.
+
+
+### الركائز الأساسية للبنية التحتية لتكنولوجيا المعلومات لعام 2026
+
+
+#### 1. الشبكات ذاتية الإصلاح
+
+تستخدم الشبكات الحديثة الآن التحليلات التنبؤية لتحديد الاختناقات المحتملة أو أعطال الأجهزة قبل حدوثها. بحلول الوقت الذي يلاحظ فيه المسؤول البشري تباطؤاً، تكون الشبكة القائمة على الذكاء الاصطناعي قد قامت بالفعل بإعادة توجيه حركة المرور وبدأت تذكرة دعم. هذا المستوى من المرونة أمر بالغ الأهمية للشركات التي تعمل عبر فروع متعددة حيث يترجم وقت التوقف مباشرة إلى خسارة في الإيرادات.
+
+
+#### 2. تكامل الحوسبة الحافية (Edge Computing)
+
+مع انتشار أجهزة إنترنت الأشياء، أصبح معالجة البيانات عند "الحافة" - بالقرب من مكان إنتاجها - أمراً ضرورياً. سواء كان مصنعاً في مدينة السادس من أكتوبر أو سلسلة متاجر في القاهرة، فإن الحوسبة الحافية تقلل من زمن الوصول وتكاليف النطاق الترددي عن طريق تصفية البيانات محلياً قبل إرسال الرؤى الأكثر صلة فقط إلى السحابة المركزية.
+
+
+#### 3. مراكز البيانات المستدامة
+
+مع التركيز العالمي على الأهداف البيئية والاجتماعية وحوكمة الشركات (ESG)، فإن عام 2026 هو عام "مركز البيانات الأخضر". تعطي البنية التحتية الحديثة الآن الأولوية لكفاءة الطاقة، باستخدام الذكاء الاصطناعي لتحسين أنظمة التبريد وتوزيع الطاقة. هذا لا يساعد الكوكب فحسب، بل يقلل بشكل كبير من التكاليف التشغيلية للمؤسسات الكبيرة.
+
+
+### لماذا يهم الأساس
+
+ترتكب العديد من المؤسسات خطأ محاولة تشغيل نماذج ذكاء اصطناعي متقدمة على أجهزة قديمة. يؤدي هذا إلى "دين تقني" يمكن أن يخنق الابتكار لسنوات. يضمن الأساس القوي القائم على الذكاء الاصطناعي أن عملك يمكن أن يتوسع بسرعة، ويدمج التقنيات الجديدة بسلاسة، ويحافظ على مستوى عالٍ من الأمان.
+
+
+### الخلاصة
+
+مستقبل تكنولوجيا المعلومات لا يتعلق فقط بمعالجات أسرع؛ بل يتعلق بأنظمة أذكى. من خلال الاستثمار في البنية التحتية القائمة على الذكاء الاصطناعي اليوم، تضمن المؤسسات مكانها في الاقتصاد الرقمي للغد. تلتزم فوكس سيستمز بأن تكون شريكك في هذه الرحلة، حيث توفر الخبرة والأجهزة اللازمة لبناء أساس مرن حقاً.
+
+## Why 2026 is the Definitive Year for SMEs to Adopt Odoo ERP
+
+- URL: https://foxsystemstech.com/articles/odoo-erp-sme-2026
+- Language: en · Published: 2026-04-08 · Category: Software
+- Summary: Unlock your business potential with modular ERP
+
+### The SME Challenge in a Digital-First World
+
+Small and Medium Enterprises (SMEs) have always faced the challenge of "doing more with less." In 2026, this challenge is amplified by a global market that expects instant responses, personalized service, and seamless digital experiences. To compete, SMEs can no longer rely on fragmented spreadsheets or disconnected software tools. They need a unified "brain" for their business.
+
+This is where Odoo ERP comes in. As an official Odoo partner, Fox Systems has witnessed firsthand how this modular platform can transform a struggling business into a streamlined powerhouse.
+
+
+### The Modular Advantage
+
+One of the biggest myths about ERP (Enterprise Resource Planning) systems is that they are only for giant corporations. Odoo shatters this myth with its modular approach. You don't have to implement everything at once.
+
+
+#### Start Small, Scale Fast
+
+An SME might start with just the Accounting and Inventory modules. As they grow, they can easily add CRM, E-commerce, Manufacturing, or Human Resources. This "pay-as-you-grow" model is perfect for the fluctuating budgets of growing businesses in the Middle East.
+
+
+### Conclusion
+
+2026 is not just another year; it's a turning point for digital maturity. For SMEs, Odoo ERP is no longer an optional upgrade—it's the foundation for survival and growth. Let Fox Systems help you unlock the full potential of your business with a solution that grows with you.
+
+## لماذا 2026 هو عام Odoo ERP للشركات الصغيرة والمتوسطة
+
+- URL: https://foxsystemstech.com/ar/articles/odoo-erp-sme-2026
+- Language: ar · Published: 2026-04-08 · Category: البرمجيات
+- Summary: أطلق العنان لإمكانيات عملك مع نظام ERP المعياري
+
+### تحدي الشركات الصغيرة والمتوسطة في عالم رقمي أولاً
+
+لطالما واجهت الشركات الصغيرة والمتوسطة تحدي "فعل المزيد بموارد أقل". في عام 2026، يتضاعف هذا التحدي بسبب سوق عالمي يتوقع استجابة فورية وخدمة شخصية وتجارب رقمية سلسة. للمنافسة، لم يعد بإمكان الشركات الصغيرة والمتوسطة الاعتماد على جداول البيانات المجزأة أو أدوات البرمجيات المنفصلة. إنهم بحاجة إلى "عقل" موحد لأعمالهم.
+
+هنا يأتي دور Odoo ERP. كشريك رسمي لأودو، شهدت فوكس سيستمز بشكل مباشر كيف يمكن لهذه المنصة المعيارية أن تحول الأعمال المتعثرة إلى قوة دفع انسيابية.
+
+
+### الميزة المعيارية
+
+أحد أكبر الأساطير حول أنظمة ERP (تخطيط موارد المؤسسات) هي أنها مخصصة فقط للشركات العملاقة. يحطم أودو هذه الأسطورة بنهجه المعياري. ليس عليك تنفيذ كل شيء دفعة واحدة.
+
+
+#### ابدأ صغيراً، وتوسع بسرعة
+
+قد تبدأ الشركة الصغيرة والمتوسطة بوحدات المحاسبة و المخزون فقط. ومع نموها، يمكنها بسهولة إضافة إدارة علاقات العملاء (CRM)، أو التجارة الإلكترونية، أو التصنيع، أو الموارد البشرية. هذا النموذج "ادفع مقابل ما تحتاجه للنمو" مثالي للميزانيات المتقلبة للشركات النامية في الشرق الأوسط.
+
+
+### الخلاصة
+
+2026 ليس مجرد عام آخر؛ إنه نقطة تحول للنضج الرقمي. بالنسبة للشركات الصغيرة والمتوسطة، لم يعد Odoo ERP ترقية اختيارية - إنه الأساس للبقاء والنمو. دع فوكس سيستمز تساعد في إطلاق العنان للإمكانيات الكاملة لعملك بحل ينمو معك.
+
+## Cybersecurity in 2026: Protecting the Distributed Workforce
+
+- URL: https://foxsystemstech.com/articles/cybersecurity-distributed-workforce-2026
+- Language: en · Published: 2026-04-05 · Category: Cybersecurity
+- Summary: Secure your business in a borderless world
+
+### The Death of the Traditional Perimeter
+
+Remember when "securing the office" meant putting up a strong firewall and making sure the doors were locked? Those days are long gone. In 2026, the "office" is wherever your employees happen to be—a home office in Maadi, a co-working space in Dubai, or a cafe in Alexandria.
+
+This distributed workforce has created a massive "attack surface" for cybercriminals. At Fox Systems, we've seen a shift in how successful companies approach security: they've moved from "Trust but Verify" to "Never Trust, Always Verify."
+
+
+### The Zero Trust Architecture
+
+The cornerstone of cybersecurity in 2026 is Zero Trust. This framework assumes that threats could be anywhere—even inside your network. Every user, device, and application must be continuously authenticated and authorized.
+
+
+### Conclusion
+
+Cybersecurity is not a "set it and forget it" project; it's a continuous process of adaptation. By focusing on identity and leveraging AI, businesses can protect their distributed workforce and maintain trust in a digital-first world. Fox Systems provides the tools and expertise to keep your business secure in 2026 and beyond.
+
+## الأمن السيبراني في عام 2026: حماية القوى العاملة الموزعة
+
+- URL: https://foxsystemstech.com/ar/articles/cybersecurity-distributed-workforce-2026
+- Language: ar · Published: 2026-04-05 · Category: الأمن
+- Summary: استراتيجيات أساسية للأمن بلا حدود
+
+### محيط الأمان الجديد
+
+لقد انتهى نهج "القلعة والخندق" التقليدي للأمن السيبراني رسمياً. في عام 2026، أصبح المحيط هو المكان الذي يتواجد فيه موظفوك - في المنزل، أو في المقهى، أو أثناء التنقل بين الفروع. تتطلب هذه القوى العاملة الموزعة بنية "ثقة معدومة" (Zero Trust) تتحقق من كل طلب، بغض النظر عن مصدره.
+
+
+### الاستراتيجيات الرئيسية لعام 2026
+
+
+#### 1. الهوية هي المحيط الجديد
+
+في عام 2026، نركز على تأمين الهويات بدلاً من مجرد الأجهزة. لقد تطورت المصادقة متعددة العوامل (MFA) إلى تحقق حيوي مستمر، مما يضمن أن الشخص الذي يصل إلى البيانات الحساسة هو من يدعي أنه هو طوال جلسته بالكامل.
+
+
+#### 2. صيد التهديدات المدعوم بالذكاء الاصطناعي
+
+يستخدم المتسللون الذكاء الاصطناعي لشن هجمات أكثر تطوراً. لمواجهة ذلك، يجب على الشركات استخدام أدوات أمنية مدعومة بالذكاء الاصطناعي يمكنها اكتشاف الشذوذ في الوقت الفعلي. يمكن لهذه الأدوات تحديد "بصمات" الاختراق قبل وقت طويل من تسببه في ضرر.
+
+
+### الخلاصة
+
+الأمن السيبراني ليس إعداداً لمرة واحدة؛ إنه عملية مستمرة من التكيف. من خلال التركيز على الهوية والاستفادة من الذكاء الاصطناعي، يمكن للشركات حماية قواها العاملة الموزعة والحفاظ على الثقة في عالم رقمي أولاً. توفر فوكس سيستمز الأدوات والخبرة اللازمة للحفاظ على أمان عملك في عام 2026 وما بعده.
+
+## Understanding VoIP Technology: The Complete Guide
+
+- URL: https://foxsystemstech.com/articles/voip-basics
+- Language: en · Published: 2025-01-15 · Category: VoIP
+- Summary: Master the fundamentals of Voice over Internet Protocol
+
+### What is VoIP?
+
+Voice over Internet Protocol (VoIP) is a revolutionary technology that enables voice communication and multimedia sessions over Internet Protocol (IP) networks. Unlike traditional phone systems that rely on circuit-switched networks, VoIP converts voice signals into digital packets and transmits them over the internet.
+
+
+### Advantages of VoIP
+
+VoIP offers numerous benefits for businesses and individuals:
+
+
+
+- Cost Savings: Significantly lower costs compared to traditional phone systems
+
+
+- Flexibility: Make calls from anywhere with an internet connection
+
+
+- Scalability: Easy to add or remove users as your business grows
+
+
+
+
+### Conclusion
+
+VoIP technology has transformed business communication, offering cost-effective, flexible, and feature-rich solutions. Whether you're a small startup or a large enterprise, VoIP can significantly improve your communication infrastructure.
+
+## فهم تقنية VoIP: الدليل الكامل
+
+- URL: https://foxsystemstech.com/ar/articles/voip-basics
+- Language: ar · Published: 2025-01-15 · Category: VoIP
+- Summary: أتقن أساسيات بروتوكول الصوت عبر الإنترنت
+
+### ما هو VoIP؟
+
+يعد بروتوكول الصوت عبر الإنترنت (VoIP) تقنية ثورية تتيح الاتصال الصوتي وجلسات الوسائط المتعددة عبر شبكات بروتوكول الإنترنت (IP). على عكس أنظمة الهاتف التقليدية التي تعتمد على شبكات تبديل الدوائر، يقوم VoIP بتحويل الإشارات الصوتية إلى حزم رقمية ونقلها عبر الإنترنت.
+
+
+### مزايا VoIP
+
+يوفر VoIP العديد من الفوائد للشركات والأفراد:
+
+
+
+- توفير التكاليف: تكاليف أقل بكثير مقارنة بأنظمة الهاتف التقليدية
+
+
+- المرونة: إجراء مكالمات من أي مكان يتوفر فيه اتصال بالإنترنت
+
+
+- القابلية للتوسع: من السهل إضافة مستخدمين أو إزالتهم مع نمو عملك
+
+
+
+
+### الخلاصة
+
+لقد غيرت تقنية VoIP اتصالات الأعمال، حيث قدمت حلولاً فعالة من حيث التكلفة ومرنة وغنية بالميزات. سواء كنت شركة ناشئة صغيرة أو مؤسسة كبيرة، يمكن لـ VoIP تحسين بنية الاتصالات التحتية الخاصة بك بشكل كبير.
+
+## Private Branch Exchange (PBX) Systems Explained
+
+- URL: https://foxsystemstech.com/articles/pbx-systems
+- Language: en · Published: 2025-01-12 · Category: PBX
+- Summary: Optimize your internal communication infrastructure
+
+### Understanding PBX Systems
+
+A Private Branch Exchange (PBX) is a telephone system within an organization that switches calls between users on local lines while allowing all users to share a certain number of external phone lines. PBX systems are essential for managing internal and external communications efficiently.
+
+
+### Benefits of PBX Systems
+
+
+
+- Cost Efficiency: Reduce external line requirements and costs
+
+
+- Internal Communication: Seamless communication between employees
+
+
+- Professional Image: Advanced call routing and auto-attendant features
+
+
+
+
+### Conclusion
+
+PBX systems remain a cornerstone of business communication infrastructure. Whether you choose a traditional or IP-based solution, a well-implemented PBX system can significantly improve your organization's communication efficiency.
+
+## أنظمة PBX المشروحة: دليل شامل
+
+- URL: https://foxsystemstech.com/ar/articles/pbx-systems
+- Language: ar · Published: 2025-01-12 · Category: PBX
+- Summary: تحسين البنية التحتية للاتصالات الداخلية الخاصة بك
+
+### فهم أنظمة PBX
+
+تبادل الفروع الخاصة (PBX) هو نظام هاتف داخل مؤسسة يقوم بتبديل المكالمات بين المستخدمين على الخطوط المحلية مع السماح لجميع المستخدمين بمشاركة عدد معين من خطوط الهاتف الخارجية. تعد أنظمة PBX ضرورية لإدارة الاتصالات الداخلية والخارجية بكفاءة.
+
+
+### فوائد أنظمة PBX
+
+
+
+- كفاءة التكلفة: تقليل متطلبات وتكاليف الخطوط الخارجية
+
+
+- الاتصال الداخلي: اتصال سلس بين الموظفين
+
+
+- صورة احترافية: ميزات توجيه المكالمات المتقدمة والرد الآلي
+
+
+
+
+### الخلاصة
+
+تظل أنظمة PBX حجر الزاوية في البنية التحتية لاتصالات الأعمال. سواء اخترت حلاً تقليدياً أو يعتمد على بروتوكول الإنترنت، فإن نظام PBX الذي تم تنفيذه جيداً يمكن أن يحسن بشكل كبير من كفاءة الاتصالات في مؤسستك.
+
+## Asterisk Server: Building Powerful Communication Systems
+
+- URL: https://foxsystemstech.com/articles/asterisk-server
+- Language: en · Published: 2025-01-10 · Category: Asterisk
+- Summary: Leverage open-source telecommunications technology
+
+### What is Asterisk?
+
+Asterisk is an open-source framework for building communications applications. It provides the core infrastructure for VoIP and PBX systems, allowing organizations to build custom telecommunications solutions tailored to their specific needs.
+
+
+### Advantages of Asterisk
+
+
+
+- Cost-Effective: Open source and free
+
+
+- Flexible: Highly customizable for specific needs
+
+
+- Scalable: Can handle small to large deployments
+
+
+
+
+### Conclusion
+
+Asterisk provides a powerful, flexible, and cost-effective platform for building telecommunications systems. Whether you're building a small office PBX or a large-scale call center, Asterisk offers the tools and flexibility needed for success.
+
+## خادم Asterisk: بناء أنظمة اتصالات قوية
+
+- URL: https://foxsystemstech.com/ar/articles/asterisk-server
+- Language: ar · Published: 2025-01-10 · Category: Asterisk
+- Summary: الاستفادة من تكنولوجيا الاتصالات مفتوحة المصدر
+
+### ما هو Asterisk؟
+
+Asterisk هو إطار عمل مفتوح المصدر لبناء تطبيقات الاتصالات. يوفر البنية التحتية الأساسية لأنظمة VoIP و PBX، مما يسمح للمؤسسات ببناء حلول اتصالات مخصصة مصممة خصيصاً لاحتياجاتها.
+
+
+### مزايا Asterisk
+
+
+
+- فعال من حيث التكلفة: مفتوح المصدر ومجاني
+
+
+- مرن: قابل للتخصيص للغاية لاحتياجات محددة
+
+
+- قابل للتوسع: يمكنه التعامل مع عمليات النشر الصغيرة والكبيرة
+
+
+
+
+### الخلاصة
+
+يوفر Asterisk منصة قوية ومرنة وفعالة من حيث التكلفة لبناء أنظمة الاتصالات. سواء كنت تبني نظام PBX لمكتب صغير أو مركز اتصال واسع النطاق، فإن Asterisk يوفر الأدوات والمرونة اللازمة للنجاح.
+
+## 2025 Telecommunications Trends: What's Next?
+
+- URL: https://foxsystemstech.com/articles/telecom-trends
+- Language: en · Published: 2025-01-08 · Category: Telecommunications
+- Summary: Stay ahead with emerging telecommunications technologies
+
+### The Evolution of Telecommunications
+
+Telecommunications continues to evolve rapidly, driven by technological advancements and changing business needs. Understanding emerging trends helps organizations stay competitive and make informed decisions about their communication infrastructure.
+
+
+### Top Trends for 2025
+
+
+
+- Cloud-Based Communications: Increasing migration to cloud solutions.
+
+
+- AI-Powered Customer Service: Intelligent chatbots and predictive routing.
+
+
+- Unified Communications: Integrating voice, video, and messaging.
+
+
+
+
+### Conclusion
+
+The telecommunications landscape continues to evolve rapidly. By staying informed about emerging trends and making strategic investments, organizations can leverage new technologies to improve communication and drive growth.
+
+## اتجهات الاتصالات لعام 2025: ماذا بعد؟
+
+- URL: https://foxsystemstech.com/ar/articles/telecom-trends
+- Language: ar · Published: 2025-01-08 · Category: الاتصالات
+- Summary: ابق في المقدمة مع تقنيات الاتصالات الناشئة
+
+### تطور الاتصالات
+
+تستمر الاتصالات في التطور بسرعة، مدفوعة بالتقدم التكنولوجي واحتياجات العمل المتغيرة. يساعد فهم الاتجاهات الناشئة المؤسسات على البقاء في المنافسة واتخاذ قرارات مستنيرة بشأن بنية الاتصالات التحتية الخاصة بها.
+
+
+### أهم الاتجاهات لعام 2025
+
+
+
+- الاتصالات القائمة على السحابة: زيادة الهجرة إلى الحلول السحابية.
+
+
+- خدمة العملاء المدعومة بالذكاء الاصطناعي: روبوتات المحادثة الذكية والتوجيه التنبؤي.
+
+
+- الاتصالات الموحدة: دمج الصوت والفيديو والرسائل.
+
+
+
+
+### الخلاصة
+
+يستمر مشهد الاتصالات في التطور بسرعة. من خلال البقاء على اطلاع بالاتجاهات الناشئة وإجراء استثمارات استراتيجية، يمكن للمؤسسات الاستفادة من التقنيات الجديدة لتحسين الاتصالات ودفع النمو.
+
+## VoIP Security: Protecting Your Communications
+
+- URL: https://foxsystemstech.com/articles/voip-security
+- Language: en · Published: 2025-01-05 · Category: VoIP
+- Summary: Essential security measures for VoIP infrastructure
+
+### VoIP Security Challenges
+
+While VoIP offers numerous benefits, it also introduces unique security challenges. Protecting your voice communication infrastructure is essential to prevent unauthorized access, eavesdropping, and service disruptions.
+
+
+### Essential Security Measures
+
+
+
+- Encryption: Secure voice data packets with strong encryption.
+
+
+- Firewalls: Implement VoIP-aware firewalls to protect your network.
+
+
+- Authentication: Use strong authentication protocols for users and devices.
+
+
+
+
+### Conclusion
+
+Security is a critical component of any VoIP deployment. By implementing robust security measures and following best practices, you can protect your communications and ensure the reliability of your VoIP infrastructure.
+
+## أمان VoIP: حماية اتصالاتك
+
+- URL: https://foxsystemstech.com/ar/articles/voip-security
+- Language: ar · Published: 2025-01-05 · Category: VoIP
+- Summary: إجراءات أمنية أساسية لبنية VoIP التحتية
+
+### تحديات أمان VoIP
+
+بينما يقدم VoIP العديد من الفوائد، فإنه يقدم أيضاً تحديات أمنية فريدة. تعد حماية بنية الاتصالات الصوتية الخاصة بك أمراً ضرورياً لمنع الوصول غير المصرح به والتنصت وانقطاع الخدمة.
+
+
+### إجراءات أمنية أساسية
+
+
+
+- التشفير: تأمين حزم البيانات الصوتية بتشفير قوي.
+
+
+- جدران الحماية: تنفيذ جدران حماية متوافقة مع VoIP لحماية شبكتك.
+
+
+- المصادقة: استخدام بروتوكولات مصادقة قوية للمستخدمين والأجهزة.
+
+
+
+
+### الخلاصة
+
+يعد الأمان مكوناً حيوياً لأي نشر لـ VoIP. من خلال تنفيذ تدابير أمنية قوية واتباع أفضل الممارسات، يمكنك حماية اتصالاتك وضمان موثوقية بنية VoIP التحتية الخاصة بك.
+
+## Implementing CRM Systems: A Step-by-Step Guide
+
+- URL: https://foxsystemstech.com/articles/crm-implementation
+- Language: en · Published: 2025-01-14 · Category: CRM
+- Summary: Maximize your customer relationship management potential
+
+### Why Implement a CRM?
+
+A Customer Relationship Management (CRM) system is essential for modern businesses to manage customer interactions, streamline processes, and improve profitability. Successful implementation requires careful planning and execution.
+
+
+### Steps for Success
+
+
+
+- Define Goals: Identify what you want to achieve with your CRM.
+
+
+- Choose the Right System: Select a CRM that fits your business needs.
+
+
+- Data Migration: Clean and migrate your existing customer data.
+
+
+- Team Training: Ensure your staff is confident using the new system.
+
+
+
+
+### Conclusion
+
+A well-implemented CRM system can transform your business by providing a unified view of your customers and enabling more personalized interactions. Follow these steps to ensure a successful implementation and maximize your ROI.
+
+## تنفيذ أنظمة CRM: دليل خطوة بخطوة
+
+- URL: https://foxsystemstech.com/ar/articles/crm-implementation
+- Language: ar · Published: 2025-01-14 · Category: CRM
+- Summary: تعظيم إمكانات إدارة علاقات العملاء الخاصة بك
+
+### لماذا يتم تنفيذ CRM؟
+
+يعد نظام إدارة علاقات العملاء (CRM) ضرورياً للشركات الحديثة لإدارة تفاعلات العملاء وتبسيط العمليات وتحسين الربحية. يتطلب التنفيذ الناجح تخطيطاً وتنفيذاً دقيقين.
+
+
+### خطوات النجاح
+
+
+
+- تحديد الأهداف: حدد ما تريد تحقيقه من خلال CRM الخاص بك.
+
+
+- اختيار النظام المناسب: اختر CRM يناسب احتياجات عملك.
+
+
+- ترحيل البيانات: تنظيف وترحيل بيانات العملاء الحالية.
+
+
+- تدريب الفريق: تأكد من ثقة موظفيك في استخدام النظام الجديد.
+
+
+
+
+### الخلاصة
+
+يمكن لنظام CRM الذي تم تنفيذه جيداً أن يغير عملك من خلال توفير رؤية موحدة لعملائك وتمكين تفاعلات أكثر تخصيصاً. اتبع هذه الخطوات لضمان تنفيذ ناجح وتعظيم عائد الاستثمار.
+
+## Essential Cybersecurity Best Practices for Businesses
+
+- URL: https://foxsystemstech.com/articles/cybersecurity-best-practices
+- Language: en · Published: 2025-01-13 · Category: Cybersecurity
+- Summary: Protect your organization from modern cyber threats
+
+### The Importance of Cybersecurity
+
+In today's digital landscape, cybersecurity is a top priority for organizations of all sizes. Protecting your data and infrastructure from cyber threats is essential for maintaining business continuity and customer trust.
+
+
+### Best Practices
+
+
+
+- Regular Updates: Keep all software and systems up to date.
+
+
+- Strong Passwords: Implement and enforce strong password policies.
+
+
+- Employee Training: Educate staff about phishing and other threats.
+
+
+- Backup Data: Regularly backup critical business data.
+
+
+
+
+### Conclusion
+
+Cybersecurity is an ongoing process that requires vigilance and proactive measures. By following these best practices, you can significantly reduce your organization's risk and protect your valuable assets from cyber threats.
+
+## أفضل ممارسات الأمن السيبراني الأساسية للشركات
+
+- URL: https://foxsystemstech.com/ar/articles/cybersecurity-best-practices
+- Language: ar · Published: 2025-01-13 · Category: الأمن السيبراني
+- Summary: احمِ مؤسستك من التهديدات السيبرانية الحديثة
+
+### أهمية الأمن السيبراني
+
+في المشهد الرقمي اليوم، يعد الأمن السيبراني أولوية قصوى للمؤسسات من جميع الأحجام. تعد حماية بياناتك وبنيتك التحتية من التهديدات السيبرانية أمراً ضرورياً للحفاظ على استمرارية الأعمال وثقة العملاء.
+
+
+### أفضل الممارسات
+
+
+
+- التحديثات المنتظمة: حافظ على تحديث جميع البرامج والأنظمة.
+
+
+- كلمات مرور قوية: تنفيذ وفرض سياسات كلمات مرور قوية.
+
+
+- تدريب الموظفين: تثقيف الموظفين حول التصيد الاحتيالي والتهديدات الأخرى.
+
+
+- نسخ البيانات احتياطياً: قم بنسخ بيانات العمل الهامة بانتظام.
+
+
+
+
+### الخلاصة
+
+الأمن السيبراني هو عملية مستمرة تتطلب اليقظة واتخاذ تدابير استباقية. من خلال اتباع أفضل الممارسات هذه، يمكنك تقليل مخاطر مؤسستك بشكل كبير وحماية أصولك القيمة من التهديدات السيبرانية.
+
+## Building Robust Network Infrastructure
+
+- URL: https://foxsystemstech.com/articles/network-infrastructure
+- Language: en · Published: 2025-01-11 · Category: Networking
+- Summary: Design and implement a reliable business network
+
+### Network Infrastructure Fundamentals
+
+A robust network infrastructure is the foundation of modern business operations. It enables seamless communication, data sharing, and access to critical applications. Proper design and implementation are essential for reliability and performance.
+
+
+### Key Considerations
+
+
+
+- Scalability: Design for future growth and expansion.
+
+
+- Reliability: Implement redundancy and failover mechanisms.
+
+
+- Security: Protect your network from unauthorized access.
+
+
+- Performance: Optimize for speed and low latency.
+
+
+
+
+### Conclusion
+
+Investing in a high-quality network infrastructure is essential for long-term business success. By focusing on scalability, reliability, and security, you can build a network that supports your organization's goals and growth.
+
+## بناء بنية تحتية قوية للشبكة
+
+- URL: https://foxsystemstech.com/ar/articles/network-infrastructure
+- Language: ar · Published: 2025-01-11 · Category: الشبكات
+- Summary: تصميم وتنفيذ شبكة أعمال موثوقة
+
+### أساسيات البنية التحتية للشبكة
+
+تعد البنية التحتية القوية للشبكة هي الأساس لعمليات الأعمال الحديثة. فهي تتيح الاتصال السلس ومشاركة البيانات والوصول إلى التطبيقات الهامة. يعد التصميم والتنفيذ المناسبان ضروريين للموثوقية والأداء.
+
+
+### اعتبارات رئيسية
+
+
+
+- القابلية للتوسع: التصميم للنمو والتوسع في المستقبل.
+
+
+- الموثوقية: تنفيذ آليات التكرار وفشل الاتصال.
+
+
+- الأمان: حماية شبكتك من الوصول غير المصرح به.
+
+
+- الأداء: التحسين للسرعة وزمن الوصول المنخفض.
+
+
+
+
+### الخلاصة
+
+يعد الاستثمار في بنية تحتية عالية الجودة للشبكة أمراً ضرورياً لنجاح الأعمال على المدى الطويل. من خلال التركيز على القابلية للتوسع والموثوقية والأمان، يمكنك بناء شبكة تدعم أهداف مؤسستك ونموها.
+
+## Advanced Firewall Security Solutions
+
+- URL: https://foxsystemstech.com/articles/firewall-security
+- Language: en · Published: 2025-01-09 · Category: Cybersecurity
+- Summary: Protect your network with modern firewall technologies
+
+### What is a Firewall?
+
+A firewall is a network security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules. It acts as a barrier between a trusted network and untrusted networks, such as the internet.
+
+
+### Types of Firewalls
+
+
+
+- Packet Filtering: Inspects packets based on source and destination.
+
+
+- Stateful Inspection: Tracks the state of active connections.
+
+
+- Next-Generation Firewalls (NGFW): Includes advanced features like DPI and IPS.
+
+
+
+
+### Conclusion
+
+Firewalls are an essential component of a comprehensive cybersecurity strategy. By implementing advanced firewall solutions, you can protect your network from unauthorized access and cyber threats.
+
+## حلول أمان جدار الحماية المتقدمة
+
+- URL: https://foxsystemstech.com/ar/articles/firewall-security
+- Language: ar · Published: 2025-01-09 · Category: الأمن السيبراني
+- Summary: احمِ شبكتك بتقنيات جدار الحماية الحديثة
+
+### ما هو جدار الحماية؟
+
+جدار الحماية هو نظام أمان للشبكة يراقب ويتحكم في حركة مرور الشبكة الواردة والصادرة بناءً على قواعد أمان محددة مسبقاً. يعمل كحاجز بين شبكة موثوقة وشبكات غير موثوقة، مثل الإنترنت.
+
+
+### أنواع جدران الحماية
+
+
+
+- تصفية الحزم: يفحص الحزم بناءً على المصدر والوجهة.
+
+
+- التفتيش المعتمد على الحالة: يتتبع حالة الاتصالات النشطة.
+
+
+- جدران حماية الجيل التالي (NGFW): تتضمن ميزات متقدمة مثل DPI و IPS.
+
+
+
+
+### الخلاصة
+
+تعد جدران الحماية مكوناً أساسياً في استراتيجية الأمن السيبراني الشاملة. من خلال تنفيذ حلول جدار الحماية المتقدمة، يمكنك حماية شبكتك من الوصول غير المصرح به والتهديدات السيبرانية.
+
+## Cloud Infrastructure: Migrating Your Business
+
+- URL: https://foxsystemstech.com/articles/cloud-infrastructure
+- Language: en · Published: 2025-01-07 · Category: Infrastructure
+- Summary: Unlock the benefits of cloud computing
+
+### The Shift to Cloud Infrastructure
+
+Cloud infrastructure offers unprecedented flexibility, scalability, and cost-effectiveness for businesses. Migrating to the cloud allows organizations to focus on innovation rather than managing physical hardware.
+
+
+### Benefits of Cloud Migration
+
+
+
+- Cost Savings: Pay only for the resources you use.
+
+
+- Scalability: Easily scale resources up or down as needed.
+
+
+- Accessibility: Access data and applications from anywhere.
+
+
+- Disaster Recovery: Built-in backup and recovery options.
+
+
+
+
+### Conclusion
+
+Cloud infrastructure is a game-changer for modern businesses. By strategically migrating to the cloud, you can improve efficiency, reduce costs, and position your organization for long-term success.
+
+## البنية التحتية السحابية: ترحيل أعمالك
+
+- URL: https://foxsystemstech.com/ar/articles/cloud-infrastructure
+- Language: ar · Published: 2025-01-07 · Category: البنية التحتية
+- Summary: أطلق العنان لفوائد الحوسبة السحابية
+
+### التحول إلى البنية التحتية السحابية
+
+توفر البنية التحتية السحابية مرونة وقابلية للتوسع وفعالية من حيث التكلفة غير مسبوقة للشركات. يسمح الانتقال إلى السحابة للمؤسسات بالتركيز على الابتكار بدلاً من إدارة الأجهزة المادية.
+
+
+### فوائد الهجرة إلى السحابة
+
+
+
+- توفير التكاليف: ادفع فقط مقابل الموارد التي تستخدمها.
+
+
+- القابلية للتوسع: توسيع الموارد بسهولة حسب الحاجة.
+
+
+- سهولة الوصول: الوصول إلى البيانات والتطبيقات من أي مكان.
+
+
+- التعافي من الكوارث: خيارات نسخ احتياطي وتعافي مدمجة.
+
+
+
+
+### الخلاصة
+
+تعد البنية التحتية السحابية مغيرًا لقواعد اللعبة للأعمال الحديثة. من خلال الهجرة الاستراتيجية إلى السحابة، يمكنك تحسين الكفاءة وتقليل التكاليف وتهيئة مؤسستك للنجاح على المدى الطويل.
+
+## 2025 Website Design Trends & Best Practices
+
+- URL: https://foxsystemstech.com/articles/website-design-trends
+- Language: en · Published: 2025-01-06 · Category: Web Design
+- Summary: Create engaging and effective user experiences
+
+### The Importance of Modern Web Design
+
+Your website is often the first point of contact with your customers. Modern web design focuses on creating engaging, accessible, and effective user experiences that drive conversions and build brand trust.
+
+
+### Top Trends for 2025
+
+
+
+- Minimalist Design: Focus on clarity and simplicity.
+
+
+- Mobile-First Approach: Optimize for mobile devices.
+
+
+- Interactive Elements: Engage users with dynamic content.
+
+
+- Accessibility: Ensure your site is usable by everyone.
+
+
+
+
+### Conclusion
+
+Web design continues to evolve, with a focus on user experience and accessibility. By staying informed about the latest trends and best practices, you can create a website that effectively represents your brand and achieves your business goals.
+
+## اتجهات تصميم المواقع لعام 2025 وأفضل الممارسات
+
+- URL: https://foxsystemstech.com/ar/articles/website-design-trends
+- Language: ar · Published: 2025-01-06 · Category: تصميم المواقع
+- Summary: إنشاء تجارب مستخدم جذابة وفعالة
+
+### أهمية تصميم المواقع الحديث
+
+موقعك الإلكتروني هو غالباً نقطة الاتصال الأولى مع عملائك. يركز تصميم المواقع الحديث على إنشاء تجارب مستخدم جذابة وسهلة الوصول وفعالة تدفع التحويلات وتبني الثقة في العلامة التجارية.
+
+
+### أهم الاتجاهات لعام 2025
+
+
+
+- التصميم البسيط: التركيز على الوضوح والبساطة.
+
+
+- نهج الهاتف المحمول أولاً: التحسين للأجهزة المحمولة.
+
+
+- العناصر التفاعلية: إشراك المستخدمين بمحتوى ديناميكي.
+
+
+- سهولة الوصول: تأكد من أن موقعك قابل للاستخدام من قبل الجميع.
+
+
+
+
+### الخلاصة
+
+يستمر تصميم المواقع في التطور، مع التركيز على تجربة المستخدم وسهولة الوصول. من خلال البقاء على اطلاع بأحدث الاتجاهات وأفضل الممارسات، يمكنك إنشاء موقع ويب يمثل علامتك التجارية بشكل فعال ويحقق أهداف عملك.
+
+## Complete Guide to Domain and DNS Management
+
+- URL: https://foxsystemstech.com/articles/domain-dns-management
+- Language: en · Published: 2025-01-04 · Category: Domain Services
+- Summary: Master the essentials of online identity
+
+### Understanding Domain and DNS
+
+Your domain name is your address on the internet, and DNS (Domain Name System) is the directory that translates that address into an IP address. Proper management is essential for website availability and security.
+
+
+### Key Management Tasks
+
+
+
+- Domain Registration: Choose and register the right domain name.
+
+
+- DNS Configuration: Set up A records, CNAMEs, and MX records.
+
+
+- SSL Certificates: Secure your site with HTTPS.
+
+
+- Active Directory: Manage users and devices in your organization.
+
+
+
+
+### Conclusion
+
+Domain and DNS management are critical components of your online presence. By mastering these essentials, you can ensure your website is accessible, secure, and properly integrated with your organization's infrastructure.
+
+## الدليل الكامل لإدارة النطاق و DNS
+
+- URL: https://foxsystemstech.com/ar/articles/domain-dns-management
+- Language: ar · Published: 2025-01-04 · Category: خدمات النطاق
+- Summary: اتقن أساسيات الهوية عبر الإنترنت
+
+### فهم النطاق و DNS
+
+اسم النطاق الخاص بك هو عنوانك على الإنترنت، و DNS (نظام أسماء النطاقات) هو الدليل الذي يترجم هذا العنوان إلى عنوان IP. تعد الإدارة السليمة ضرورية لتوافر الموقع وأمانه.
+
+
+### مهام الإدارة الرئيسية
+
+
+
+- تسجيل النطاق: اختر وسجل اسم النطاق المناسب.
+
+
+- تكوين DNS: إعداد سجلات A و CNAMEs وسجلات MX.
+
+
+- شهادات SSL: تأمين موقعك باستخدام HTTPS.
+
+
+- Active Directory: إدارة المستخدمين والأجهزة في مؤسستك.
+
+
+
+
+### الخلاصة
+
+تعد إدارة النطاق و DNS مكونات حاسمة لوجودك عبر الإنترنت. من خلال إتقان هذه الأساسيات، يمكنك ضمان سهولة الوصول إلى موقع الويب الخاص بك وأمانه وتكامله بشكل صحيح مع البنية التحتية لمؤسستك.
+
+## Choosing the Right IT Support Contract
+
+- URL: https://foxsystemstech.com/articles/it-support-contracts
+- Language: en · Published: 2025-01-03 · Category: Support
+- Summary: Find the perfect support model for your business
+
+### The Importance of IT Support
+
+Reliable IT support is essential for business continuity and productivity. Choosing the right support contract ensures you have access to the expertise and resources needed to keep your systems running smoothly.
+
+
+### Support Models
+
+
+
+- Managed Services: Comprehensive support and monitoring.
+
+
+- Break-Fix: Support as needed for specific issues.
+
+
+- Block Hours: Pre-purchased hours of support.
+
+
+
+
+### Conclusion
+
+Choosing the right IT support contract is a strategic decision that impacts your business efficiency and bottom line. Evaluate your needs and budget to find the support model that best aligns with your organization's goals.
+
+## اختيار عقد دعم تكنولوجيا المعلومات المناسب
+
+- URL: https://foxsystemstech.com/ar/articles/it-support-contracts
+- Language: ar · Published: 2025-01-03 · Category: الدعم
+- Summary: اعثر على نموذج الدعم المثالي لعملك
+
+### أهمية دعم تكنولوجيا المعلومات
+
+يعد دعم تكنولوجيا المعلومات الموثوق أمراً ضرورياً لاستمرارية الأعمال والإنتاجية. يضمن اختيار عقد الدعم المناسب وصولك إلى الخبرة والموارد اللازمة للحفاظ على تشغيل أنظمتك بسلاسة.
+
+
+### نماذج الدعم
+
+
+
+- الخدمات المدارة: دعم ومراقبة شاملة.
+
+
+- الإصلاح عند العطل: الدعم حسب الحاجة لمشكلات محددة.
+
+
+- ساعات الدعم المسبقة: ساعات دعم تم شراؤها مسبقاً.
+
+
+
+
+### الخلاصة
+
+يعد اختيار عقد دعم تكنولوجيا المعلومات المناسب قراراً استراتيجياً يؤثر على كفاءة عملك ونتائجه النهائية. قم بتقييم احتياجاتك وميزانيتك للعثور على نموذج الدعم الذي يتماشى بشكل أفضل مع أهداف مؤسستك.
+
+## Digital Transformation: Your Roadmap to Success
+
+- URL: https://foxsystemstech.com/articles/digital-transformation
+- Language: en · Published: 2025-01-02 · Category: Infrastructure
+- Summary: Revolutionize your business with digital technology
+
+### What is Digital Transformation?
+
+Digital transformation is the integration of digital technology into all areas of a business, fundamentally changing how you operate and deliver value to customers. It's a cultural shift that requires organizations to continually challenge the status quo.
+
+
+### Key Drivers
+
+
+
+- Customer Experience: Deliver more personalized and seamless experiences.
+
+
+- Operational Efficiency: Streamline processes and reduce costs.
+
+
+- Innovation: Create new products and business models.
+
+
+- Data-Driven Insights: Make informed decisions based on data.
+
+
+
+
+### Conclusion
+
+Digital transformation is essential for long-term business success in the digital age. By embracing technology and fostering a culture of innovation, you can revolutionize your business and stay ahead of the competition.
+
+## التحول الرقمي: خارطة الطريق للنجاح
+
+- URL: https://foxsystemstech.com/ar/articles/digital-transformation
+- Language: ar · Published: 2025-01-02 · Category: البنية التحتية
+- Summary: أحدث ثورة في عملك باستخدام التكنولوجيا الرقمية
+
+### ما هو التحول الرقمي؟
+
+التحول الرقمي هو دمج التكنولوجيا الرقمية في جميع مجالات الأعمال، مما يغير بشكل أساسي كيفية عملك وتقديم القيمة للعملاء. إنه تحول ثقافي يتطلب من المؤسسات تحدي الوضع الراهن باستمرار.
+
+
+### المحركات الرئيسية
+
+
+
+- تجربة العملاء: تقديم تجارب أكثر تخصيصاً وسلاسة.
+
+
+- الكفاءة التشغيلية: تبسيط العمليات وتقليل التكاليف.
+
+
+- الابتكار: إنشاء منتجات ونماذج أعمال جديدة.
+
+
+- رؤى مستندة إلى البيانات: اتخاذ قرارات مستنيرة بناءً على البيانات.
+
+
+
+
+### الخلاصة
+
+يعد التحول الرقمي ضرورياً لنجاح الأعمال على المدى الطويل في العصر الرقمي. من خلال تبني التكنولوجيا وتعزيز ثقافة الابتكار، يمكنك إحداث ثورة في عملك والبقاء في صدارة المنافسة.
+
+## Business Continuity Planning & Disaster Recovery
+
+- URL: https://foxsystemstech.com/articles/business-continuity-planning
+- Language: en · Published: 2024-12-31 · Category: Infrastructure
+- Summary: Ensure your organization stays resilient
+
+### The Need for Resilience
+
+Disruptions can happen at any time, from natural disasters to cyberattacks. A business continuity plan ensures your organization can continue to operate during and after a disruption, protecting your reputation and bottom line.
+
+
+### Key Components
+
+
+
+- Risk Assessment: Identify potential threats and vulnerabilities.
+
+
+- Impact Analysis: Determine the impact of disruptions on your business.
+
+
+- Recovery Strategies: Develop plans for restoring critical operations.
+
+
+- Testing and Maintenance: Regularly test and update your plan.
+
+
+
+
+### Conclusion
+
+Business continuity planning is an investment in your organization's resilience. By proactively preparing for disruptions, you can minimize impact, ensure continuity, and protect your long-term success.
+
+## تخطيط استمرارية الأعمال والتعافي من الكوارث
+
+- URL: https://foxsystemstech.com/ar/articles/business-continuity-planning
+- Language: ar · Published: 2024-12-31 · Category: البنية التحتية
+- Summary: تأكد من بقاء مؤسستك مرنة
+
+### الحاجة إلى المرونة
+
+يمكن أن تحدث الاضطرابات في أي وقت، من الكوارث الطبيعية إلى الهجمات السيبرانية. تضمن خطة استمرارية الأعمال أن مؤسستك يمكنها الاستمرار في العمل أثناء وبعد الاضطراب، مما يحمي سمعتك ونتائجك النهائية.
+
+
+### المكونات الرئيسية
+
+
+
+- تقييم المخاطر: تحديد التهديدات ونقاط الضعف المحتملة.
+
+
+- تحليل التأثير: تحديد تأثير الاضطرابات على عملك.
+
+
+- استراتيجيات التعافي: تطوير خطط لاستعادة العمليات الحرجة.
+
+
+- الاختبار والصيانة: اختبار وتحديث خطتك بانتظام.
+
+
+
+
+### الخلاصة
+
+يعد تخطيط استمرارية الأعمال استثماراً في مرونة مؤسستك. من خلال الاستعداد الاستباقي للاضطرابات، يمكنك تقليل التأثير وضمان الاستمرارية وحماية نجاحك على المدى الطويل.

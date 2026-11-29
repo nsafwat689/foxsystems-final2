@@ -128,6 +128,7 @@ Every article exists in both languages. English index: https://foxsystemstech.co
 - Arabic articles: https://foxsystemstech.com/ar/rss.xml
 - Both languages: https://foxsystemstech.com/rss-all.xml
 - Sitemap: https://foxsystemstech.com/sitemap.xml
+- Everything in one file, articles in full: https://foxsystemstech.com/llms-full.txt
 
 ## Company
 

@@ -15,6 +15,7 @@ import { readArticles } from "./generate-rss.mjs";
 const ORIGIN = "https://foxsystemstech.com";
 const SRC = path.join("client", "src", "pages", "ArticleDetail.tsx");
 const OUT = path.join("client", "public", "llms.txt");
+const OUT_FULL = path.join("client", "public", "llms-full.txt");
 
 const PRODUCTS = [
   ["finance-crm", "Fox Finance — banking, lending and accounting",
@@ -87,6 +88,7 @@ function build(articles) {
   L.push(`- Arabic articles: ${ORIGIN}/ar/rss.xml`);
   L.push(`- Both languages: ${ORIGIN}/rss-all.xml`);
   L.push(`- Sitemap: ${ORIGIN}/sitemap.xml`);
+  L.push(`- Everything in one file, articles in full: ${ORIGIN}/llms-full.txt`);
   L.push("");
   L.push("## Company");
   L.push("");
@@ -96,9 +98,63 @@ function build(articles) {
   return L.join("\n");
 }
 
+/** HTML body -> plain markdown-ish text, so the full file is one cheap read. */
+function toText(html) {
+  return html
+    .replace(/<h2[^>]*>/g, "\n### ")
+    .replace(/<h3[^>]*>/g, "\n#### ")
+    .replace(/<\/h[1-6]>/g, "\n")
+    .replace(/<li[^>]*>/g, "\n- ")
+    .replace(/<\/(p|li|tr|ul|ol|table)>/g, "\n")
+    .replace(/<t[hd][^>]*>/g, " | ")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&mdash;/g, "—").replace(/&middot;/g, "·").replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/[ \t]+/g, " ")
+    .replace(/\n{3,}/g, "\n\n")
+    .split("\n").map(l => l.trim()).join("\n")
+    .trim();
+}
+
+/** The whole catalogue in one request, articles included in full. */
+function buildFull(articles, byId) {
+  const L = [build(articles)];
+  L.push("");
+  L.push("---");
+  L.push("");
+  L.push("# Full article text");
+  L.push("");
+  L.push("Every article below exists in English and Arabic. The text is the same as the published page.");
+  for (const a of articles) {
+    for (const lang of ["en", "ar"]) {
+      const src = byId[a.id]?.[lang];
+      if (!src?.content) continue;
+      const url = `${ORIGIN}${lang === "ar" ? "/ar" : ""}/articles/${a.id}`;
+      L.push("");
+      L.push(`## ${src.title}`);
+      L.push("");
+      L.push(`- URL: ${url}`);
+      L.push(`- Language: ${lang} · Published: ${src.date} · Category: ${src.category || "-"}`);
+      if (src.subtitle) L.push(`- Summary: ${src.subtitle}`);
+      L.push("");
+      L.push(toText(src.content));
+    }
+  }
+  L.push("");
+  return L.join("\n");
+}
+
 if (process.argv[1]?.endsWith("generate-llms.mjs")) {
-  const articles = readArticles(fs.readFileSync(SRC, "utf8"));
+  const source = fs.readFileSync(SRC, "utf8");
+  const articles = readArticles(source);
   const text = build(articles);
   fs.writeFileSync(OUT, text);
   console.log(`llms.txt: ${articles.length} articles, ${text.length} bytes -> ${OUT}`);
+
+  const { articles: rows } = await import("./lib/extract-articles.mjs").then(m => m.extractArticles());
+  const byId = {};
+  for (const r of rows) (byId[r.id] ??= {})[r.language] = r;
+  const full = buildFull(articles, byId);
+  fs.writeFileSync(OUT_FULL, full);
+  console.log(`llms-full.txt: ${(full.length / 1024).toFixed(0)} KB -> ${OUT_FULL}`);
 }

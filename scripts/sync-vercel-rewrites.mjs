@@ -21,9 +21,19 @@ import { build } from "esbuild";
 import { extractArticles } from "./lib/extract-articles.mjs";
 
 const CONFIG = "vercel.json";
-const SPA_FALLBACK = { source: "/((?!api/|assets/).*)", destination: "/index.html" };
 // Missing /assets files get an uncacheable 404 (see api/missing-asset.ts).
 const MISSING_ASSET = { source: "/assets/:path*", destination: "/api/missing-asset" };
+// /admin/leads is a real router path with nothing prerendered for it.
+const ADMIN = { source: "/admin/leads", destination: "/index.html" };
+/**
+ * Shape fallbacks, after the explicit routes. There is deliberately NO blanket
+ * catch-all any more: one meant every wrong URL answered 200 with the home page,
+ * which Google reads as a thin duplicate. These keep a newly added article or
+ * case study rendering if it ships before this script is rerun, while anything
+ * outside the shapes gets a real 404 from public/404.html.
+ */
+const SHAPES = ["articles", "case-studies", "compare", "services", "solutions", "tools"]
+  .flatMap(seg => ["", "/ar"].map(pre => ({ source: `${pre}/${seg}/:slug`, destination: "/index.html" })));
 
 const bundlePath = path.join("dist", ".routeMeta.sync.mjs");
 fs.mkdirSync("dist", { recursive: true });
@@ -53,9 +63,10 @@ const config = JSON.parse(fs.readFileSync(CONFIG, "utf8"));
 config.rewrites = [
   ...routes.map(r => ({ source: r, destination: `${r}.html` })),
   MISSING_ASSET,
-  SPA_FALLBACK,
+  ADMIN,
+  ...SHAPES,
 ];
 fs.writeFileSync(CONFIG, `${JSON.stringify(config, null, 2)}\n`);
 
-console.log(`${routes.length} route rewrites + SPA fallback written to ${CONFIG}`);
+console.log(`${routes.length} route rewrites + ${SHAPES.length} shape fallbacks written to ${CONFIG}`);
 for (const r of routes) console.log(`  ${r}`);

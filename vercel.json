@@ -16,6 +16,31 @@
       "source": "/ar/services/software",
       "destination": "/ar/services/crm",
       "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/about",
+      "destination": "/ar",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/articles",
+      "permanent": true
+    },
+    {
+      "source": "/ar/blog",
+      "destination": "/ar/articles",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug*",
+      "destination": "/articles",
+      "permanent": true
     }
   ],
   "headers": [
@@ -757,7 +782,55 @@
       "destination": "/api/missing-asset"
     },
     {
-      "source": "/((?!api/|assets/).*)",
+      "source": "/admin/leads",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/articles/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ar/articles/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/case-studies/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ar/case-studies/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/compare/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ar/compare/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/services/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ar/services/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/solutions/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ar/solutions/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tools/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ar/tools/:slug",
       "destination": "/index.html"
     }
   ]

@@ -94,6 +94,14 @@ function clean(html) {
     /(—|&mdash;)\s*(?:Dr\.|Eng\.|Mr\.|Ms\.)?\s*[A-Z][a-z]+(?:\s+[A-Z][a-zA-Z'-]+){1,3}\s*,\s*/g,
     "$1 ",
   );
+  // Arabic attributions use the Arabic comma (U+060C), which the rule above
+  // does not match, and the name is in Arabic script. A job title has to follow
+  // the comma or this would also eat ordinary phrases that happen to sit after
+  // an em dash, e.g. "— السرعة نفسها في الاتجاهين،".
+  h = h.replace(
+    /(—|&mdash;)\s*(?:د\.|م\.|أ\.)?\s*[\u0621-\u064A]+(?:\s+[\u0621-\u064A]+){0,3}\s*،\s*(?=(?:مدير|المدير|الرئيس|رئيس|مسؤول|مالك|مؤسس|مهندس|استشاري|نائب)\b)/g,
+    "$1 ",
+  );
   // The home page testimonial cards put the name in its own node, as a lone
   // initial then "First Last" then the role, so the em-dash rule misses them.
   h = h.replace(

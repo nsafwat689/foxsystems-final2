@@ -4,7 +4,10 @@
  * Implements:
  * - Article 84: 0.5 month's last actual wage per year for the first 5 years,
  *   plus 1 full month's wage per year thereafter, pro-rated for partial years.
- * - Article 85: Voluntary resignation scaling (<2y: 0, 2–<5y: 1/3, 5–<10y: 2/3, 10y+: 100%).
+ * - Article 85: Voluntary resignation scaling (<2y: 0, 2-5y inclusive: 1/3,
+ *   >5-<10y: 2/3, 10y+: 100%). The statute gives the third for service
+ *   "not more than five years" and the two thirds for service "in excess of
+ *   five", so leaving on the five-year anniversary stays in the third band.
  * - Article 87: Full award on force majeure, or female employee within 6 months
  *   of marriage or 3 months of childbirth.
  * - Article 80: Statutory dismissal for cause (0% award).
@@ -13,6 +16,7 @@
 import { useMemo, useState } from "react";
 import { Choice, DateField, Line, NumberField, Panel, ResultPanel, num } from "./fields";
 import { serviceYears } from "@/lib/serviceYears";
+import { article84Award, article85Factor } from "@/lib/saudiAward";
 
 interface Props {
   language: "en" | "ar";
@@ -24,7 +28,7 @@ const T = {
   en: {
     inputsTitle: "Employee & Wage",
     wage: "Last monthly wage",
-    wageHint: "Actual monthly wage (basic + fixed allowances like housing & transport). Per Article 86, written contracts may exclude variable commissions.",
+    wageHint: "Actual monthly wage (basic + fixed allowances like housing & transport). Per Article 86, the contract may exclude variable commissions by agreement.",
     currency: "SAR",
     start: "Contract start date",
     end: "Last working day",
@@ -37,7 +41,7 @@ const T = {
     },
     reasonHints: {
       termination: "Employer termination, contract expiry, mutual agreement, or resignation under Art. 81: 100% of Article 84 award.",
-      resignation: "Article 85: under 2 years = 0%, 2 to <5 years = 1/3, 5 to <10 years = 2/3, 10+ years = 100%.",
+      resignation: "Article 85: under 2 years = 0%, 2 to 5 years = 1/3, over 5 to under 10 years = 2/3, 10+ years = 100%.",
       article87: "Article 87: Force majeure, or female worker leaving within 6 months of marriage or 3 months of childbirth = 100%.",
       article80: "Article 80: Summary dismissal for statutory cause carries no end-of-service award.",
     },
@@ -61,7 +65,7 @@ const T = {
   ar: {
     inputsTitle: "بيانات الموظف والأجر",
     wage: "الأجر الشهري الفعلي الأخير",
-    wageHint: "الأجر الفعلي (الأساسي + البدلات الثابتة كالسكن والمواصلات). وفق المادة 86 يجوز الاتفاق كتابةً على استثناء العمولات المتغيرة.",
+    wageHint: "الأجر الفعلي (الأساسي + البدلات الثابتة كالسكن والمواصلات). وفق المادة 86 يجوز الاتفاق على استثناء العمولات المتغيرة.",
     currency: "ر.س",
     start: "تاريخ بداية العقد",
     end: "آخر يوم عمل",
@@ -74,7 +78,7 @@ const T = {
     },
     reasonHints: {
       termination: "إنهاء من صاحب العمل أو انتهاء عقد محدد أو اتفاق أو استقالة وفق المادة 81: 100% من مكافأة المادة 84.",
-      resignation: "المادة 85: أقل من سنتين = لا شيء، من 2 إلى أقل من 5 سنوات = الثلث، من 5 إلى أقل من 10 سنوات = الثلثان، 10 سنوات فأكثر = كامل المكافأة.",
+      resignation: "المادة 85: أقل من سنتين = لا شيء، من سنتين إلى 5 سنوات = الثلث، أكثر من 5 وأقل من 10 سنوات = الثلثان، 10 سنوات فأكثر = كامل المكافأة.",
       article87: "المادة 87: قوة قاهرة، أو استقالة العاملة خلال 6 أشهر من عقد الزواج أو 3 أشهر من الولادة = 100%.",
       article80: "المادة 80: الفسخ لأسباب المادة 80 لا يستحق مكافأة نهاية خدمة.",
     },
@@ -101,10 +105,12 @@ function shareLabel(years: number, reason: LeavingReason, isArabic: boolean): { 
   if (reason === "termination") return { factor: 1, label: isArabic ? "100% (المادة 84)" : "100% (Art. 84)" };
   if (reason === "article87") return { factor: 1, label: isArabic ? "100% (المادة 87)" : "100% (Art. 87)" };
   if (reason === "article80") return { factor: 0, label: isArabic ? "0% (المادة 80)" : "0% (Art. 80)" };
-  if (years < 2) return { factor: 0, label: isArabic ? "0% (< سنتين — م 85)" : "0% (< 2 yrs — Art. 85)" };
-  if (years < 5) return { factor: 1 / 3, label: isArabic ? "الثلث 1/3 (2–5 سنوات — م 85)" : "1/3 (2–<5 yrs — Art. 85)" };
-  if (years < 10) return { factor: 2 / 3, label: isArabic ? "الثلثان 2/3 (5–10 سنوات — م 85)" : "2/3 (5–<10 yrs — Art. 85)" };
-  return { factor: 1, label: isArabic ? "100% (10+ سنوات — م 85)" : "100% (10+ yrs — Art. 85)" };
+
+  const factor = article85Factor(years);
+  if (factor === 0) return { factor, label: isArabic ? "0% (< سنتين — م 85)" : "0% (< 2 yrs — Art. 85)" };
+  if (factor === 1) return { factor, label: isArabic ? "100% (10+ سنوات — م 85)" : "100% (10+ yrs — Art. 85)" };
+  if (years <= 5) return { factor, label: isArabic ? "الثلث 1/3 (2–5 سنوات — م 85)" : "1/3 (2–5 yrs — Art. 85)" };
+  return { factor, label: isArabic ? "الثلثان 2/3 (أكثر من 5 وأقل من 10 — م 85)" : "2/3 (>5–<10 yrs — Art. 85)" };
 }
 
 export default function SaudiEndOfServiceCalculator({ language }: Props) {
@@ -125,8 +131,8 @@ export default function SaudiEndOfServiceCalculator({ language }: Props) {
     const inBand2 = Math.max(0, years - 5);
 
     const amount1 = inBand1 * 0.5 * cleanWage;
-    const amount2 = inBand2 * 1.0 * cleanWage;
-    const baseAward = amount1 + amount2;
+    const amount2 = inBand2 * cleanWage;
+    const baseAward = article84Award(years, cleanWage);
 
     const share = shareLabel(years, reason, isArabic);
     const payable = baseAward * share.factor;

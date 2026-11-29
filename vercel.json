@@ -113,6 +113,10 @@
       "destination": "/ar/articles/e-detailing-pharma.html"
     },
     {
+      "source": "/ar/articles/erp-accounting-software-egypt-comparison",
+      "destination": "/ar/articles/erp-accounting-software-egypt-comparison.html"
+    },
+    {
       "source": "/ar/articles/eta-e-invoicing-egypt-guide",
       "destination": "/ar/articles/eta-e-invoicing-egypt-guide.html"
     },
@@ -447,6 +451,10 @@
     {
       "source": "/articles/e-detailing-pharma",
       "destination": "/articles/e-detailing-pharma.html"
+    },
+    {
+      "source": "/articles/erp-accounting-software-egypt-comparison",
+      "destination": "/articles/erp-accounting-software-egypt-comparison.html"
     },
     {
       "source": "/articles/eta-e-invoicing-egypt-guide",

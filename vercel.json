@@ -10,37 +10,37 @@
     {
       "source": "/services/software",
       "destination": "/services/crm",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ar/services/software",
       "destination": "/ar/services/crm",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/about",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ar/about",
       "destination": "/ar",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog",
       "destination": "/articles",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ar/blog",
       "destination": "/ar/articles",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/:slug*",
       "destination": "/articles",
-      "permanent": true
+      "statusCode": 301
     }
   ],
   "headers": [

@@ -13,6 +13,104 @@ interface ArticleDetailProps {
 }
 
 const articleContent: Record<string, Record<"en" | "ar", any>> = {
+  "erp-accounting-software-egypt-comparison": {
+    en: {
+      id: "erp-accounting-software-egypt-comparison",
+      title: "ERP and Accounting Software in Egypt: Odoo vs SAP vs Local Packages vs Purpose-Built",
+      subtitle: "What separates them is not price - it is who owns tax compliance and how much of your process you give up",
+      author: "Fox Systems Team",
+      date: "2026-11-29",
+      category: "Business Software",
+      readTime: "9 min read",
+      image: "https://foxsystemstech.com/crm-solution.jpg",
+      content: `
+        <p><strong>The short version:</strong> an Egyptian company choosing business software is really picking between four things — Odoo, a global suite like SAP or Oracle, an Egyptian desktop package, or a system built for one industry. Cost is rarely what separates them. What separates them is how much of your way of working you have to abandon, and whether tax compliance is handled or sold to you later.</p>
+
+        <h2>The four options, side by side</h2>
+        <table>
+          <tr><th>Option</th><th>How you pay</th><th>ETA e-invoicing</th><th>Arabic</th><th>Time to live</th><th>Who it fits</th></tr>
+          <tr><td>Odoo (open source)</td><td>Per user per month, plus a one-off implementation fee that is usually larger than the first year of licences</td><td>Not built in. Needs an Egyptian localisation module and someone to maintain it against ETA changes</td><td>Interface translated; report layouts and RTL often need work</td><td>2 to 6 months depending on modules</td><td>Companies with a process worth modelling properly, and the patience for a real implementation</td></tr>
+          <tr><td>SAP, Oracle, Dynamics</td><td>Licence plus annual maintenance plus a partner project fee. The project is the big number</td><td>Available through a partner, priced as part of the project</td><td>Full, but configured by the partner</td><td>6 to 18 months</td><td>Large groups, multi-country consolidation, audited reporting obligations</td></tr>
+          <tr><td>Egyptian desktop package</td><td>One-off licence per machine, optional annual support</td><td>Usually added, quality varies sharply between vendors</td><td>Native, and the reports look the way an Egyptian accountant expects</td><td>Days</td><td>A single shop or office that needs books and invoices and nothing else</td></tr>
+          <tr><td>Purpose-built for one industry</td><td>Project fee, or monthly per company rather than per seat</td><td>Built in where the industry needs it</td><td>Native both ways, because it was written bilingual</td><td>Weeks</td><td>A business whose core work is the thing the system is about: lending, property, field visits, service rounds</td></tr>
+        </table>
+
+        <h2>Where each one actually breaks</h2>
+        <p><strong>Odoo</strong> is good software and we implement it. The honest warning is that Odoo is a framework as much as a product. Everything you want that is specific to Egypt — the tax invoice format, withholding, the way social insurance is calculated, a payroll that survives a labour-law change — arrives as a module somebody has to own. If nobody owns it, you discover that the year the rules change.</p>
+        <p><strong>The global suites</strong> rarely fail technically. They fail on effort. The configuration work assumes a company with a process-owner for each area and someone whose job is the system. A 40-person company does not have those people, so the project either stalls or quietly shrinks into an expensive accounting package.</p>
+        <p><strong>An Egyptian desktop package</strong> is the right answer far more often than vendors admit. If you have one branch, one till and an accountant, you do not need a platform. The limit appears at the second branch, or the first time you want the same number visible to the owner and the accountant at the same moment, or when the file lives on one machine that someone turns off.</p>
+        <p><strong>Purpose-built systems</strong> — our own among them — have the opposite risk. They fit the core of the business tightly and have less room at the edges. If your business is a pharmacy chain and a construction contractor and a car showroom under one tax card, a system built for one of those is the wrong shape.</p>
+
+        <h2>The question that decides it</h2>
+        <p>Not budget. Ask instead: <em>what is the one thing this company does that, if the software gets it wrong, nothing else matters?</em></p>
+        <ul>
+          <li>Lending — the loan lifecycle, provisions, and a ledger that agrees with the portfolio.</li>
+          <li>Property — instalment plans, collections and commission.</li>
+          <li>Pharmaceutical field work — whether a visit genuinely happened.</li>
+          <li>Service rounds — routes, technicians and evidence of attendance.</li>
+          <li>None of the above, and you mainly need clean books — then you want accounting software, not an ERP, and you should buy the cheapest one that handles ETA properly.</li>
+        </ul>
+        <p>If that core thing is specific, a system built around it beats a general platform configured towards it, and it goes live in weeks instead of months. If the core thing is ordinary, the general platform wins on flexibility and you should not pay for bespoke.</p>
+
+        <h2>Three things to settle before you sign anything</h2>
+        <p><strong>Who owns ETA compliance?</strong> Get it in writing. Egyptian e-invoicing rules change, and "the module supports it" is not the same as "we update it when ETA changes the format, at no extra cost." We wrote a <a href="/articles/eta-e-invoicing-egypt-guide">separate guide to ETA invoices</a> covering signing, rejections and the parts that catch people out.</p>
+        <p><strong>What happens to your data if you leave?</strong> Ask for an export of your own database, in a readable format, as a contract term. A vendor who hesitates is telling you something.</p>
+        <p><strong>Who answers the phone in month fourteen?</strong> Implementation gets attention because it is being sold. Support in the second year is where most of these choices are actually won or lost. Ask for the response time, in hours, written down.</p>
+
+        <h2>What we do</h2>
+        <p>Both ends of this. We implement <a href="/articles/odoo-erp-sme-2026">Odoo</a> for companies that need a general platform, and we build and run five systems of our own for industries where the core process is the whole business — <a href="/solutions/finance-crm">finance and lending</a>, <a href="/solutions/hr-crm">HR and payroll</a>, <a href="/solutions/real-estate-crm">real estate</a>, <a href="/solutions/medical-crm">pharmaceutical field teams</a> and <a href="/solutions/pest-control-crm">pest control</a>. Each has a live demo you can open for three days without talking to anyone.</p>
+        <p>Tell us what your company does and how many people would use it, and we will say which of the four options above fits — including when the answer is the cheap desktop package.</p>
+      `,
+    },
+    ar: {
+      id: "erp-accounting-software-egypt-comparison",
+      title: "برامج ERP والحسابات في مصر: أودو ولا SAP ولا برنامج محلي ولا نظام مخصص؟",
+      subtitle: "الفارق ليس السعر، بل من يتحمل الالتزام الضريبي وكم ستتخلى عن طريقة عملك",
+      author: "فريق فوكس سيستمز",
+      date: "2026-11-29",
+      category: "برامج الشركات",
+      readTime: "9 دقائق قراءة",
+      image: "https://foxsystemstech.com/crm-solution.jpg",
+      content: `
+        <p><strong>باختصار:</strong> الشركة المصرية التي تختار برنامجًا لإدارة أعمالها تختار في الحقيقة بين أربعة أشياء: أودو، أو منظومة عالمية مثل SAP وOracle، أو برنامج مصري يعمل على الأجهزة، أو نظام مبني لقطاع واحد بعينه. والسعر نادرًا ما يكون هو الفارق. الفارق الحقيقي هو كم من طريقة عملك ستتخلى عنها، وهل الالتزام الضريبي مُنفَّذ أصلًا أم سيُباع لك لاحقًا.</p>
+
+        <h2>الخيارات الأربعة في جدول واحد</h2>
+        <table>
+          <tr><th>الخيار</th><th>طريقة الدفع</th><th>الفاتورة الإلكترونية</th><th>العربية</th><th>مدة التشغيل</th><th>لمن يصلح</th></tr>
+          <tr><td>أودو (مفتوح المصدر)</td><td>رسم شهري لكل مستخدم، زائد أجر تنفيذ لمرة واحدة يكون عادةً أكبر من اشتراك السنة الأولى كلها</td><td>غير مدمجة. تحتاج موديول توطين مصري وجهة تتابعه مع كل تغيير من مصلحة الضرائب</td><td>الواجهة مترجمة، أما تنسيق التقارير والاتجاه من اليمين فيحتاج عملًا غالبًا</td><td>من شهرين إلى ستة أشهر حسب الموديولات</td><td>شركة لديها طريقة عمل تستحق النمذجة، وصبر على تنفيذ حقيقي</td></tr>
+          <tr><td>SAP وOracle وDynamics</td><td>ترخيص زائد صيانة سنوية زائد مشروع تنفيذ عند شريك معتمد، والمشروع هو الرقم الكبير</td><td>متاحة عبر الشريك وتُسعَّر داخل المشروع</td><td>كاملة، لكن يضبطها الشريك</td><td>من ستة إلى ثمانية عشر شهرًا</td><td>المجموعات الكبيرة، والتجميع بين أكثر من دولة، والالتزامات الرقابية</td></tr>
+          <tr><td>برنامج مصري على الأجهزة</td><td>ترخيص لمرة واحدة لكل جهاز، ودعم سنوي اختياري</td><td>تُضاف عادةً، لكن المستوى يتفاوت بشدة بين المزودين</td><td>أصلية، والتقارير تخرج بالشكل الذي يتوقعه المحاسب المصري</td><td>أيام</td><td>محل أو مكتب واحد يحتاج دفاتر وفواتير ولا شيء غير ذلك</td></tr>
+          <tr><td>نظام مبني لقطاع واحد</td><td>أجر مشروع، أو اشتراك شهري للشركة كلها لا لكل مستخدم</td><td>مدمجة حيث يحتاجها القطاع</td><td>أصلية في الاتجاهين، لأنه كُتب بلغتين من البداية</td><td>أسابيع</td><td>شركة جوهر عملها هو نفسه موضوع النظام: تمويل، عقارات، زيارات ميدانية، جولات خدمة</td></tr>
+        </table>
+
+        <h2>أين ينكسر كل خيار فعلًا</h2>
+        <p><strong>أودو</strong> برنامج جيد، ونحن ننفّذه. والتحذير الأمين هو أن أودو إطار عمل بقدر ما هو منتج. كل ما يخص مصر تحديدًا — شكل الفاتورة الضريبية، والخصم تحت حساب الضريبة، وحساب التأمينات، ومرتبات تصمد أمام تعديل في قانون العمل — يأتي كموديول لا بد أن تتبناه جهة ما. وإن لم يتبناه أحد، تكتشف ذلك في السنة التي تتغير فيها القواعد.</p>
+        <p><strong>المنظومات العالمية</strong> نادرًا ما تفشل تقنيًا، بل تفشل على الجهد المطلوب. فضبطها يفترض شركة فيها مسؤول لكل عملية، وشخص وظيفته هي النظام نفسه. شركة من أربعين فردًا لا تملك هؤلاء، فيتعطل المشروع أو يتقلص بهدوء إلى برنامج حسابات باهظ الثمن.</p>
+        <p><strong>البرنامج المصري على الأجهزة</strong> هو الجواب الصحيح أكثر مما يعترف به البائعون. لو عندك فرع واحد وكاشير واحد ومحاسب، فأنت لا تحتاج منصة. والحد يظهر عند الفرع الثاني، أو أول مرة تريد أن يرى المالك والمحاسب الرقم نفسه في اللحظة نفسها، أو حين يصبح الملف على جهاز واحد يطفئه أحدهم.</p>
+        <p><strong>الأنظمة المبنية لقطاع واحد</strong> — وأنظمتنا منها — خطرها معاكس: تناسب جوهر العمل بإحكام، ومساحتها في الأطراف أقل. فإن كان نشاطك سلسلة صيدليات ومقاولات ومعرض سيارات تحت بطاقة ضريبية واحدة، فنظام مبني لأحدها شكلٌ خاطئ لك.</p>
+
+        <h2>السؤال الذي يحسم الاختيار</h2>
+        <p>ليس الميزانية. اسأل بدلًا منها: <em>ما الشيء الواحد الذي تفعله هذه الشركة، وإذا أخطأ فيه البرنامج لم يَعُد لأي شيء آخر قيمة؟</em></p>
+        <ul>
+          <li>التمويل: دورة القرض، والمخصصات، ودفتر يتفق مع المحفظة.</li>
+          <li>العقارات: خطط الأقساط، والتحصيل، والعمولات.</li>
+          <li>العمل الميداني الدوائي: هل حدثت الزيارة فعلًا أم لا.</li>
+          <li>جولات الخدمة: المسارات، والفنيون، وإثبات الحضور.</li>
+          <li>لا شيء من هذا، وإنما تحتاج دفاتر نظيفة: إذن أنت تريد برنامج حسابات لا ERP، واشترِ الأرخص الذي ينفّذ الفاتورة الإلكترونية بإحكام.</li>
+        </ul>
+        <p>إن كان هذا الجوهر خاصًا، فنظام مبني حوله يتقدم على منصة عامة مضبوطة باتجاهه، ويعمل في أسابيع لا أشهر. وإن كان الجوهر عاديًا، فالمنصة العامة تكسب على المرونة ولا ينبغي أن تدفع في نظام مخصص.</p>
+
+        <h2>ثلاثة أمور اتفق عليها قبل أي توقيع</h2>
+        <p><strong>من يتحمل مسؤولية الفاتورة الإلكترونية؟</strong> اطلبها مكتوبة. قواعد الفاتورة في مصر تتغير، و"الموديول يدعمها" ليست مثل "نحدّثه عند كل تغيير من المصلحة بلا تكلفة إضافية". وقد كتبنا <a href="/ar/articles/eta-e-invoicing-egypt-guide">دليلًا منفصلًا للفاتورة الإلكترونية</a> يشرح التوقيع والرفض والتفاصيل التي يسقط فيها الناس.</p>
+        <p><strong>ماذا يحدث لبياناتك إن رحلت؟</strong> اطلب نسخة من قاعدة بياناتك أنت، بصيغة مقروءة، كشرط في العقد. والمزود الذي يتردد في هذا يقول لك شيئًا.</p>
+        <p><strong>من يرد على الهاتف في الشهر الرابع عشر؟</strong> التنفيذ يأخذ الاهتمام لأنه مرحلة البيع. أما الدعم في السنة الثانية فهو الموضع الذي يُكسب فيه هذا القرار أو يُخسر. اطلب زمن الاستجابة بالساعات، مكتوبًا.</p>
+
+        <h2>ماذا نفعل نحن</h2>
+        <p>الطرفين. ننفّذ <a href="/ar/articles/odoo-erp-sme-2026">أودو</a> للشركات التي تحتاج منصة عامة، ونبني ونشغّل خمسة أنظمة من عندنا لقطاعات يكون فيها جوهر العملية هو العمل كله: <a href="/ar/solutions/finance-crm">التمويل والحسابات</a>، و<a href="/ar/solutions/hr-crm">الموارد البشرية والمرتبات</a>، و<a href="/ar/solutions/real-estate-crm">العقارات</a>، و<a href="/ar/solutions/medical-crm">الفرق الطبية الميدانية</a>، و<a href="/ar/solutions/pest-control-crm">مكافحة الحشرات</a>. ولكل واحد منها تجربة حقيقية تفتحها ثلاثة أيام دون أن تتكلم مع أحد.</p>
+        <p>اخبرنا بنشاط شركتك وعدد من سيستخدمه، ونقول لك أي الخيارات الأربعة أعلاه يناسبك — حتى لو كان الجواب هو البرنامج المحلي الرخيص.</p>
+      `,
+    },
+  },
   "vps-hosting-voip-pbx-servers": {
     en: {
       id: "vps-hosting-voip-pbx-servers",

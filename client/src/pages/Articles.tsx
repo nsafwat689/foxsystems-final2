@@ -46,6 +46,28 @@ const getBreadcrumbSchema = (lang: "en" | "ar") => {
 };
 
 const articles: Record<string, Record<"en" | "ar", Article>> = {
+  "erp-accounting-software-egypt-comparison": {
+    en: {
+      id: "erp-accounting-software-egypt-comparison",
+      title: "ERP and Accounting Software in Egypt: Odoo vs SAP vs Local Packages vs Purpose-Built",
+      excerpt: "A straight comparison of the four options an Egyptian company actually chooses between, with price bands, ETA e-invoicing reality, Arabic support, implementation time and who each one genuinely fits.",
+      category: "Business Software",
+      author: "Fox Systems Team",
+      date: "2026-11-29",
+      readTime: "9 min read",
+      image: "https://foxsystemstech.com/crm-solution.jpg",
+    },
+    ar: {
+      id: "erp-accounting-software-egypt-comparison",
+      title: "برامج ERP والحسابات في مصر: أودو ولا SAP ولا برنامج محلي ولا نظام مخصص؟",
+      excerpt: "مقارنة صريحة بين الخيارات الأربعة التي تختار الشركة المصرية بينها فعلًا: حدود الأسعار، والوضع الحقيقي لفاتورة الضرائب الإلكترونية، ودعم العربية، ومدة التنفيذ، ولمن يصلح كل خيار.",
+      category: "برامج الشركات",
+      author: "فريق فوكس سيستمز",
+      date: "2026-11-29",
+      readTime: "9 دقائق قراءة",
+      image: "https://foxsystemstech.com/crm-solution.jpg",
+    },
+  },
   "vps-hosting-voip-pbx-servers": {
     en: {
       id: "vps-hosting-voip-pbx-servers",

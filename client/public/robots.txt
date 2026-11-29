@@ -10,12 +10,14 @@ Disallow: /private
 
 Sitemap: https://foxsystemstech.com/sitemap.xml
 
-# Aggressive commercial crawlers
-User-agent: MJ12bot
-Disallow: /
-
+# AhrefsBot and SemrushBot are allowed: they are how we and anyone linking to us
+# see the backlink profile, and a page they cannot crawl has no links worth counting.
 User-agent: AhrefsBot
-Disallow: /
+Allow: /
 
 User-agent: SemrushBot
+Allow: /
+
+# Scrapes hard, cites nobody.
+User-agent: MJ12bot
 Disallow: /

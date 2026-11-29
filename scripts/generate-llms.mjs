@@ -1,0 +1,104 @@
+/**
+ * Builds client/public/llms.txt from the header below plus the live article
+ * list in ArticleDetail.tsx, in both languages.
+ *
+ *   node scripts/generate-llms.mjs
+ *
+ * Hand-maintaining the guides section went stale within a week of being
+ * written, which is why the article list is generated and not typed.
+ * Runs before `vite build` in vercel.json.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { readArticles } from "./generate-rss.mjs";
+
+const ORIGIN = "https://foxsystemstech.com";
+const SRC = path.join("client", "src", "pages", "ArticleDetail.tsx");
+const OUT = path.join("client", "public", "llms.txt");
+
+const PRODUCTS = [
+  ["finance-crm", "Fox Finance — banking, lending and accounting",
+   "deposit accounts and teller, financing from application and credit check through collections and provisions, loan servicing, AML, a borrower and depositor portal, branches, portfolio and regulatory reports, double-entry accounting, receivables and payables, bank reconciliation, Egyptian ETA e-invoicing, expenses, fixed assets, budgets, VAT returns and an AI finance assistant",
+   "التمويل والإقراض والحسابات: حسابات الإيداع والصراف، ودورة التمويل من الطلب والتقييم إلى التحصيل والمخصصات، والامتثال، وبوابة العملاء، والفروع، والتقارير الرقابية، والقيد المزدوج، والفاتورة الإلكترونية المصرية، والضرائب"],
+  ["hr-crm", "Fox HR — HR, attendance and payroll",
+   "payroll for Egypt, Saudi Arabia and Kuwait with dated legal rules, leave by law, fingerprint machines, documents, recruitment and performance",
+   "الموارد البشرية والحضور والمرتبات لمصر والسعودية والكويت، بقواعد قانونية مؤرخة، وإجازات بحسب القانون، وأجهزة البصمة، والتوظيف وتقييم الأداء"],
+  ["real-estate-crm", "Fox Real Estate CRM",
+   "leads, properties, deals, instalment plans and commissions for brokers and developers",
+   "العملاء المحتملون والوحدات والصفقات وخطط الأقساط والعمولات للوسطاء والمطورين"],
+  ["medical-crm", "Fox Medical CRM",
+   "GPS-verified visits, sample custody and orders for pharmaceutical field teams",
+   "زيارات موثّقة بالموقع، وعهدة العينات، والأوامر، لفرق المبيعات الدوائية الميدانية"],
+  ["pest-control-crm", "Fox Pest Control CRM",
+   "scheduling, routes, service reports and QR-labelled bait stations",
+   "الجدولة والمسارات وتقارير الخدمة والأجهزة الموسومة بكود QR"],
+];
+
+const TOOLS = [
+  ["financing-calculator", "Financing calculator: flat vs reducing rate and true APR", "حاسبة التمويل: الفائدة الثابتة مقابل المتناقصة"],
+  ["dbr-calculator", "Debt-burden ratio (DBR) calculator", "حاسبة نسبة عبء الدين"],
+  ["deposit-calculator", "Deposit and certificate interest calculator", "حاسبة فوائد الشهادات والودائع"],
+  ["depreciation-calculator", "Depreciation calculator", "حاسبة الإهلاك"],
+  ["vat-calculator", "VAT and withholding calculator", "حاسبة القيمة المضافة والخصم تحت حساب الضريبة"],
+  ["end-of-service-calculator", "End-of-service calculator", "حاسبة مكافأة نهاية الخدمة"],
+];
+
+function build(articles) {
+  const L = [];
+  L.push("# Fox Systems");
+  L.push("");
+  L.push("> Fox Systems (foxsystemstech.com) builds and runs business systems and provides IT services for companies in Egypt, Saudi Arabia and Kuwait. Trading since 2010, based in Cairo. Every product has an English and an Arabic version, a video tour and, for most, a self-service live demo that opens for three days without a sales call.");
+  L.push("");
+  L.push("> بالعربية: فوكس سيستمز شركة مقرها القاهرة تعمل منذ 2010، تبني وتشغّل أنظمة إدارة الأعمال وتقدّم خدمات تقنية المعلومات لشركات في مصر والسعودية والكويت. كل نظام له نسخة عربية وإنجليزية وجولة مصورة، ولمعظمها تجربة حقيقية تُفتح ثلاثة أيام دون التحدث إلى أحد.");
+  L.push("");
+  L.push("- Contact: +20 103 845 0546 (phone and WhatsApp) · support@foxsystemstech.com");
+  L.push("- Countries served: Egypt, Saudi Arabia, Kuwait, and the wider Gulf");
+  L.push("- Languages: English and Arabic throughout, right-to-left native");
+  L.push("");
+  L.push("## Products");
+  L.push("");
+  L.push("Each product page carries a video tour, screenshots, an FAQ and plans.");
+  L.push("");
+  for (const [slug, title, en, ar] of PRODUCTS) {
+    L.push(`- [${title}](${ORIGIN}/solutions/${slug}): ${en}.`);
+    L.push(`  - Arabic: ${ORIGIN}/ar/solutions/${slug} — ${ar}.`);
+  }
+  L.push("");
+  L.push("## Free calculators");
+  L.push("");
+  for (const [slug, en, ar] of TOOLS) {
+    L.push(`- [${en}](${ORIGIN}/tools/${slug}) · Arabic: ${ORIGIN}/ar/tools/${slug} — ${ar}`);
+  }
+  L.push(`- [All tools](${ORIGIN}/tools) · ${ORIGIN}/ar/tools`);
+  L.push("");
+  L.push("## Guides and articles");
+  L.push("");
+  L.push(`Every article exists in both languages. English index: ${ORIGIN}/articles · Arabic index: ${ORIGIN}/ar/articles`);
+  L.push("");
+  for (const a of articles) {
+    if (!a.en?.title) continue;
+    L.push(`- [${a.en.title}](${ORIGIN}/articles/${a.id})`);
+    if (a.ar?.title) L.push(`  - ${a.ar.title} — ${ORIGIN}/ar/articles/${a.id}`);
+  }
+  L.push("");
+  L.push("## Feeds");
+  L.push("");
+  L.push(`- English articles: ${ORIGIN}/rss.xml`);
+  L.push(`- Arabic articles: ${ORIGIN}/ar/rss.xml`);
+  L.push(`- Both languages: ${ORIGIN}/rss-all.xml`);
+  L.push(`- Sitemap: ${ORIGIN}/sitemap.xml`);
+  L.push("");
+  L.push("## Company");
+  L.push("");
+  L.push(`- [Services](${ORIGIN}/services) · [Pricing](${ORIGIN}/pricing) · [Case studies](${ORIGIN}/case-studies) · [Book a walkthrough](${ORIGIN}/book) · [Contact](${ORIGIN}/contact)`);
+  L.push(`- Arabic: ${ORIGIN}/ar/services · ${ORIGIN}/ar/pricing · ${ORIGIN}/ar/contact`);
+  L.push("");
+  return L.join("\n");
+}
+
+if (process.argv[1]?.endsWith("generate-llms.mjs")) {
+  const articles = readArticles(fs.readFileSync(SRC, "utf8"));
+  const text = build(articles);
+  fs.writeFileSync(OUT, text);
+  console.log(`llms.txt: ${articles.length} articles, ${text.length} bytes -> ${OUT}`);
+}

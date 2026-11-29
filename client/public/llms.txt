@@ -1,34 +1,135 @@
 # Fox Systems
 
-> Fox Systems (foxsystemstech.com) builds and runs business systems and provides IT services for companies in Egypt, Saudi Arabia and Kuwait. Every product has English and Arabic versions, a video tour and, for most, a self-service live demo.
+> Fox Systems (foxsystemstech.com) builds and runs business systems and provides IT services for companies in Egypt, Saudi Arabia and Kuwait. Trading since 2010, based in Cairo. Every product has an English and an Arabic version, a video tour and, for most, a self-service live demo that opens for three days without a sales call.
 
-## Products (each page has a video tour, screenshots, FAQ and plans)
+> بالعربية: فوكس سيستمز شركة مقرها القاهرة تعمل منذ 2010، تبني وتشغّل أنظمة إدارة الأعمال وتقدّم خدمات تقنية المعلومات لشركات في مصر والسعودية والكويت. كل نظام له نسخة عربية وإنجليزية وجولة مصورة، ولمعظمها تجربة حقيقية تُفتح ثلاثة أيام دون التحدث إلى أحد.
 
-- [Fox Finance — banking, lending and accounting](https://foxsystemstech.com/solutions/finance-crm): deposit accounts and teller, financing from application and credit check to collections and provisions, loan servicing, AML compliance, a customer portal for borrowers and depositors, branches, portfolio and regulatory reports, accounting, receivables and payables, bank reconciliation, Egyptian ETA e-invoicing, expenses, fixed assets, budgets, VAT returns and an AI finance assistant. Arabic: https://foxsystemstech.com/ar/solutions/finance-crm
+- Contact: +20 103 845 0546 (phone and WhatsApp) · support@foxsystemstech.com
+- Countries served: Egypt, Saudi Arabia, Kuwait, and the wider Gulf
+- Languages: English and Arabic throughout, right-to-left native
+
+## Products
+
+Each product page carries a video tour, screenshots, an FAQ and plans.
+
+- [Fox Finance — banking, lending and accounting](https://foxsystemstech.com/solutions/finance-crm): deposit accounts and teller, financing from application and credit check through collections and provisions, loan servicing, AML, a borrower and depositor portal, branches, portfolio and regulatory reports, double-entry accounting, receivables and payables, bank reconciliation, Egyptian ETA e-invoicing, expenses, fixed assets, budgets, VAT returns and an AI finance assistant.
+  - Arabic: https://foxsystemstech.com/ar/solutions/finance-crm — التمويل والإقراض والحسابات: حسابات الإيداع والصراف، ودورة التمويل من الطلب والتقييم إلى التحصيل والمخصصات، والامتثال، وبوابة العملاء، والفروع، والتقارير الرقابية، والقيد المزدوج، والفاتورة الإلكترونية المصرية، والضرائب.
 - [Fox HR — HR, attendance and payroll](https://foxsystemstech.com/solutions/hr-crm): payroll for Egypt, Saudi Arabia and Kuwait with dated legal rules, leave by law, fingerprint machines, documents, recruitment and performance.
+  - Arabic: https://foxsystemstech.com/ar/solutions/hr-crm — الموارد البشرية والحضور والمرتبات لمصر والسعودية والكويت، بقواعد قانونية مؤرخة، وإجازات بحسب القانون، وأجهزة البصمة، والتوظيف وتقييم الأداء.
 - [Fox Real Estate CRM](https://foxsystemstech.com/solutions/real-estate-crm): leads, properties, deals, instalment plans and commissions for brokers and developers.
-- [Fox Medical CRM](https://foxsystemstech.com/solutions/medical-crm): GPS-verified visits, samples and orders for pharmaceutical field teams.
+  - Arabic: https://foxsystemstech.com/ar/solutions/real-estate-crm — العملاء المحتملون والوحدات والصفقات وخطط الأقساط والعمولات للوسطاء والمطورين.
+- [Fox Medical CRM](https://foxsystemstech.com/solutions/medical-crm): GPS-verified visits, sample custody and orders for pharmaceutical field teams.
+  - Arabic: https://foxsystemstech.com/ar/solutions/medical-crm — زيارات موثّقة بالموقع، وعهدة العينات، والأوامر، لفرق المبيعات الدوائية الميدانية.
 - [Fox Pest Control CRM](https://foxsystemstech.com/solutions/pest-control-crm): scheduling, routes, service reports and QR-labelled bait stations.
+  - Arabic: https://foxsystemstech.com/ar/solutions/pest-control-crm — الجدولة والمسارات وتقارير الخدمة والأجهزة الموسومة بكود QR.
 
-## Free tools
+## Free calculators
 
-- [Financing calculator: flat vs reducing rate and true APR](https://foxsystemstech.com/tools/financing-calculator)
-- [Debt-burden ratio (DBR) calculator](https://foxsystemstech.com/tools/dbr-calculator)
-- [Deposit and certificate interest calculator](https://foxsystemstech.com/tools/deposit-calculator)
-- [Depreciation calculator](https://foxsystemstech.com/tools/depreciation-calculator)
-- [VAT and withholding calculator](https://foxsystemstech.com/tools/vat-calculator)
-- [End-of-service calculator](https://foxsystemstech.com/tools/end-of-service-calculator)
-- [All tools](https://foxsystemstech.com/tools)
+- [Financing calculator: flat vs reducing rate and true APR](https://foxsystemstech.com/tools/financing-calculator) · Arabic: https://foxsystemstech.com/ar/tools/financing-calculator — حاسبة التمويل: الفائدة الثابتة مقابل المتناقصة
+- [Debt-burden ratio (DBR) calculator](https://foxsystemstech.com/tools/dbr-calculator) · Arabic: https://foxsystemstech.com/ar/tools/dbr-calculator — حاسبة نسبة عبء الدين
+- [Deposit and certificate interest calculator](https://foxsystemstech.com/tools/deposit-calculator) · Arabic: https://foxsystemstech.com/ar/tools/deposit-calculator — حاسبة فوائد الشهادات والودائع
+- [Depreciation calculator](https://foxsystemstech.com/tools/depreciation-calculator) · Arabic: https://foxsystemstech.com/ar/tools/depreciation-calculator — حاسبة الإهلاك
+- [VAT and withholding calculator](https://foxsystemstech.com/tools/vat-calculator) · Arabic: https://foxsystemstech.com/ar/tools/vat-calculator — حاسبة القيمة المضافة والخصم تحت حساب الضريبة
+- [End-of-service calculator](https://foxsystemstech.com/tools/end-of-service-calculator) · Arabic: https://foxsystemstech.com/ar/tools/end-of-service-calculator — حاسبة مكافأة نهاية الخدمة
+- [All tools](https://foxsystemstech.com/tools) · https://foxsystemstech.com/ar/tools
 
-## Guides
+## Guides and articles
 
-- [Flat vs reducing interest rate](https://foxsystemstech.com/articles/flat-vs-reducing-interest-rate)
-- [Egypt ETA e-invoicing guide](https://foxsystemstech.com/articles/eta-e-invoicing-egypt-guide)
-- [Loan management software for finance companies](https://foxsystemstech.com/articles/loan-management-software-finance-companies)
-- [HR and payroll software for Egypt and the Gulf](https://foxsystemstech.com/articles/hr-payroll-software-egypt-gulf)
-- [All articles](https://foxsystemstech.com/articles)
+Every article exists in both languages. English index: https://foxsystemstech.com/articles · Arabic index: https://foxsystemstech.com/ar/articles
+
+- [ERP and Accounting Software in Egypt: Odoo vs SAP vs Local Packages vs Purpose-Built](https://foxsystemstech.com/articles/erp-accounting-software-egypt-comparison)
+  - برامج ERP والحسابات في مصر: أودو ولا SAP ولا برنامج محلي ولا نظام مخصص؟ — https://foxsystemstech.com/ar/articles/erp-accounting-software-egypt-comparison
+- [Where to Host a PBX or VoIP Server: What to Check Before You Order](https://foxsystemstech.com/articles/vps-hosting-voip-pbx-servers)
+  - أين تستضيف سيرفر السنترال أو الـ VoIP؟ ما يجب التأكد منه قبل الطلب — https://foxsystemstech.com/ar/articles/vps-hosting-voip-pbx-servers
+- [Flat vs Reducing Interest Rate: What a Financing Offer Really Costs](https://foxsystemstech.com/articles/flat-vs-reducing-interest-rate)
+  - الفائدة الثابتة أم المتناقصة: كم يكلّفك عرض التمويل فعلًا؟ — https://foxsystemstech.com/ar/articles/flat-vs-reducing-interest-rate
+- [ETA Tax Invoices in Egypt: Setup, Signing, Rejections](https://foxsystemstech.com/articles/eta-e-invoicing-egypt-guide)
+  - الفاتورة الإلكترونية في مصر ETA: التسجيل والتوقيع وأسباب الرفض — https://foxsystemstech.com/ar/articles/eta-e-invoicing-egypt-guide
+- [Loan Accounting Software for Lending Businesses](https://foxsystemstech.com/articles/loan-management-software-finance-companies)
+  - برنامج إدارة القروض لشركات التمويل: ما الذي تبحث عنه — https://foxsystemstech.com/ar/articles/loan-management-software-finance-companies
+- [Managing Property Instalments Without a Spreadsheet](https://foxsystemstech.com/articles/real-estate-installment-management)
+  - إدارة أقساط العقارات دون جداول إكسل — https://foxsystemstech.com/ar/articles/real-estate-installment-management
+- [Why Property Leads Go Cold, and How to Stop It](https://foxsystemstech.com/articles/real-estate-lead-response-time)
+  - لماذا يفتُر العملاء المحتملون في العقارات، وكيف توقف ذلك — https://foxsystemstech.com/ar/articles/real-estate-lead-response-time
+- [Scheduling Pest Control Rounds When Everything Changes](https://foxsystemstech.com/articles/pest-control-route-optimisation)
+  - جدولة خطوط سير مكافحة الآفات حين يتغيّر كل شيء — https://foxsystemstech.com/ar/articles/pest-control-route-optimisation
+- [QR-Coded Devices and the Evidence Problem in Pest Control](https://foxsystemstech.com/articles/pest-control-device-monitoring)
+  - أجهزة برموز QR ومشكلة الإثبات في مكافحة الآفات — https://foxsystemstech.com/ar/articles/pest-control-device-monitoring
+- [When a Visit Report Is Just a Claim](https://foxsystemstech.com/articles/pharma-visit-verification)
+  - حين يكون تقرير الزيارة مجرد ادّعاء — https://foxsystemstech.com/ar/articles/pharma-visit-verification
+- [Sample Accountability Is a Custody Problem, Not a Stock One](https://foxsystemstech.com/articles/pharma-sample-management)
+  - المحاسبة على العيّنات: مسألة عهدة لا مسألة مخزون — https://foxsystemstech.com/ar/articles/pharma-sample-management
+- [How to Choose Accounting Software for Your Shop](https://foxsystemstech.com/articles/shop-accounting-software)
+  - كيف تختار برنامج حسابات للمحلات — https://foxsystemstech.com/ar/articles/shop-accounting-software
+- [Cashier Software for Shops: Is a Free One Enough?](https://foxsystemstech.com/articles/shop-cashier-software)
+  - برنامج كاشير للمحلات: هل يكفي البرنامج المجاني؟ — https://foxsystemstech.com/ar/articles/shop-cashier-software
+- [CCTV Installation for Companies: How to Choose the Right System](https://foxsystemstech.com/articles/cctv-installation-for-companies)
+  - تركيب كاميرات مراقبة للشركات: كيف تختار النظام المناسب — https://foxsystemstech.com/ar/articles/cctv-installation-for-companies
+- [Warehouse and Inventory Software: What to Look For](https://foxsystemstech.com/articles/warehouse-inventory-software)
+  - برنامج مخازن: ما الذي تبحث عنه قبل أن تختار — https://foxsystemstech.com/ar/articles/warehouse-inventory-software
+- [Installment Sales Software for Shops: How to Choose One](https://foxsystemstech.com/articles/installment-sales-software)
+  - برنامج تقسيط للمحلات: كيف تختار نظام أقساط يحمي أموالك — https://foxsystemstech.com/ar/articles/installment-sales-software
+- [How to Calculate Social Insurance from Salary in Egypt](https://foxsystemstech.com/articles/social-insurance-calculation-egypt)
+  - حساب التأمينات الاجتماعية من الراتب في مصر — https://foxsystemstech.com/ar/articles/social-insurance-calculation-egypt
+- [How to Choose a Real Estate CRM in Egypt](https://foxsystemstech.com/articles/real-estate-crm-egypt)
+  - كيف تختار نظام CRM عقاري في مصر — https://foxsystemstech.com/ar/articles/real-estate-crm-egypt
+- [Pest Control Software: What Field Teams Actually Need](https://foxsystemstech.com/articles/pest-control-software-egypt)
+  - برنامج مكافحة الحشرات: ما تحتاجه فرق الخدمات الميدانية فعلًا — https://foxsystemstech.com/ar/articles/pest-control-software-egypt
+- [Medical CRM for Pharmaceutical Field Teams in Egypt](https://foxsystemstech.com/articles/medical-crm-pharma-egypt)
+  - نظام CRM طبي للفرق الميدانية في شركات الأدوية بمصر — https://foxsystemstech.com/ar/articles/medical-crm-pharma-egypt
+- [HR and Payroll Software for Egypt, Saudi Arabia and Kuwait](https://foxsystemstech.com/articles/hr-payroll-software-egypt-gulf)
+  - برنامج الموارد البشرية والرواتب لمصر والسعودية والكويت — https://foxsystemstech.com/ar/articles/hr-payroll-software-egypt-gulf
+- [Payroll in Saudi Arabia: Wage Protection, Mudad and GOSI](https://foxsystemstech.com/articles/saudi-payroll-wps-mudad)
+  - الرواتب في السعودية: حماية الأجور ومدد والتأمينات الاجتماعية — https://foxsystemstech.com/ar/articles/saudi-payroll-wps-mudad
+- [Medical Rep App: What Pharma Reps and Managers Need](https://foxsystemstech.com/articles/medical-rep-app)
+  - برنامج المندوب الطبي: ما يحتاجه المندوب ومدير المبيعات فعلًا — https://foxsystemstech.com/ar/articles/medical-rep-app
+- [E-detailing for Pharma Reps: A Practical Guide](https://foxsystemstech.com/articles/e-detailing-pharma)
+  - العرض الإلكتروني للمنتجات الطبية (e-detailing): دليل عملي للمندوبين — https://foxsystemstech.com/ar/articles/e-detailing-pharma
+- [Enterprise IT Infrastructure in 2026: AI-Native Foundations](https://foxsystemstech.com/articles/ai-infrastructure-2026)
+  - بنية تقنية المعلومات في 2026: أسس قائمة على الذكاء الاصطناعي — https://foxsystemstech.com/ar/articles/ai-infrastructure-2026
+- [Why 2026 is the Definitive Year for SMEs to Adopt Odoo ERP](https://foxsystemstech.com/articles/odoo-erp-sme-2026)
+  - لماذا 2026 هو عام Odoo ERP للشركات الصغيرة والمتوسطة — https://foxsystemstech.com/ar/articles/odoo-erp-sme-2026
+- [Cybersecurity in 2026: Protecting the Distributed Workforce](https://foxsystemstech.com/articles/cybersecurity-distributed-workforce-2026)
+  - الأمن السيبراني في عام 2026: حماية القوى العاملة الموزعة — https://foxsystemstech.com/ar/articles/cybersecurity-distributed-workforce-2026
+- [Understanding VoIP Technology: The Complete Guide](https://foxsystemstech.com/articles/voip-basics)
+  - فهم تقنية VoIP: الدليل الكامل — https://foxsystemstech.com/ar/articles/voip-basics
+- [Private Branch Exchange (PBX) Systems Explained](https://foxsystemstech.com/articles/pbx-systems)
+  - أنظمة PBX المشروحة: دليل شامل — https://foxsystemstech.com/ar/articles/pbx-systems
+- [Asterisk Server: Building Powerful Communication Systems](https://foxsystemstech.com/articles/asterisk-server)
+  - خادم Asterisk: بناء أنظمة اتصالات قوية — https://foxsystemstech.com/ar/articles/asterisk-server
+- [2025 Telecommunications Trends: What's Next?](https://foxsystemstech.com/articles/telecom-trends)
+  - اتجهات الاتصالات لعام 2025: ماذا بعد؟ — https://foxsystemstech.com/ar/articles/telecom-trends
+- [VoIP Security: Protecting Your Communications](https://foxsystemstech.com/articles/voip-security)
+  - أمان VoIP: حماية اتصالاتك — https://foxsystemstech.com/ar/articles/voip-security
+- [Implementing CRM Systems: A Step-by-Step Guide](https://foxsystemstech.com/articles/crm-implementation)
+  - تنفيذ أنظمة CRM: دليل خطوة بخطوة — https://foxsystemstech.com/ar/articles/crm-implementation
+- [Essential Cybersecurity Best Practices for Businesses](https://foxsystemstech.com/articles/cybersecurity-best-practices)
+  - أفضل ممارسات الأمن السيبراني الأساسية للشركات — https://foxsystemstech.com/ar/articles/cybersecurity-best-practices
+- [Building Robust Network Infrastructure](https://foxsystemstech.com/articles/network-infrastructure)
+  - بناء بنية تحتية قوية للشبكة — https://foxsystemstech.com/ar/articles/network-infrastructure
+- [Advanced Firewall Security Solutions](https://foxsystemstech.com/articles/firewall-security)
+  - حلول أمان جدار الحماية المتقدمة — https://foxsystemstech.com/ar/articles/firewall-security
+- [Cloud Infrastructure: Migrating Your Business](https://foxsystemstech.com/articles/cloud-infrastructure)
+  - البنية التحتية السحابية: ترحيل أعمالك — https://foxsystemstech.com/ar/articles/cloud-infrastructure
+- [2025 Website Design Trends & Best Practices](https://foxsystemstech.com/articles/website-design-trends)
+  - اتجهات تصميم المواقع لعام 2025 وأفضل الممارسات — https://foxsystemstech.com/ar/articles/website-design-trends
+- [Complete Guide to Domain and DNS Management](https://foxsystemstech.com/articles/domain-dns-management)
+  - الدليل الكامل لإدارة النطاق و DNS — https://foxsystemstech.com/ar/articles/domain-dns-management
+- [Choosing the Right IT Support Contract](https://foxsystemstech.com/articles/it-support-contracts)
+  - اختيار عقد دعم تكنولوجيا المعلومات المناسب — https://foxsystemstech.com/ar/articles/it-support-contracts
+- [Digital Transformation: Your Roadmap to Success](https://foxsystemstech.com/articles/digital-transformation)
+  - التحول الرقمي: خارطة الطريق للنجاح — https://foxsystemstech.com/ar/articles/digital-transformation
+- [Business Continuity Planning & Disaster Recovery](https://foxsystemstech.com/articles/business-continuity-planning)
+  - تخطيط استمرارية الأعمال والتعافي من الكوارث — https://foxsystemstech.com/ar/articles/business-continuity-planning
+
+## Feeds
+
+- English articles: https://foxsystemstech.com/rss.xml
+- Arabic articles: https://foxsystemstech.com/ar/rss.xml
+- Both languages: https://foxsystemstech.com/rss-all.xml
+- Sitemap: https://foxsystemstech.com/sitemap.xml
 
 ## Company
 
-- [Services](https://foxsystemstech.com/services) · [Pricing](https://foxsystemstech.com/pricing) · [Book a walkthrough](https://foxsystemstech.com/book) · [Contact](https://foxsystemstech.com/contact)
-- Phone and WhatsApp: +20 103 845 0546 · support@foxsystemstech.com
+- [Services](https://foxsystemstech.com/services) · [Pricing](https://foxsystemstech.com/pricing) · [Case studies](https://foxsystemstech.com/case-studies) · [Book a walkthrough](https://foxsystemstech.com/book) · [Contact](https://foxsystemstech.com/contact)
+- Arabic: https://foxsystemstech.com/ar/services · https://foxsystemstech.com/ar/pricing · https://foxsystemstech.com/ar/contact

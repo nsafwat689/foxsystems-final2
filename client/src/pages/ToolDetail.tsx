@@ -43,6 +43,18 @@ const ORIGIN = "https://foxsystemstech.com";
 
 const WHATSAPP = "https://wa.me/201038450546";
 
+/**
+ * WhatsApp with the page already named in the message. Someone arriving from a
+ * calculator is asking about that calculation, and making them type it out
+ * loses most of them.
+ */
+function waLink(toolName: string, isArabic: boolean) {
+  const text = isArabic
+    ? `مرحبًا، استخدمت ${toolName} على موقعكم وعندي سؤال بخصوص شركتي.`
+    : `Hi — I just used the ${toolName} on your site and I have a question about my company.`;
+  return `${WHATSAPP}?text=${encodeURIComponent(text)}`;
+}
+
 const T = {
   en: {
     badge: "Free tool",
@@ -268,14 +280,14 @@ export default function ToolDetail({ toolId, language }: Props) {
           </div>
           <div className="flex flex-wrap gap-3">
             <Link
-              href={`${prefix}/contact`}
+              href={`${prefix}${tool.product?.href ?? "/contact"}`}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[var(--navy)] font-bold hover:gap-3 transition-all"
             >
-              {t.cta}
+              {tool.product ? (isArabic ? tool.product.ar : tool.product.en) : t.cta}
               <ArrowRight className={`w-4 h-4 ${isArabic ? "rotate-180" : ""}`} aria-hidden="true" />
             </Link>
             <a
-              href={WHATSAPP}
+              href={waLink(copy.name, isArabic)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/25 font-bold hover:bg-white/10 transition-colors"
@@ -297,7 +309,7 @@ export default function ToolDetail({ toolId, language }: Props) {
       </footer>
 
       <a
-        href={WHATSAPP}
+        href={waLink(copy.name, isArabic)}
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform"

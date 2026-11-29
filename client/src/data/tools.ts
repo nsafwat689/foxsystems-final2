@@ -60,6 +60,12 @@ export type Tool = {
   advisory?: { en: string; ar: string };
   /** Which service or product page this tool should push traffic to. */
   related: { href: string; en: string; ar: string };
+  /**
+   * The system this calculation belongs in. The CTA band points its primary
+   * button here when set, instead of the generic contact page. Only the tools
+   * that map cleanly onto a product carry it.
+   */
+  product?: { href: string; en: string; ar: string };
   en: ToolCopy;
   ar: ToolCopy;
   seo: Record<"en" | "ar", SEOConfig>;
@@ -601,6 +607,7 @@ export const TOOLS: Record<ToolId, Tool> = {
     id: "vat-calculator",
     icon: "Receipt",
     related: { href: "/tools/invoice-generator", en: "Put this on an invoice", ar: "ضع هذا في فاتورة" },
+    product: { href: "/solutions/finance-crm", en: "See Fox Finance", ar: "شاهد فوكس للتمويل" },
     advisory: {
       en: "Rates are editable because they change and because they depend on what you sell. The defaults are common starting points, not advice — confirm the rate that applies to you with your accountant before you invoice on it.",
       ar: "النسب قابلة للتعديل لأنها تتغيّر ولأنها تعتمد على ما تبيعه. والقيم الافتراضية نقاط بداية شائعة لا استشارة — تحقّق من النسبة التي تنطبق عليك مع محاسبك قبل أن تُصدر فاتورة بناءً عليها.",
@@ -710,7 +717,8 @@ export const TOOLS: Record<ToolId, Tool> = {
   "end-of-service-calculator": {
     id: "end-of-service-calculator",
     icon: "Wallet",
-    related: { href: "/tools/vat-calculator", en: "VAT and withholding calculator", ar: "حاسبة الضريبة والخصم" },
+    related: { href: "/solutions/hr-crm", en: "Fox HR — payroll and end-of-service for the whole team", ar: "فوكس HR — المرتبات ومكافأة نهاية الخدمة للفريق بالكامل" },
+    product: { href: "/solutions/hr-crm", en: "See Fox HR", ar: "شاهد فوكس HR" },
     advisory: {
       en: "This models the formula YOU enter — the one in your contract, your staff handbook or your company policy. It is not a statement of statutory entitlement. Do not assume the Gulf end-of-service model applies here; employment law is revised, and the answer depends on the contract, the wage base and the reason for leaving. Use this to model and budget, and confirm actual entitlements with a labour lawyer before paying or promising anything.",
       ar: "تحاكي هذه الأداة الصيغة التي تُدخلها أنت — الواردة في عقدك أو لائحتك أو سياسة شركتك. وهي ليست بيانًا بالاستحقاق القانوني. ولا تفترض انطباق النموذج الخليجي لمكافأة نهاية الخدمة هنا؛ فقوانين العمل تُعدَّل، والإجابة تتوقف على العقد وأساس الأجر وسبب انتهاء العلاقة. فاستخدمها للنمذجة وإعداد الميزانية، وتحقّق من الاستحقاقات الفعلية مع محامٍ عمّالي قبل أن تدفع أو تَعِد بشيء.",
@@ -1138,6 +1146,7 @@ export const TOOLS: Record<ToolId, Tool> = {
     id: "financing-calculator",
     icon: "Landmark",
     related: { href: "/solutions/finance-crm", en: "See how Fox Finance prices and schedules financing", ar: "شاهد كيف يسعّر فوكس للتمويل العقود ويجدولها" },
+    product: { href: "/solutions/finance-crm", en: "See Fox Finance", ar: "شاهد فوكس للتمويل" },
     en: {
       name: "Financing Calculator: Flat vs Reducing Rate and True APR",
       tagline: "The monthly installment, the total cost and the true annual rate, for flat, reducing-balance and murabaha pricing",
@@ -1206,6 +1215,7 @@ export const TOOLS: Record<ToolId, Tool> = {
     id: "dbr-calculator",
     icon: "Scale",
     related: { href: "/solutions/finance-crm", en: "See the credit check in Fox Finance", ar: "شاهد التقييم الائتماني في فوكس للتمويل" },
+    product: { href: "/solutions/finance-crm", en: "See Fox Finance", ar: "شاهد فوكس للتمويل" },
     en: {
       name: "Debt-Burden Ratio (DBR) Calculator",
       tagline: "How much of an income already goes to debt, the largest new installment allowed and the amount it can finance",
@@ -1276,6 +1286,7 @@ export const TOOLS: Record<ToolId, Tool> = {
       ar: "تختلف الضريبة على العائد والنسب حسب المنتج وصاحب الوديعة. القيم الافتراضية أمثلة؛ راجع شروطك.",
     },
     related: { href: "/solutions/finance-crm", en: "See deposit accounts in Fox Finance", ar: "شاهد حسابات الودائع في فوكس للتمويل" },
+    product: { href: "/solutions/finance-crm", en: "See Fox Finance", ar: "شاهد فوكس للتمويل" },
     en: {
       name: "Deposit & Certificate Interest Calculator",
       tagline: "What a term deposit, certificate or savings balance earns after tax, paid monthly, at maturity or compounded",
@@ -1342,6 +1353,7 @@ export const TOOLS: Record<ToolId, Tool> = {
     id: "depreciation-calculator",
     icon: "TrendingDown",
     related: { href: "/solutions/finance-crm", en: "See fixed assets in Fox Finance", ar: "شاهد الأصول الثابتة في فوكس للتمويل" },
+    product: { href: "/solutions/finance-crm", en: "See Fox Finance", ar: "شاهد فوكس للتمويل" },
     en: {
       name: "Depreciation Calculator: Straight Line and Declining Balance",
       tagline: "A year-by-year depreciation schedule with accumulated depreciation and book value",

@@ -382,6 +382,29 @@ const articles: Record<string, Record<"en" | "ar", Article>> = {
     },
   },
 
+  "social-insurance-calculation-egypt": {
+    en: {
+      id: "social-insurance-calculation-egypt",
+      title: "How to Calculate Social Insurance from Salary in Egypt",
+      excerpt: "Employee 11%, employer 18.75% of the insurable wage: a worked example, the yearly limits, and five mistakes that cost companies fines.",
+      category: "Software",
+      author: "Fox Systems Team",
+      date: "2026-11-29",
+      readTime: "6 min read",
+      image: "https://foxsystemstech.com/showcase/hr-crm/payroll.webp",
+    },
+    ar: {
+      id: "social-insurance-calculation-egypt",
+      title: "حساب التأمينات الاجتماعية من الراتب في مصر",
+      excerpt: "حصة العامل 11% وحصة صاحب العمل 18.75% من أجر الاشتراك: مثال عملي، والحدود السنوية، وخمسة أخطاء تكلف الشركات غرامات.",
+      category: "البرمجيات",
+      author: "فريق فوكس سيستمز",
+      date: "2026-11-29",
+      readTime: "6 دقائق قراءة",
+      image: "https://foxsystemstech.com/showcase/hr-crm/payroll.webp",
+    },
+  },
+
   "real-estate-crm-egypt": {
     en: {
       id: "real-estate-crm-egypt",

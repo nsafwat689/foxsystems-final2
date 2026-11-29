@@ -205,6 +205,10 @@
       "destination": "/ar/articles/shop-cashier-software.html"
     },
     {
+      "source": "/ar/articles/social-insurance-calculation-egypt",
+      "destination": "/ar/articles/social-insurance-calculation-egypt.html"
+    },
+    {
       "source": "/ar/articles/telecom-trends",
       "destination": "/ar/articles/telecom-trends.html"
     },
@@ -535,6 +539,10 @@
     {
       "source": "/articles/shop-cashier-software",
       "destination": "/articles/shop-cashier-software.html"
+    },
+    {
+      "source": "/articles/social-insurance-calculation-egypt",
+      "destination": "/articles/social-insurance-calculation-egypt.html"
     },
     {
       "source": "/articles/telecom-trends",

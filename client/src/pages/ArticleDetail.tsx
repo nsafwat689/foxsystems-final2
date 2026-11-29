@@ -1361,6 +1361,107 @@ const articleContent: Record<string, Record<"en" | "ar", any>> = {
     },
   },
 
+  "social-insurance-calculation-egypt": {
+    en: {
+      id: "social-insurance-calculation-egypt",
+      title: "How to Calculate Social Insurance from Salary in Egypt",
+      subtitle: "The employee and employer shares, the insurable wage, and the mistakes that cost companies fines",
+      author: "Fox Systems Team",
+      date: "2026-11-29",
+      category: "Software",
+      readTime: "6 min read",
+      image: "https://foxsystemstech.com/showcase/hr-crm/payroll.webp",
+      content: `
+        <h2>Why the social insurance line is often wrong</h2>
+        <p>In many Egyptian companies the payroll is right but the social insurance line is not. The usual reason is not the percentage. It is the wage the percentage is applied to, and limits that change every year while the payroll sheet stays the same.</p>
+
+        <h2>How to calculate social insurance from salary in Egypt</h2>
+        <p>Under Social Insurance and Pensions Law No. 148 of 2019, contributions are calculated on the employee's <strong>insurable wage</strong> (the contribution wage), not simply on the basic salary:</p>
+        <ul>
+          <li><strong>Employee share: 11%</strong> of the insurable wage, deducted from the salary.</li>
+          <li><strong>Employer share: 18.75%</strong> of the insurable wage, paid by the company on top of the salary.</li>
+        </ul>
+        <p>The insurable wage must sit between a minimum and a maximum that the National Organization for Social Insurance updates every year. Check the values approved for 2026 before running January payroll.</p>
+
+        <h2>A worked example</h2>
+        <p>Suppose an employee's insurable wage is EGP 8,000 and that it falls inside this year's limits:</p>
+        <ul>
+          <li>Employee share: 8,000 × 11% = EGP 880 deducted from the salary.</li>
+          <li>Employer share: 8,000 × 18.75% = EGP 1,500 paid by the company.</li>
+          <li>Total monthly contribution for this employee: EGP 2,380.</li>
+        </ul>
+        <p>If the wage is above the maximum, the calculation uses the maximum. If it is below the minimum, it uses the minimum.</p>
+
+        <h2>Five mistakes that cost companies money</h2>
+        <h3>1. Using the basic salary only</h3>
+        <p>The law moved to the comprehensive (insurable) wage. Calculating on the basic salary under-declares the employee and creates differences that appear at inspection.</p>
+        <h3>2. Not updating the yearly limits</h3>
+        <p>The minimum and maximum change every January. A sheet that still uses last year's numbers is wrong for every employee near the limits.</p>
+        <h3>3. Late registration of new hires</h3>
+        <p>An employee who starts work must be registered from the start date. Late registration is one of the most common reasons for fines.</p>
+        <h3>4. Mixing social insurance with salary tax</h3>
+        <p>Social insurance and payroll income tax are two different calculations with different bases. The insurance share is deducted first, then tax is calculated on what remains according to the tax brackets.</p>
+        <h3>5. Manual changes nobody records</h3>
+        <p>A raise or a job change that is applied in payroll but not in the insurance file creates a gap between what you pay and what is declared.</p>
+
+        <h2>When to stop doing it in Excel</h2>
+        <p>Excel works for a handful of employees. With dozens of employees, joiners and leavers every month, and limits that change yearly, a payroll system that applies the rules automatically saves time and protects you from fines.</p>
+
+        <h2>Calculate it automatically</h2>
+        <p>Fox Systems provides <a href="/solutions/hr-crm">HR and payroll software</a> for Egypt, Saudi Arabia and Kuwait that calculates the insurable wage, both shares and salary tax from attendance, in Arabic and English, with a free 3-day trial. See also our free <a href="/tools/end-of-service-calculator">end-of-service calculator</a>.</p>
+      `,
+    },
+    ar: {
+      id: "social-insurance-calculation-egypt",
+      title: "حساب التأمينات الاجتماعية من الراتب في مصر",
+      subtitle: "حصة العامل وحصة صاحب العمل وأجر الاشتراك، والأخطاء التي تكلف الشركات غرامات",
+      author: "فريق فوكس سيستمز",
+      date: "2026-11-29",
+      category: "البرمجيات",
+      readTime: "6 دقائق قراءة",
+      image: "https://foxsystemstech.com/showcase/hr-crm/payroll.webp",
+      content: `
+        <h2>لماذا يخطئ بند التأمينات كثيرًا؟</h2>
+        <p>في كثير من الشركات المصرية يكون كشف الرواتب صحيحًا بينما بند التأمينات خاطئ. والسبب في الغالب ليس النسبة نفسها، بل الأجر الذي تُطبق عليه النسبة، وحدود تتغير كل عام بينما يبقى شيت الرواتب كما هو.</p>
+
+        <h2>طريقة حساب التأمينات الاجتماعية من الراتب في مصر</h2>
+        <p>وفقًا لقانون التأمينات الاجتماعية والمعاشات رقم 148 لسنة 2019، تُحسب الاشتراكات على <strong>أجر الاشتراك</strong> للعامل، وليس على الأجر الأساسي وحده:</p>
+        <ul>
+          <li><strong>حصة العامل: 11%</strong> من أجر الاشتراك، تُخصم من الراتب.</li>
+          <li><strong>حصة صاحب العمل: 18.75%</strong> من أجر الاشتراك، تتحملها الشركة إضافة إلى الراتب.</li>
+        </ul>
+        <p>ويجب أن يقع أجر الاشتراك بين حد أدنى وحد أقصى تحدّثهما الهيئة القومية للتأمين الاجتماعي سنويًا، لذا راجع القيم المعتمدة لسنة 2026 قبل إعداد رواتب يناير.</p>
+
+        <h2>مثال عملي</h2>
+        <p>لنفترض أن أجر الاشتراك لموظف هو 8000 جنيه، وأنه يقع داخل حدود هذا العام:</p>
+        <ul>
+          <li>حصة العامل: 8000 × 11% = 880 جنيهًا تُخصم من راتبه.</li>
+          <li>حصة صاحب العمل: 8000 × 18.75% = 1500 جنيه تدفعها الشركة.</li>
+          <li>إجمالي الاشتراك الشهري لهذا الموظف: 2380 جنيهًا.</li>
+        </ul>
+        <p>وإذا تجاوز الأجر الحد الأقصى يُحسب على الحد الأقصى، وإذا قل عن الحد الأدنى يُحسب على الحد الأدنى.</p>
+
+        <h2>خمسة أخطاء تكلف الشركات أموالًا</h2>
+        <h3>1. الحساب على الأجر الأساسي فقط</h3>
+        <p>انتقل القانون إلى أجر الاشتراك الشامل، والحساب على الأساسي وحده يعني التأمين على الموظف بأقل من حقه، وتظهر الفروق عند التفتيش.</p>
+        <h3>2. عدم تحديث الحدود السنوية</h3>
+        <p>يتغير الحد الأدنى والأقصى في يناير من كل عام، والشيت الذي ما زال يستخدم أرقام العام الماضي يخطئ في كل موظف قريب من الحدود.</p>
+        <h3>3. التأخر في تسجيل الموظفين الجدد</h3>
+        <p>يجب التأمين على الموظف من تاريخ بدء عمله، والتأخر في التسجيل من أكثر أسباب الغرامات شيوعًا.</p>
+        <h3>4. الخلط بين التأمينات وضريبة المرتبات</h3>
+        <p>التأمينات وضريبة كسب العمل حسابان مختلفان على أساسين مختلفين؛ تُخصم حصة التأمينات أولًا، ثم تُحسب الضريبة على المتبقي وفق الشرائح.</p>
+        <h3>5. تعديلات يدوية لا يسجلها أحد</h3>
+        <p>زيادة أو تغيير وظيفة يُطبق في الرواتب ولا يُحدَّث في ملف التأمينات يصنع فجوة بين ما تدفعه وما هو مُعلن.</p>
+
+        <h2>متى تتوقف عن الحساب بالإكسل؟</h2>
+        <p>الإكسل يكفي لعدد قليل من الموظفين، أما مع عشرات الموظفين وتعيينات واستقالات كل شهر وحدود تتغير سنويًا، فإن نظام رواتب يطبق القواعد تلقائيًا يوفر الوقت ويحميك من الغرامات.</p>
+
+        <h2>احسبها تلقائيًا</h2>
+        <p>تقدم فوكس سيستمز <a href="/ar/solutions/hr-crm">برنامج موارد بشرية ورواتب</a> لمصر والسعودية والكويت يحسب أجر الاشتراك والحصتين وضريبة المرتبات من الحضور مباشرة، بالعربية والإنجليزية، مع تجربة مجانية لمدة 3 أيام. اقرأ أيضًا: <a href="/ar/tools/end-of-service-calculator">حاسبة مكافأة نهاية الخدمة المجانية</a>.</p>
+      `,
+    },
+  },
+
   "real-estate-crm-egypt": {
     en: {
       id: "real-estate-crm-egypt",
